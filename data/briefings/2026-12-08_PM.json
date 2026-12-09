@@ -1,244 +1,260 @@
 {
-  "generated_at": "2026-12-08T02:00:04.574645-05:00",
+  "generated_at": "2026-12-08T23:40:25.862524-05:00",
   "edition": "PM",
   "stories": [
     {
-      "headline": "See what happens if Congress misses Friday's shutdown deadline - Gray TV",
-      "summary": "If Congress misses the funding deadline on Friday, a government shutdown will begin, halting many federal operations. This could delay services and payments while lawmakers negotiate funding details amid political disagreements.",
-      "why_it_matters": "A government shutdown disrupts federal agencies, impacting public services and economic stability, while increasing uncertainty about political cooperation and budget priorities.",
-      "perspective_one": "Some lawmakers argue strict spending limits are necessary to control the budget and prevent excessive government debt, prioritizing fiscal responsibility.",
-      "perspective_two": "Others emphasize the importance of maintaining government operations to protect public services and workers, warning that shutdowns harm citizens and the economy.",
-      "uncertain": "It remains unclear whether negotiations before the deadline will succeed in preventing a shutdown or lead to last-minute compromises.",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOT1RHb1d2YW1aWGxaN3BHTFlqOFpELWEtY013WFhpR0hmSUJmN1FPdGEtQlo3YUtlcTB3UDVSbENpMnlzVDU0eE9NNU56bUkxRkxlTVotdm1qUXR2R3hGQXhtalZLa1FDN1VQNS0xOUROU2hKajNJTGdpTkxZOHV3Y0ZYeF9OaTNnQmxtUjgxc2toa2F4WFQ1RVN1ZHlsVWFwN1lVVzNYOFRocEFqMWc?oc=5",
-      "source": "U.S. Politics",
-      "published": "Tue, 08 Dec 2026 01:32:00 GMT",
-      "category": "U.S. Politics",
-      "image": "",
-      "image_credit": "",
-      "image_source": ""
-    },
-    {
-      "headline": "Virginia U.S. House Election Live Results 2026 - AP News",
-      "summary": "Live results from Virginia's 2026 U.S. House elections are being reported as races conclude across districts. These outcomes will determine the party balance and legislative agenda in the upcoming Congress.",
-      "why_it_matters": "House election results shape congressional policy direction and influence national governance, affecting legislation on budgets, healthcare, and other priorities.",
-      "perspective_one": "The winning party views control of the House as a mandate to pursue their legislative goals and respond to voter priorities in Virginia.",
-      "perspective_two": "Opponents argue the results may not reflect broader national interests and caution against policies that could increase division or disrupt governance.",
-      "uncertain": "Final tallies and potential recounts may adjust outcomes in close races, leaving some districts undecided.",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0tZ2xlckM5X3BORGkzSWhxODEtOS1TTEZjNUhCN3hkN2JISTVsUF9Hd1cwc2daNkJhSVJPVk1vZUVHVmpGWHhMOWUzNjdtUmt3dk9CRWFSWkl4aTRXOTVKOXc5Tnp4YWRZcE00WU5GX1docU9fc3RUUg?oc=5",
-      "source": "Associated Press U.S.",
-      "published": "Tue, 08 Dec 2026 03:33:16 GMT",
-      "category": "U.S. News",
-      "image": "",
-      "image_credit": "",
-      "image_source": ""
-    },
-    {
-      "headline": "Two years after Assad, optimism gives way to realism in Syria",
-      "summary": "Syria has achieved greater stability two years after Assad regained control, but many Syrians report that life is harder now than under his rule. Despite security improvements, economic struggles and limited freedoms have dampened initial hopes.",
-      "why_it_matters": "This reflects the complex trade-offs in post-conflict recovery where security gains coexist with continuing economic hardship and political repression.",
-      "perspective_one": "Some view the restoration of Assad\u2019s authority as essential for ending violence and rebuilding state institutions to ensure future stability.",
-      "perspective_two": "Critics highlight the regime's human rights abuses and economic mismanagement, arguing these issues undermine long-term peace and prosperity.",
+      "headline": "Supreme Court heads toward possibly dismantling another federal voting law",
+      "summary": "The Supreme Court heard a case that could allow states to make it harder for people to register to vote and easier to purge their voter rolls close to Election Day. The decision could weaken federal protections meant to prevent disenfranchisement and affect voter participation nationwide.",
+      "why_it_matters": "This ruling could alter voting access by enabling states to impose stricter voter registration and purge rules, potentially decreasing voter turnout and influencing election outcomes.",
+      "perspective_one": "Supporters argue that states need flexibility to maintain accurate voter rolls and prevent fraud by removing inactive voters close to elections.",
+      "perspective_two": "Critics contend that easing purge rules risks unfairly disenfranchising eligible voters, especially minorities and marginalized groups, undermining democratic participation.",
       "uncertain": "",
       "confidence": "Reported",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.npr.org/2026/12/08/nx-s1-6068032/supreme-court-majority-seems-headed-toward-dismembering-another-federal-voting-law",
+      "source": "NPR Politics",
+      "published": "Tue, 08 Dec 2026 17:56:49 -0500",
+      "category": "U.S. Politics",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x751+0+0/resize/1024x751!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F73%2F28%2F7d3330494ca0875fdeb3293a7001%2Fgettyimages-2307878784.jpg",
+      "image_credit": "",
+      "image_source": ""
+    },
+    {
+      "headline": "What AOC's Senate run could mean for her political future",
+      "summary": "Democratic congresswoman Alexandria Ocasio-Cortez announced her 2028 Senate run, ending speculation about a presidential bid in 2028. This decision shifts her political trajectory and could reshape progressive influence within the Senate.",
+      "why_it_matters": "Ocasio-Cortez's Senate campaign may consolidate progressive policies in the Senate and affect Democratic Party dynamics ahead of the 2028 elections.",
+      "perspective_one": "Her supporters view the Senate run as a strategic step to amplify progressive influence on national policy from a higher legislative platform.",
+      "perspective_two": "Skeptics worry the Senate run may limit her ability to enact bold change quickly and dilute her outsider appeal that energized voters in the House.",
+      "uncertain": "",
+      "confidence": "Reported",
+      "url": "https://www.bbc.co.uk/news/videos/cxyvd2jedn3jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC U.S.",
+      "published": "Tue, 08 Dec 2026 21:24:03 GMT",
+      "category": "U.S. News",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b452/live/18659d60-f34d-11f1-a094-5fdc692f3e33.jpg",
+      "image_credit": "",
+      "image_source": ""
+    },
+    {
+      "headline": "Ethiopian athlete Frehiwot Gesese found killed at home",
+      "summary": "Frehiwot Gesese, a 20-year-old Ethiopian athlete who won a bronze medal in the 3,000m steeplechase at the 2024 World Athletics Under-20 Championships, was found killed at her home. The circumstances of her death remain under investigation amid national concern.",
+      "why_it_matters": "The death of a prominent young athlete highlights ongoing safety and security challenges in Ethiopia, impacting the sporting community and public trust.",
+      "perspective_one": "Some believe this incident reflects growing security issues that might threaten public figures and undermine national stability.",
+      "perspective_two": "Others urge caution in drawing conclusions until investigations clarify motives and perpetrators, emphasizing the need for due process.",
+      "uncertain": "Circumstances and motives behind the killing remain unclear.",
+      "confidence": "Reported",
+      "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "published": "Tue, 08 Dec 2026 05:53:15 GMT",
+      "published": "Tue, 08 Dec 2026 16:42:33 GMT",
       "category": "World News",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8206/live/784a94b0-f25d-11f1-96a0-edd3735fea89.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/62ed/live/89169aa0-f2ad-11f1-b68f-dbee3135a29e.jpg",
       "image_credit": "",
       "image_source": ""
     },
     {
-      "headline": "NY Fed finds moderating expected inflation and anxiety over finances - Reuters",
-      "summary": "The New York Federal Reserve reports that Americans' expectations for inflation have moderated and anxiety about personal finances is easing. This suggests some improvement in economic sentiment despite lingering uncertainties.",
-      "why_it_matters": "Lower inflation expectations can reduce pressure on interest rates and consumer prices, potentially stabilizing economic growth and household budgets.",
-      "perspective_one": "Economists optimistic about these trends see them as evidence that inflation control measures are effective and may prevent recession.",
-      "perspective_two": "Skeptics caution that many households still face financial strain from high costs, and unexpected shocks could reverse sentiment quickly.",
+      "headline": "What I saw in Kyiv\u2014and how Ukrainians want the war to end - Atlantic Council",
+      "summary": "An Atlantic Council report from Kyiv outlines local perspectives on the ongoing Ukraine conflict and citizens\u2019 hopes for a peaceful resolution. Ukrainians express a desire for sovereignty and a stable end to war despite ongoing hostilities.",
+      "why_it_matters": "Understanding Ukrainian public opinion helps inform diplomatic strategies and international support efforts in resolving the conflict.",
+      "perspective_one": "Many Ukrainians prioritize regaining full territorial control and security guarantees to prevent future aggression.",
+      "perspective_two": "Some advocate for negotiated compromises to achieve peace swiftly, even if it means concessions.",
       "uncertain": "",
       "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ2U1V1BSQjRiN2hNZVZKQUFOMXlNRUh1WWhCWlZMOTRwQ0Z5enMxUkQzdkFoMFFIbXRzUnVpSnJ5dU40VnZ1UW9IMlZNNUpsS1RpZ0NCNE5RU0xqTTVxTlE4ZV9nMVFTNWxuX281TURCN1B3SWlGeEVOY0IzNkIwc3R3QzE4eDlWY0c4cXZuczYyUHpfVGxFNDBaZGJpb2RJM0tWME54TE1lUUJ1RlE?oc=5",
-      "source": "Reuters Middle East",
-      "published": "Mon, 07 Dec 2026 16:08:40 GMT",
-      "category": "Middle East Affairs",
-      "image": "",
-      "image_credit": "",
-      "image_source": ""
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ0VzTmxmeHI0WWhoSlNLS2hmZ1d4WjBzMGlnVnFEd3l6MTBYZXI2YU1HV3ZBZVZEY09ST05yLUlTTXNHdlFfcE1nU2lTQm1BdkJ1bG02ZkhXOEFEUzR6ekE0OU8tU3UzRGdFVnMwaldSRUJoTml3MkhNOHA0cWljMG9XazJRdV9GZklPTjVFQjBBTHIzeEM0TTB3S2tJVVBpQlFF?oc=5",
+      "source": "Conflicts & Security",
+      "published": "Tue, 08 Dec 2026 13:57:26 GMT",
+      "category": "Conflicts & Security",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/North_Atlantic_Council_Youth_Session%2C_Kyiv%2C_July_5%2C_2024_-1.jpg/1280px-North_Atlantic_Council_Youth_Session,_Kyiv,_July_5,_2024_-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_credit": "Wikimedia Commons \u00b7 usembassykyiv \u00b7 Public domain",
+      "image_source": "https://commons.wikimedia.org/wiki/File:North_Atlantic_Council_Youth_Session,_Kyiv,_July_5,_2024_-1.jpg"
     },
     {
-      "headline": "STAT+: Public health leaders approve new definition for measles-associated deaths",
-      "summary": "A public health council has adopted a revised standard definition for deaths linked to measles, aiming to enhance monitoring of the disease\u2019s mortality impact. This change seeks to improve consistency and accuracy in measles-related fatality reporting.",
-      "why_it_matters": "Accurate measurement of measles-associated deaths is critical for targeting prevention efforts, allocating resources, and evaluating vaccine effectiveness globally.",
-      "perspective_one": "Supporters believe the new definition enables clearer data collection to better understand and combat measles mortality.",
-      "perspective_two": "Some experts worry that changing definitions could complicate comparisons with past data or affect perceived progress.",
+      "headline": "Senate turns away effort to reject Trump\u2019s nuclear deal with Saudi Arabia - Alaska's News Source",
+      "summary": "The U.S. Senate rejected a measure seeking to disapprove former President Trump\u2019s nuclear cooperation agreement with Saudi Arabia. The decision maintains the deal intended to advance peaceful nuclear energy collaboration despite political controversy.",
+      "why_it_matters": "Upholding the agreement impacts U.S.-Saudi relations and nonproliferation efforts in a geopolitically sensitive region.",
+      "perspective_one": "Supporters claim the deal strengthens strategic ties and provides safer nuclear energy options for Saudi Arabia.",
+      "perspective_two": "Opponents worry it could enable nuclear weapons development and reduce U.S. leverage in Middle East peace and security.",
       "uncertain": "",
       "confidence": "Reported",
-      "url": "https://www.statnews.com/2026/12/07/new-definition-measles-associated-death-council-state-territorial-epidemiologists/?utm_campaign=rss",
-      "source": "STAT Health & Medicine",
-      "published": "Tue, 08 Dec 2026 01:10:34 +0000",
-      "category": "Health & Medicine",
-      "image": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2306274444-1024x576.jpg",
-      "image_credit": "",
-      "image_source": ""
-    },
-    {
-      "headline": "How AI breakthroughs are scrambling cybersecurity - WBUR",
-      "summary": "Recent advances in artificial intelligence are disrupting traditional cybersecurity approaches and creating new security challenges. AI-enhanced attacks and defenses are rapidly evolving, forcing cybersecurity professionals to adapt strategies.",
-      "why_it_matters": "This transformation alters how organizations protect data and infrastructure, with potential risks of more effective cyberattacks alongside improved defensive tools.",
-      "perspective_one": "Advocates emphasize AI\u2019s potential to automate threat detection and response, improving cybersecurity resilience at scale.",
-      "perspective_two": "Critics warn that AI also empowers attackers to launch sophisticated, harder-to-detect intrusions, escalating an arms race in cyber threats.",
-      "uncertain": "",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9mVWNvNnRYR2M5UGxYbURKeGM1ZVRmU0RIUGRKQUl5WXd6WFppN1FVb24wa2tIQ3pyOGZzY0s0Tk1JMGxjTjJHLW5uY2xXT3BBa0FyazNadGV6UklqMVFqQlpDcHBSQ2I3Z0U4?oc=5",
-      "source": "AI & Technology",
-      "published": "Mon, 07 Dec 2026 17:06:18 GMT",
-      "category": "AI & Technology",
-      "image": "",
-      "image_credit": "",
-      "image_source": ""
-    },
-    {
-      "headline": "Consumers expect inflation to ease, but another concern is growing - Fox Business",
-      "summary": "Consumers anticipate a decline in inflation levels soon but express rising concern about other economic issues, such as job security or debt. This shift in worry indicates evolving financial priorities even as price pressures moderate.",
-      "why_it_matters": "Changes in consumer expectations influence spending behavior and can affect economic recovery, demand, and policy responses.",
-      "perspective_one": "Some analysts believe easing inflation will restore consumer confidence and boost economic growth.",
-      "perspective_two": "Others note that growing non-inflation concerns could dampen spending and prolong economic uncertainty.",
-      "uncertain": "",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWVVVek9BOGZuSmtLcXZLNXc3aFc4dUJUMVhCd29aRklUd0pQUGFrNFRaaE1pc1lkN2dLbEZIcXA5N0NZTXM3eUlFdExZdTZHRzlGNXNaS1Z6SnFvblZ1aG1KRW1oMnBRRUdUUVFyZjNfb0trYzQ1NW53b3ZDMk4ySTJ5X0JlYkpqWlM3R1BVMk5LX1ZUTXfSAZsBQVVfeXFMTXNjeUw0OS1aSkxzaG5WcHVjdUw5M0QtN0l1S09DMjUwM3lRUHZaMHNQaHJZRUJnV21CcVg0RWxtcHBaWThUSGZFcC1nNm02amc1cEJtUElneTduWGEyeUZyQlhkUUszMi1iT1lzZEZtVjkxbWxwbm1sM3lfRXlnaktBTkM5bWUzcDNoejViWHUzcThucndQZVl3QTQ?oc=5",
-      "source": "Business & Economy",
-      "published": "Mon, 07 Dec 2026 21:04:00 GMT",
-      "category": "Business & Economy",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/5/54/Consumer_Business_Magazines_panel_%281816333576%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "image_credit": "Wikimedia Commons \u00b7 Rex Hammock from USA \u00b7 CC BY-SA 2.0",
-      "image_source": "https://commons.wikimedia.org/wiki/File:Consumer_Business_Magazines_panel_(1816333576).jpg"
-    },
-    {
-      "headline": "Nick Saban reveals \u2018biggest surprise\u2019 in College Football Playoff Field - Lyndy's Sports Annuals",
-      "summary": "Nick Saban identified an unexpected team as the biggest surprise qualifier for the College Football Playoff. This insight offers perspective on shifting competitiveness and team performance in college football.",
-      "why_it_matters": "Surprise entrants in major playoffs can upset predictions, alter fan expectations, and influence program funding and recruitment.",
-      "perspective_one": "Saban and supporters see this team\u2019s inclusion as a testament to strong coaching and player development.",
-      "perspective_two": "Critics question whether the team truly merits a playoff spot versus more consistent contenders, debating selection criteria fairness.",
-      "uncertain": "",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORmtsaTZwOEtwTlFLWFJlRDluTURmQWlkN2VXakpiNW1ITXhPNEtROU9kbENUTmU2dHAzWWw3X0dDaUgwVFlFZ1JtMVAtRnM4cDhnOGhqWlJSNDhqZm9vNEN0d0k1Z3FzNlZXNVlkVWhDaUdJWnAzMnRvZmNoczJsak5ycUdjdVZDWmUySDJKd3lPb19tSTlTRVk5SngxS1hLN0lwU29ORFdKUFEtOE5NYm1xZy1ydU83R0kxUDY2cmxyeHc5UEpJ?oc=5",
-      "source": "College Sports",
-      "published": "Mon, 07 Dec 2026 14:03:00 GMT",
-      "category": "Sports",
-      "image": "",
-      "image_credit": "",
-      "image_source": ""
-    },
-    {
-      "headline": "The Latest: Supreme Court declines to review case of Illinois politician convicted of corruption - Idaho State Journal",
-      "summary": "The U.S. Supreme Court refused to hear an appeal concerning an Illinois politician's corruption conviction, leaving the lower court's decision in place. This upholds accountability for public corruption within the state's political system.",
-      "why_it_matters": "Supreme Court decline reinforces legal consequences for corruption, potentially deterring misconduct and promoting political integrity.",
-      "perspective_one": "Advocates insist strict enforcement is essential to maintain public trust and uphold lawfulness in governance.",
-      "perspective_two": "Some critics argue the legal process may have been too harsh or politically motivated, raising concerns about fairness.",
-      "uncertain": "",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNbERfaXktQmRyOVNKeVNUWjdEc2U0blNxMnU1Z1YwN29TaW5NWEI0azBKN2ZUZzFIcmI0Qm10dUZLenZ2X3dSWnFiTFhDTEx1UVZjWjRXYTU2bV9Vb3JqaTNWdTI1Y0h1ekM3c25pVnBhb2FDSU5CcVk1b0dicjE1X0VYbE5jRTJTOENFZ0NMZUZqZ1lIY1lmWUZDMy1CRExnbEhQcTRvcjJKazBWTW01LTVVNzI2c09Tb0RFRlk2dEFSZjdiSG5TZ3JkTGJkajY5V0U1M2s4NmhlN2lkSnVxUVQ5WFZiZjk3Q3JORlZGQWMzeGJUWE04OUxURmlMb1dldzNkVW9YQXNEX2dLbUZZelRCYjhLbDA5akMzc29R?oc=5",
-      "source": "U.S. Politics",
-      "published": "Tue, 08 Dec 2026 00:49:26 GMT",
-      "category": "U.S. Politics",
-      "image": "",
-      "image_credit": "",
-      "image_source": ""
-    },
-    {
-      "headline": "Where does Congress stand on avoiding a government shutdown? What to know - Yahoo",
-      "summary": "Congress remains divided as the deadline approaches to avoid a government shutdown, with negotiations ongoing. Lawmakers are seeking compromises on budget and policy conditions to keep federal operations funded.",
-      "why_it_matters": "The outcome affects government functionality, public employees, and citizens relying on federal programs, while exposing political fault lines.",
-      "perspective_one": "Certain legislators insist on spending restrictions reflecting fiscal conservatism as a condition to approve funding.",
-      "perspective_two": "Others prioritize preventing service disruptions, advocating for full funding and fewer limitations at the deadline.",
-      "uncertain": "The final decision hinges on last-minute bargaining outcomes and willingness to compromise.",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONHFoZ1Z5Qk9VWTNnM3lhTjNsU2YwVHA2ZUs3dWpkM1A4T2l4MDBPVWlBWG5SQUxEeEQ3cHdkeEY3bEVZcDZqeF8yZG1Oc2NoeHVWajZQQjNKN1N5SUVIeDh3d2s1a05iaHVGWDc4Q0llTFNHMHVHSlJDRXFTLThzRjQ0MFN1Zi1GbXhMWmFsZTR6TnJyR1VqM3pB?oc=5",
-      "source": "USA Today Politics",
-      "published": "Mon, 07 Dec 2026 21:12:31 GMT",
-      "category": "U.S. Politics",
-      "image": "",
-      "image_credit": "",
-      "image_source": ""
-    },
-    {
-      "headline": "Trump wants to fund his arch with TikTok settlement money. Critics call it illegal",
-      "summary": "The White House confirmed plans to use $300 million from a TikTok privacy violation settlement to finance President Trump's planned arch in Washington, D.C. Critics argue this use violates settlement terms and raises legal and ethical concerns.",
-      "why_it_matters": "Allocation of settlement funds in this way sets precedents for government accountability, public spending priorities, and enforcing privacy protection settlements.",
-      "perspective_one": "Supporters claim funding the arch uses settlement money for public benefit and historic legacy projects.",
-      "perspective_two": "Opponents contend the settlement should support consumer privacy measures, not private constructions, questioning legality and ethics.",
-      "uncertain": "",
-      "confidence": "Reported",
-      "url": "https://www.npr.org/2026/12/07/nx-s1-6067974/trump-arch-tiktok-settlement-money",
-      "source": "NPR U.S.",
-      "published": "Mon, 07 Dec 2026 16:38:10 -0500",
-      "category": "U.S. News",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7960x5307+0+0/resize/7960x5307!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F51%2Fbe%2Fda6d34584554b4b8f3778382c84f%2Fgettyimages-2300894767.jpg",
-      "image_credit": "",
-      "image_source": ""
-    },
-    {
-      "headline": "Oil Touches Two-Week High After Drone Attack on UAE Nuclear Power Plant - EnergyNow.com",
-      "summary": "Oil prices reached a two-week peak following a drone attack targeting a nuclear power plant in the UAE, raising concerns about regional stability and energy supply. This incident adds geopolitical risk that heightens uncertainty in global oil markets.",
-      "why_it_matters": "Increased oil prices impact energy costs worldwide, affecting transportation, manufacturing, and inflation, while instability in the Middle East threatens supply continuity.",
-      "perspective_one": "Energy analysts emphasize the attack as a direct threat to critical infrastructure, justifying price spikes as risk premiums.",
-      "perspective_two": "Others caution that market reactions may be overly sensitive and that underlying supply-demand fundamentals remain balanced.",
-      "uncertain": "",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOFR4cExqSkJkMUFiVmlJTTFvN3lQeUZKT1ZYRWlGTldSQ19Zc3pjU2pSeXZUZGQwb3JfaFZyWXFteU03aTRtaUY5aVhkLXBiTXdLMU9EaWpZU1Z4ekRLck1QTVRvdE95Ml9ramNEVTlWUW9MVEFtR3BTakRCRzlEd2tRNXJ1LVJtSnBHT05oSUdWeVpuYm1aSFJrc2JTZTJaSUUtcQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRkx0NXY0QUpwLTBvanhHNEZpelpXNmtOSWc5T3E3VEFfcjA2TnZlaE1zV2c1QlI1NW1uRm1rRTYzdEc1bzdROF9ndXAyVHJtNmJacDBfd1ZmaWZGTm5HZS1RMVBPVy1IWS05bFBzcFdjbU1uYzhVUVVzNC15UC1pbHB5OUZHTzlFVThiSmdmZjhNWjhBbERiRGZIbW9XX0xUNVVYWGdTczBOYnZ6bXZ4RVA3bnJJZw?oc=5",
       "source": "Arab News Middle East",
-      "published": "Mon, 07 Dec 2026 15:01:39 GMT",
+      "published": "Wed, 09 Dec 2026 00:25:00 GMT",
       "category": "Middle East Affairs",
       "image": "",
       "image_credit": "",
       "image_source": ""
     },
     {
-      "headline": "Seceon CEO Chandra Pandey Receives Business Trailblazer Award at 10th Annual New England Choice Awards - INDIA New England News",
-      "summary": "Chandra Pandey, CEO of Seceon, was honored with the Business Trailblazer Award at the 10th Annual New England Choice Awards, recognizing leadership and innovation in cybersecurity technology. This accolade highlights growing recognition of AI-driven security solutions.",
-      "why_it_matters": "This award spotlights emerging leaders shaping cybersecurity advancements vital for protecting digital infrastructure and enterprises against evolving cyber threats.",
-      "perspective_one": "Industry supporters see this as validating AI's transformative role in enhancing real-time cybersecurity defenses.",
-      "perspective_two": "Skeptics question the dependence on AI alone, emphasizing the need for comprehensive strategies combining technology and human oversight.",
+      "headline": "Many animal drug studies continue years after FDA approval - News-Medical",
+      "summary": "Many studies of animal drugs continue for years after the FDA grants approval, revealing ongoing safety and effectiveness monitoring. This extended research helps gather real-world data beyond initial clinical trials.",
+      "why_it_matters": "Continued studies post-approval ensure veterinary drugs remain safe and effective, safeguarding animal health and consumer confidence.",
+      "perspective_one": "Proponents see ongoing research as essential for detecting rare adverse effects and improving treatment standards over time.",
+      "perspective_two": "Critics challenge the costs and motivations behind prolonged studies, questioning regulatory burden and commercial interests.",
       "uncertain": "",
       "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTG1zdGhzN1FVZDhoUUh2RUdOQVE3Q0VBeXlHYVV2dHgwRHgxRHpCTl9iT3o0alVzTkdEbWRTZWFKelQ1RW5NUWIzci1rQzZyQmNiaGVORzN5SGZWa3VoRS13MjJMZW5fLXhZTWsyelA0RUJxVmRRU2hsMHI1Sjc2Zl9DaS16VVlBM182YTBNdHVPcWdJSW9fcTdwNXV3UDJsWEsxaVVodTFEVE11SXFBdjd3ejZHVnJUYUVlbzlwbEVKWXB2OGZjZWFYSQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONmkxTHB3ekhrN0w1NWtyN3BfV2FYejU1RngwMm5ITXpzaUttRFViektTcVlwamE5QTZjSElZSFlSWDR2LUpHQ0g5NDlOcmM3M2E2Z3RPem9xaDFQdWVGbGpTX1ZBNEdRVDFXNjdpTHEwOVczOHlOMmpWUzhjY0N1ekZ0Yjljd2x1S1AtcGtmWncxMEdfeklZR2FvclJWNW1XYlhGdzlBaXFYQQ?oc=5",
+      "source": "Health & Medicine",
+      "published": "Wed, 09 Dec 2026 02:13:00 GMT",
+      "category": "Health & Medicine",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Dinner_with_Richard_Dawkins_and_CFI..._like_a_candle_in_the_dark.jpg/1280px-Dinner_with_Richard_Dawkins_and_CFI..._like_a_candle_in_the_dark.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_credit": "Wikimedia Commons \u00b7 Steve Jurvetson \u00b7 CC BY 2.0",
+      "image_source": "https://commons.wikimedia.org/wiki/File:Dinner_with_Richard_Dawkins_and_CFI..._like_a_candle_in_the_dark.jpg"
+    },
+    {
+      "headline": "Carahsoft to Distribute Axway Amplify AI Governance Software - ExecutiveBiz",
+      "summary": "Carahsoft announced it will distribute Axway Amplify, a software platform focused on AI governance. This partnership aims to help organizations manage AI risks and compliance amid rising use of artificial intelligence.",
+      "why_it_matters": "Effective AI governance software supports responsible AI adoption by addressing ethical, security, and regulatory concerns in public and private sectors.",
+      "perspective_one": "Advocates emphasize that integrated governance tools are vital to prevent AI misuse and build trust.",
+      "perspective_two": "Critics caution that technological solutions alone cannot fully address AI\u2019s complex social and ethical challenges.",
+      "uncertain": "",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeTRhWXBCaWpEWHlaRnVkVW1WWEZDcjFwTlJENFd4S2YwS1lNTWtyYWp6Tmc2TTkzdXJXc3pOYWpjdFVtck9uYXQ2aTk3QUh6UW9zbk4tVHozZ0JadDhCLXVaU3F2d21ERkFGSGdLbnFHRU5BdmtSWklNbklKYXhnMnBxQ0FjQU9jWGdIbmJWQmczMV9rdUowd3RETQ?oc=5",
       "source": "AI & Technology",
-      "published": "Mon, 07 Dec 2026 15:00:53 GMT",
+      "published": "Tue, 08 Dec 2026 16:52:19 GMT",
       "category": "AI & Technology",
       "image": "",
       "image_credit": "",
       "image_source": ""
     },
     {
-      "headline": "Fed Rate Hike and Inflation Data Put AI Stocks to the Test - JournalArta",
-      "summary": "Recent Federal Reserve interest rate hikes and new inflation data have created uncertainty for AI-related stocks, affecting investor confidence. The sector faces pressure to demonstrate resilience amid tightening monetary policy and economic volatility.",
-      "why_it_matters": "Performance of AI stocks amid economic shifts influences technology funding, innovation pace, and broader market trends impacting tech-driven industries.",
-      "perspective_one": "Supporters believe that long-term AI growth prospects will overcome short-term economic headwinds, rewarding patient investors.",
-      "perspective_two": "Critics warn that rising costs and slower growth may stall AI advancements if financial support falters.",
+      "headline": "The life and times of Warren Buffett (1930\u20132026) - World Socialist Web Site",
+      "summary": "Warren Buffett, the renowned American investor and philanthropist, passed away in 2026, ending a 96-year life marked by decades of financial influence. His legacy includes reshaping capitalist investment philosophy and notable charitable giving.",
+      "why_it_matters": "Buffett\u2019s death marks the end of an era in value investing and challenges successors to uphold his approach to sustainability and philanthropy.",
+      "perspective_one": "Supporters praise Buffett\u2019s ethical investment style and long-term vision as a model for socially responsible capitalism.",
+      "perspective_two": "Critics argue his wealth accumulation symbolizes systemic inequalities despite philanthropic efforts.",
       "uncertain": "",
       "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObWkxenZsbVlHcXFlWjNNdnVyaHBlTnZLbG1yYjFSV3AyS1plc0FMZFlPX0lQSnctSHc2bTV1cEEwX1JDTV8xT0lFZkFkc19oejJyMEFKbEJTTl9ZdV9pd3V2WjA4MGp2b0VnUXpiRk5GQ3E3dlp2R3VqQ21SY0RTUmN5N0VMakRSbFE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEci1nS1BRQjExMHFfeVMtSGRVazdFZE5TSG56TFduSjdTeTNoNnU3ZlEzOHRvWnQ5c1dibWF0aGg1X3RmRlVfUlAweUZkWkVVVTRaMmRCN2w4YUlQS1RlVW5qM1NoZ2NM?oc=5",
       "source": "Business & Economy",
-      "published": "Mon, 07 Dec 2026 18:46:14 GMT",
+      "published": "Wed, 09 Dec 2026 03:23:44 GMT",
       "category": "Business & Economy",
       "image": "",
       "image_credit": "",
       "image_source": ""
     },
     {
-      "headline": "Scott Boras fires warning shot at MLB owners in escalating salary-cap war - Yahoo Sports",
-      "summary": "Agent Scott Boras publicly criticized Major League Baseball owners regarding ongoing disputes over a proposed salary cap, escalating tensions in contract negotiations. This conflict threatens to disrupt future player agreements and league operations.",
-      "why_it_matters": "The dispute could lead to strikes or lockouts, affecting professional baseball's economic health, player salaries, and fan engagement.",
-      "perspective_one": "Boras argues that owners\u2019 attempts to limit salaries undermine players' earning potential and the sport\u2019s competitive balance.",
-      "perspective_two": "Owners maintain salary caps are necessary to control team expenses and ensure financial sustainability across the league.",
+      "headline": "United States: U.S. Department of Education Approves Workforce Pell Grant Program in Missouri - The St Kitts Nevis Observer",
+      "summary": "The U.S. Department of Education approved a Workforce Pell Grant program in Missouri to support low-income adults accessing career and technical education. This initiative expands financial aid for workforce development aimed at closing skill gaps in Missouri\u2019s labor market.",
+      "why_it_matters": "Workforce Pell Grants enable greater educational opportunity for adults, helping address regional workforce shortages and promote economic mobility.",
+      "perspective_one": "Advocates highlight the program\u2019s potential to upskill underserved populations, boosting employment and local economies.",
+      "perspective_two": "Critics question if funding and program design sufficiently target the most vulnerable populations and meet industry needs.",
       "uncertain": "",
       "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY0tMMEhIR2dzZnVQZFJMTDdBLW1nRFVnNUFpSmxjRTdyYVFlRXpQRl9NRE1kSzdRYXZ4OHhNa0hqVHRwTlhRVHBsRUFXb09CUzhJZkpYcXNBdTZHbGVYQzBCc09rdWZnVThjZHR4blA4SVdTTHpfRmVsRGlxZTF4UU5MMFlwRXBFN3g0?oc=5",
-      "source": "Yahoo Sports MLB",
-      "published": "Tue, 08 Dec 2026 01:40:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOU2NkdlpjbzlnN0t6S2E2LVpldUM1Rjd4R0hUTzFSN1dJaXJlUDNzRDY1WnVyMldPbklrYjR3czZxTWZORUpfa3laci14RHQzNkROM0RyYXIwcHBiN0haTDJQNWRSRmdlUzdRcnRaejVMMktra25ZRTlCMjAxTEZxeUlOU285dEpNcDZBbnFjcFA0eVdiVlIwdmdYV3gtMDdMV3F5M1k2UEhGTVNNYVNMdVlBVzRseG5zN0U2NklONEhiU2pGNUc0TTFmQXY?oc=5",
+      "source": "U.S. News Society",
+      "published": "Wed, 09 Dec 2026 01:34:44 GMT",
+      "category": "Society & Culture",
+      "image": "",
+      "image_credit": "",
+      "image_source": ""
+    },
+    {
+      "headline": "Ranking the College Football Playoff\u2019s 25 most likely national championship games - The New York Times",
+      "summary": "The New York Times ranked the 25 most likely matchups for the College Football Playoff national championship games, analyzing team performances and projections. These forecasts shape expectations for fans, programs, and broadcasters ahead of the playoff season.",
+      "why_it_matters": "Ranking potential championship games informs strategic decisions by teams, influences sports betting markets, and engages the collegiate football audience.",
+      "perspective_one": "Fans and analysts rely on such rankings to anticipate competitive and commercially valuable matchups.",
+      "perspective_two": "Some critics argue that rankings can create bias and pressure, possibly affecting team strategies and player performance.",
+      "uncertain": "",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQd3hETEV2VkU4Qmx6UDV2ZVk3MGJBSmMzTlhvYnVXWWh3T2ZWcHcwblpkWHhhMEp6aG14ekNPeVVaM0lGQTZDeXdUbS1BUFBqdWcyMDFhb1hOWlZ6eWt0SnZwZHdLeV9ES3U3cVFkTU5zTDFkcFQ1R1EtekVZUUJfdW9VYlZCbm10RmhFMHNDalUyNlpfYk5N?oc=5",
+      "source": "Major Sports",
+      "published": "Tue, 08 Dec 2026 13:29:25 GMT",
       "category": "Sports",
       "image": "",
+      "image_credit": "",
+      "image_source": ""
+    },
+    {
+      "headline": "Nearly 200,000 Acorns Collected to Rebuild Appalachian Forests Devastated by Hurricane Helene",
+      "summary": "Volunteers collected 193,664 acorns across the southern Appalachian region to restore oak woodlands destroyed by Hurricane Helene in 2024. This large-scale seed gathering involved cooperation among multiple agencies to promote forest regeneration and ecosystem recovery.",
+      "why_it_matters": "Restoring native forests enhances biodiversity, stabilizes soil, and supports economic resources critical to Appalachian communities.",
+      "perspective_one": "Conservationists emphasize the importance of proactive restoration to mitigate long-term environmental damage and climate impacts.",
+      "perspective_two": "Some question the sustainability and scale of seed collection efforts relative to ongoing natural disturbances and funding constraints.",
+      "uncertain": "",
+      "confidence": "Reported",
+      "url": "https://www.goodnewsnetwork.org/nearly-200000-acorns-collected-to-rebuild-appalachian-forests-devastated-by-hurricane-helene/",
+      "source": "Good News Network",
+      "published": "Tue, 08 Dec 2026 19:30:55 +0000",
+      "category": "Good News",
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Volunteers-gather-acorns-with-mechanical-rolling-harvesters-credit-US-Forest-Service.jpg",
+      "image_credit": "",
+      "image_source": ""
+    },
+    {
+      "headline": "Watchdogs Call on Congress to Pass the Banning Congressional, Presidential, and Judicial Stock Trading Act - POGO | Project On Government Oversight",
+      "summary": "Watchdog groups urge Congress to pass the Banning Congressional, Presidential, and Judicial Stock Trading Act to prohibit stock trading by lawmakers, top executives, and judges. This legislation aims to reduce conflicts of interest and increase public trust in government.",
+      "why_it_matters": "Passing this act would strengthen ethical standards by preventing insider trading abuses and enhancing accountability across government branches.",
+      "perspective_one": "Advocates argue bans are necessary to eliminate the perception and reality of officials profiting from privileged information.",
+      "perspective_two": "Opponents contend such restrictions may infringe on personal financial rights and dissuade qualified individuals from public service.",
+      "uncertain": "",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQV0tiMTlyNjFUS2ZycFJ6V1BxZk5Wby1MNGI4c1RfbHc3WUVwSkZNM0Njdk9EOHk4d3VoYUdLVm5ja3IyMFhRa3VNSWZRTFVpclNSbUdpSjh6dmpOZURTUGVVTFRubm1sWklFZ045MEQwU0xnZktqaTZVa0d0Y3VGYm8tMS1ob0QzdzNRdmpicEp4b0hPNTNFUlZ1eUhiWG9lakVZcFk0bUhIUFBYMEVWYklQUmZBT3ZIVW16VHFlbFgzRURseFpnT1o4Rm44dHRMTXZ5Wm1saVRraWh6eUp3?oc=5",
+      "source": "U.S. Politics",
+      "published": "Tue, 08 Dec 2026 20:30:00 GMT",
+      "category": "U.S. Politics",
+      "image": "",
+      "image_credit": "",
+      "image_source": ""
+    },
+    {
+      "headline": "Supreme Court Weighs The Risks Of Restricting Voting Rights Even Further - AOL.com",
+      "summary": "The Supreme Court is considering the implications of further restricting voting rights, evaluating potential consequences on election access and fairness. This examination follows ongoing debates about federal and state roles in protecting enfranchisement.",
+      "why_it_matters": "The justices\u2019 decisions may shape future election laws, influence voter turnout, and redefine federal protections against disenfranchisement.",
+      "perspective_one": "Proponents of increased restrictions argue these measures prevent fraud and ensure election integrity.",
+      "perspective_two": "Opponents warn that tighter voting rules disproportionately harm minorities and suppress democratic participation.",
+      "uncertain": "",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRG5qeDRvSS1VNG1BTVZlTUg3ZVU2SndvQ3R4RGJ2aWdkdVBkRnJBZ21tV1RSRUZ0T2dGUzhxbU43S1lNOXRINE82T2F6R0t2bEV2RzhXMkszOFFVZkphVEdHcnZxYkhZMHpBWDdwWDBxODgwNDhvTlpPV2NxM3FZV0ZPekswc2ZLRHc?oc=5",
+      "source": "U.S. Politics",
+      "published": "Tue, 08 Dec 2026 22:33:21 GMT",
+      "category": "U.S. Politics",
+      "image": "",
+      "image_credit": "",
+      "image_source": ""
+    },
+    {
+      "headline": "Canada's Conservatives suffer another tough loss, but Carney faces warning signs",
+      "summary": "Canada's former central bank governor and Conservative candidate Mark Carney acknowledged his party\u2019s defeat in a Montreal special election won by the NDP. Despite his humility, this loss signals challenges ahead for the Conservative Party\u2019s urban electoral strategies.",
+      "why_it_matters": "The election result highlights shifting political dynamics in Canada, potentially affecting Conservative influence and policy direction in key regions.",
+      "perspective_one": "Supporters see Carney\u2019s involvement as a fresh approach to winning urban support and modernizing party appeal.",
+      "perspective_two": "Critics view the defeat as evidence of disconnect between Conservative policies and changing voter priorities in metropolitan areas.",
+      "uncertain": "",
+      "confidence": "Reported",
+      "url": "https://www.bbc.co.uk/news/articles/cm2d923dpn64o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC U.S.",
+      "published": "Tue, 08 Dec 2026 18:04:33 GMT",
+      "category": "U.S. News",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7f7f/live/c69c4770-f32b-11f1-be71-e7f20e05de79.jpg",
+      "image_credit": "",
+      "image_source": ""
+    },
+    {
+      "headline": "Ohioan hopes to fix President Ulysses Grant's 'disgraceful' tomb - Lexington Herald Leader",
+      "summary": "An Ohio resident is leading efforts to restore President Ulysses Grant\u2019s neglected tomb, which many consider in disgraceful condition. The project intends to preserve this historic site and honor Grant\u2019s legacy.",
+      "why_it_matters": "Restoring Grant\u2019s tomb preserves a key national monument, fosters historical education, and may boost heritage tourism in Ohio.",
+      "perspective_one": "Supporters emphasize the cultural importance of maintaining presidential memorials as symbols of national identity.",
+      "perspective_two": "Some view the restoration as a costly venture that must balance funding priorities with broader community needs.",
+      "uncertain": "",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBYUW5uYmhsZG5ZN2pTVlFUSnBfUG1KT21lWmlqU05ncjA4OVg1N3lFVFByNW12ZTJHRG5hR05kVzBvM1pFUGJSaUtva21DSUs4dlZSVWlHMUUyY1dPWHNRSzJDVnM4WXM5SWd0OFowMzBERlM2d0RhWmhHQ0pxUQ?oc=5",
+      "source": "USA Today U.S.",
+      "published": "Wed, 09 Dec 2026 03:05:07 GMT",
+      "category": "U.S. News",
+      "image": "",
+      "image_credit": "",
+      "image_source": ""
+    },
+    {
+      "headline": "World on borrowed time with AI safety, Microsoft warns",
+      "summary": "Microsoft president Brad Smith warned that the world should not wait for a truly catastrophic AI event before implementing safety measures. He stressed the urgency of proactive governance to mitigate escalating AI risks.",
+      "why_it_matters": "Early action on AI safety is critical to prevent potential harm from powerful AI systems affecting societies, economies, and global security.",
+      "perspective_one": "Smith and advocates argue that immediate regulatory frameworks can steer AI development responsibly and reduce existential risks.",
+      "perspective_two": "Skeptics worry that premature regulations may stifle innovation and impose burdensome costs on technology firms.",
+      "uncertain": "",
+      "confidence": "Reported",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published": "Tue, 08 Dec 2026 17:47:05 GMT",
+      "category": "World News",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ad6f/live/c5c01b70-f32f-11f1-99b6-a35a62fa4264.jpg",
       "image_credit": "",
       "image_source": ""
     }
@@ -246,166 +262,198 @@
   "more_stories": {
     "U.S. Politics": [
       {
-        "headline": "Supreme Court to decide if Arizona can require citizenship proof - Gray TV",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWmY4bzhCcGNfc3czcm01bnh6UnRrR2JHMi1oczNPZGFQNW1lbU80YTlhbGtxUzNSTHlSSzdqa3VPUElZa2VhdnZKUkpFODVkaVpIZ0NGZ1VIQTdhSmlXS0hXZ2g1RWQ0ZndWZXNoRlNWaTZISVdXZDg4dlV0NlFjWHpad1MtdWJaYUUzbVlsQWtGV1NuV2F4ZHN0YVdQdFBQVktuVDV1azNOUFU4OGc?oc=5",
-        "source": "U.S. Politics",
-        "summary": "Supreme Court to decide if Arizona can require citizenship proof Gray TV"
-      },
-      {
-        "headline": "Trump adds empty presidential portrait to White House colonnade teasing 2028 successor - The Hill",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYWVlUmFvekE3WEw4UE1MTHZqdHdJRUVDLUNtc3RpMkFGRV9ZZGhLbkhXZTV3bVVyMzhOMkxpVWFOaWxPTm5XSHE2SzZ1OTd6dEVvQkduNzllMkVZNk5UUTNaV2E4cm5vOVd0RTM4M3JfcmpXSk4yNHFfTmk4Y0hxUTVIV0Q?oc=5",
-        "source": "U.S. Politics",
-        "summary": "Trump adds empty presidential portrait to White House colonnade teasing 2028 successor The Hill"
-      },
-      {
-        "headline": "Trump threatens to withdraw Ukraine aid and US troops if Congress doesn\u2019t avert shutdown - The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVllkWVBycFdiVndVNWR1ckgwRC1jbUpaQkNoQmt4RG1IVmFEZVY2Q0NQVy1JTVJ1TUhfWl9DdUNwV2FmYUZmMTdieUJkbGlIYkxJc2ZyMXNlN0Q3aUxQOEt2elRyT1o5N3JpcVBGNGRWcjh1bGJ4S3VLcUJaNzZqcm1LTU5yREJpVnVqWGpKZkI?oc=5",
+        "headline": "Congress scrambles to avoid government shutdown looming days away - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5DTHNkYlVJMkJ0ZUhEN1MzYkxEbWdQVF82MG9ycGUxZGF3cVFZZ1ZrMmNvc0FTYV94amdGUk9JSG9IVEN1RjJsUTNfUms0dk9OS3N5WHhENy1qUFF0d1hGc1hweDZ1TmdmYk14SUxDS2hYeGfSAXhBVV95cUxOZHZCVkp3cWJSTkdnbFpDQjdWcXAtbGxzNC1Qd1E2aUJ0eWFOWElvMkswS0gzd21pMlRIVnV0WWFyNTVaaTBuZHp0cDlMUmktdWI4QWFoOV9YRF94c01YTXhYYTU4ZVY4UWV4MXEwNjdEZHRDb29RN2s?oc=5",
         "source": "USA Today Politics",
-        "summary": "Trump threatens to withdraw Ukraine aid and US troops if Congress doesn\u2019t avert shutdown The Guardian"
+        "summary": "Congress scrambles to avoid government shutdown looming days away CNBC"
+      },
+      {
+        "headline": "Democrats vow to break up Supreme Court\u2019s \u2018MAGA majority\u2019 - The Hill",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWHRtTlp4Mk9QYVVKV0NzMmRPMFBVdnBUUTVmdE5GZU1MTGJhSTU5SVROREliVjJOSUpVeVRSWHE5VFVjelp5OVR4N2l6VTF0b001a2hZdF94cXY1MzNqaDFUWnRNZzBNMVZtS3hFd2NqR1BzTmczX0pYU3hhTFhVdURIYWJ3OVhBamF5cDdhNVJkZ2dPNmk5YVhKV0tCcS1q0gGmAUFVX3lxTE95djhlc1RWeWNoLWZBUkFvRjh2QjhHMmY0SmREZmtBM2k0U2ppSVdQbXdaWk1nM0phQmowRE5uZUJLcEpMOWZGdzlvTUVFc2FySHFYRXFTNkxkdExnc052Ynl4OFVSTG9pUWtDT1JQYmo0X3NTV3JIUkRSVWFIcTRVTEFHTExDODdTaUJqNVUzQmhpcnFQakdnTXVRVDhaUE5uOGJnX0E?oc=5",
+        "source": "U.S. Politics",
+        "summary": "Democrats vow to break up Supreme Court\u2019s \u2018MAGA majority\u2019 The Hill"
+      },
+      {
+        "headline": "Supreme Court will consider deportations of people to countries other than their own - Alaska's News Source",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMnFXbXJ1Q0JBV0RxZ0xhRTdzZURkMVBpSnVPRDl6dUpLSE1DWEVURm0yTmpuc2hIYWVEWXBXeUpGMnI2R2dXWVh3V0lRR1lNdW9Jb3dHNlJlUmpLODJrYWxVUHNtRVdjbUZGMlh4TEthSnRxR3RkSWhfYklXcTNzUnUzV09HV2wxemViUGVwSUYxWmdjN0htT1BONXdvNWxzd2d3ZDAwQ2UzZXI0NTVhdnFGLTRoa3owTzVqS1BvUVdJazI0Z0NDSnNR?oc=5",
+        "source": "U.S. Politics",
+        "summary": "Supreme Court will consider deportations of people to countries other than their own Alaska's News Source"
       }
     ],
     "U.S. News": [
       {
-        "headline": "Four catches for Ryan Flournoy - Yahoo Sports",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZHhmSnBVN091dE9xbnBTZ3lweU8wMmVHaEw5SWV3YjdsZTAySXFNMy0zQjU1VkpNTGNxcGxQUkhLT3pITTN3dUtleUpGcEd6dUMtMS1kQVNFWGo2VGp5ZmhlRzFkb2VxOThFUzF4M0JnZ0pFb0d1UkdTeGhFdUpsMVNkbWhvQQ?oc=5",
-        "source": "USA Today U.S.",
-        "summary": "Four catches for Ryan Flournoy Yahoo Sports"
+        "headline": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
+        "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss",
+        "source": "BBC U.S.",
+        "summary": "President Trump has posted several AI-generated images of a proposed promenade in Washington DC."
       },
       {
-        "headline": "Nightmare performance for Dak Prescott - Yahoo Sports",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONlhEZTFlcU9rRmViNjNGVWZQYmNnamF6a29UaTRoNXprTnB0ZXpfRlRrV3hoMUlibld6NEw2VTdXTVNxRkNtdEFvb0ZUc21rMXowV1doVHhXZWQ0dUI3TGctYWdGSU1HVEFfUVFjRngzdXdmSVI0VldzSTZzVnlBNkZuSUZJbEdSMjVYNlItdDI?oc=5",
+        "headline": "Oklahoma lawmakers take $17B utility rate fight to U.S. Supreme Court - Wichita Eagle",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4xR24xY3c3cTRqWHJraDR3Z1VCb3N3QVI5VGdZU2hkc2RicExWUDN5dmhtYWZkc1dnSUlLOWJPUm9Bd2lFUi1wQWpBSVhmZ21EVkNuc1o0MldpMi1acVZQMGdGRGhRZ25YN2ljTDlBMWczaXB2RVd5NWVDQQ?oc=5",
         "source": "USA Today U.S.",
-        "summary": "Nightmare performance for Dak Prescott Yahoo Sports"
+        "summary": "Oklahoma lawmakers take $17B utility rate fight to U.S. Supreme Court Wichita Eagle"
       },
       {
-        "headline": "Azzi Fudd becomes UConn women\u2019s basketball\u2019s 25th Huskies of Honor player - Digg",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9LbGwxbzJtNkZJYm1xSlBic3dQOFRqTzJTcEVtOVBpcDlzSU84UjFpeDE1ZWRjd0hyUkdrQWw3aUVvaWZIUnQ0?oc=5",
-        "source": "USA Today U.S.",
-        "summary": "Azzi Fudd becomes UConn women\u2019s basketball\u2019s 25th Huskies of Honor player Digg"
+        "headline": "AOC isn\u2019t running for president. Which other Bernie Sanders\u2019 loyalists are stepping into the void? - Boston Herald",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVkhGbkRlUFl3TUdCVnRROFJSZklCWkFzTDFEd0Itb1EwejZ4azFIRmNkMEE5c0JoZ1pVMVMtTV9nTjhRSkU5bGRFWExkUTFTQXB1dHk1dGNGdGQxdlFETXcyWnBoWThnZE1OZTlJVnJMSG9CWkdlSmFwM2VULU42MXhSd2VCbnlkMWNWcno0a3ZOc0N2ZG5Gc0IxQ0RzSXdjZ19F?oc=5",
+        "source": "Associated Press U.S.",
+        "summary": "AOC isn\u2019t running for president. Which other Bernie Sanders\u2019 loyalists are stepping into the void? Boston Herald"
       }
     ],
     "World News": [
       {
-        "headline": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-        "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline."
-      },
-      {
-        "headline": "2026 Ebola outbreak in Central Africa - Britannica",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE81eFIxVFlfNlk5SFdGZDRyN0JjQ2RWVlB0Y2Q0VkJIaTUyWjV5TXVNbmUxRnJycVFSZ1VwMGl4SkhkS0FXT0ZWbkNSeTQxLVlSYTZvT29FWmFyeGhuRzd6WWhMbmJTMEJZZHE3elgwUkdFb0hGdEppdlFn?oc=5",
+        "headline": "Volkswagen board split over using Chinese software in Europe, sources say: Reuters exclusive - BNN Bloomberg",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOd05ld2cwR3VrOGVkclBwMk9RcUhFbmR2bVVzelRGRk9JSFM5bTRadDVabDhKZHVja2pTTklHOWlJQzZJZ3FTOFR4dExRRzFCdUhFYlVKZXBEU1lDelc2cnROcC1kVElKNF9EVExFLV9TWFE1dmNsTXFZNFBFZ0dtQVpYNnBjc3BzTEhzaHdES3dqRi1IYmJRUXByUHZPajlxaEZ6LXJaN2p6THVsUEZCaVdUa1VZeVlCRUJJX1BNdzluZTl6dERjbHQ2VThuMzI0ZENrZDViRmw5VmJkbl9OdHdfY2Y3SDBm?oc=5",
         "source": "Associated Press World",
-        "summary": "2026 Ebola outbreak in Central Africa Britannica"
+        "summary": "Volkswagen board split over using Chinese software in Europe, sources say: Reuters exclusive BNN Bloomberg"
       },
       {
-        "headline": "Nvidia shares fall further as Huang's affair delays financial filing",
-        "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "summary": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair."
+        "headline": "Letters to the Editor: Don\u2019t just fight the consequences of global warming. Stop it at the source - Los Angeles Times",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNmFjNl9PNktZZFhzLV9JLUpOVXp3VXFYNFo4c1A5UTFIYWppak9ZSEtZbDlUSTBGb3NwRGhHcUdvVzduS2NtaGRVMk8ybVJmdEhSUHBTdGY1ZWV1YmpzMXd0R1VaMC1TZkJWelk3elFac3lTRzhkbHlSOEl2YXlXNmVRNE5GbE1GaURmd3VVcng4c3BHM2ViY2dtNUtNLXJvc0E?oc=5",
+        "source": "Associated Press World",
+        "summary": "Letters to the Editor: Don\u2019t just fight the consequences of global warming. Stop it at the source Los Angeles Times"
+      },
+      {
+        "headline": "SCOTUS weighs voter registration case. And, Trump to use TikTok settlement for arch",
+        "url": "https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors",
+        "source": "NPR World",
+        "summary": "The Supreme Court will hear a case focused on two provisions of Arizona's voting law. And, the White House said Trump's arch is expected to be funded with $300 million from a TikTok settlement."
       }
     ],
     "Conflicts & Security": [],
     "Middle East Affairs": [
       {
-        "headline": "Nvidia lawyer says Megaspeed raised no 'red flags' during customer review - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOWdaZS1hdlZUWUNLdG1lTnpJbXUxV1FXWXJ6YTNLQUNYWHoyY2lEa1JpalFzSGQyLUVTY0s0WnA1ZHhMTXQ0U3hKQUtJZ2N3WGYzUTZKVF9jT2FKV21jREpzRHZvN0x4STFxc2k4OHR2bXF5czZ5RE1QbUtoaXA0NTk3LU5FTV9IR09YeG9vM1JldTVfbTZqSlAzRm9qV1FJMERJZDVhT3laeC1uaXdqdDNiM2d2bUVPbDVZ?oc=5",
-        "source": "Reuters Middle East",
-        "summary": "Nvidia lawyer says Megaspeed raised no 'red flags' during customer review Reuters"
-      },
-      {
-        "headline": "Middle East latest: Iran's Foreign Minister to visit Iraq this week - The National",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOakF5SDJhMkpCQ3MyUlA0TU9lRnVPYzlneEwtYm1IX001ZE14ellDd0pOcW50UEtXNFNMak9ObERNUHpvU3BJaVI4eDh0bjlyRWZoZDBQdTNlQy12WUNCMTZra1hZVmltbDB3eGhxNFNxQ2N5TEdUWFFnUFRqVWRfdjhWSUc1aTlULUFoQ25yWF9fQ08tMVE?oc=5",
+        "headline": "Iran war live: Houthis issue evacuation warning for Kingdom Tower in Riyadh - Arabian Business",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5",
         "source": "Middle East Affairs",
-        "summary": "Middle East latest: Iran's Foreign Minister to visit Iraq this week The National"
+        "summary": "Iran war live: Houthis issue evacuation warning for Kingdom Tower in Riyadh Arabian Business"
       },
       {
-        "headline": "Iran Blockade Fight Stalls Senate Bill to Avert Shutdown | Alhurra - \u0627\u0644\u062d\u0631\u0629",
-        "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5IUUZGNU5oM2VCcHkwN1NxWE9fRTBwU2NnNE1TbDg3QjROWXk3eWNJNWNxS0dzY2dYQ2RfeUFkdW5fQQ?oc=5",
+        "headline": "Saudi Arabia Briefly Issues Early Warning Alert in Jazan Province - US Muslims",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU0hRakpIRnNYQ0UwbEQxb0taMkl1M3FnMURvSWNUcVVYbEJBQ25USHNjX1pEZUFYcjVSU0hyUFBTQkd0TWRZaFdWVXJOMi1kMTZ2bWJydWNJMWRJRmhCb0tyNjJYRHhWMmR1R2gyOC0taUJYVThLcGZWWFJ3czNva2g2QXVfM3BTUExTMWxGZU9mbTNkSW91dzh0dkxTRFpWVGlpVXVB0gG2AUFVX3lxTE9fWTZueHZBSHB4eC0ybXVkMFBLakhKZXR0MzVORUE1dUdKd3NQQmxCTV9uSzRrZFo4THBleVF1OHlkZVViREVxM3FZc0ZSQ0s0cFJMMklZd2dOeWgtczJVZmppVW8wZlFlbmVFcnQtcmtkekc5MWw3VzF1NjBIUDl5a0RiNTRWY0JKVlkzLU9MVEZaZmlDcTlTcFp4VUNuR3JWWHZMNVRzN1MtSEFzT3hwYlEtd0hB?oc=5",
+        "source": "Middle East Affairs",
+        "summary": "Saudi Arabia Briefly Issues Early Warning Alert in Jazan Province US Muslims"
+      },
+      {
+        "headline": "Syrian returns near 4 million as UN warns of mounting strain and falling aid - Arab News",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUWZQekJaZHB6MUhtamU0akxuTE82MVZxd0tiazl2N0lRakZxT00xZ1diRTVObWJxdDRaTzJJZGpVejdaSlBFbjd1VkNWN3RhMGJSVUFEN1lONktlbVhLTDkycWlidnE4TkFjWWtRalhLMW9Qd1lRdlFUMjdJQ2tFc09LQTNlUC1uQ3ZNSTNmX0pjd0pIWmhZWG9zUXhqdVUxTm1ZdlRKQkd2TTZPU1Z5T1hhREtZRnQ1cE5lZkJB?oc=5",
         "source": "Arab News Middle East",
-        "summary": "Iran Blockade Fight Stalls Senate Bill to Avert Shutdown | Alhurra \u0627\u0644\u062d\u0631\u0629"
+        "summary": "Syrian returns near 4 million as UN warns of mounting strain and falling aid Arab News"
       }
     ],
     "Health & Medicine": [
       {
-        "headline": "STAT+: Eli Lilly to advance monthly obesity drug to late-stage trials",
-        "url": "https://www.statnews.com/2026/12/07/eli-lilly-brenipatide-monthly-obesity-drug-advancing-late-stage-trials/?utm_campaign=rss",
-        "source": "STAT Health & Medicine",
-        "summary": "Eli Lilly is advancing a monthly weight loss drug into pivotal studies as it focuses on developing new obesity treatments that have longer-lasting effects."
+        "headline": "FDA names finalists for home innovation challenge - MedTech Dive",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOanBxWi05RVA2Zm9Oa2hhQUozbDdzWUJSM044VWRxWElDRU5Eck5GNWQ0UE9IZ0pCTVZpR0duSzJTRTZjSEdQMTBlMTlWcnBMOFF6SFdNOC1KWjk5dm4wcDd2a0F5LWZzMFJfNFFzQVZLZkpHY2xRdUUyUUJUQ2ZSWkl4M0dzMGx0cm5Xa3ViejJFd2xr?oc=5",
+        "source": "Health & Medicine",
+        "summary": "FDA names finalists for home innovation challenge MedTech Dive"
       },
       {
-        "headline": "STAT+: Lilly\u2019s triple-G drug beats Zepbound head-to-head",
-        "url": "https://www.statnews.com/2026/12/07/biotech-news-lilly-triple-g-drug-beats-zepbound-head-to-head/?utm_campaign=rss",
-        "source": "STAT Health & Medicine",
-        "summary": "Eli Lilly shared that its next-gen obesity drug retatrutide led to more weight loss in a head-to-head trial against its blockbuster Zepbound."
+        "headline": "GE HealthCare Announces FDA Clearance of Sonic DL for 2D Imaging - Imaging Technology News",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaU1hZ2Nud3lqWmtfa2p1T0ozNlliVVJoUXNiT2ZOdFFObW9qNlhyN3k5TUlqWTJMMTFCUkk0TkVmVU5oRDNEdmI0Qkx5M2xyTEVLSVlqYUpIVVFWbmNKSVJNenBoT3dqUi12am9NbGcwWG1aMktLcW1vYzlaaTBhQ1ZtWkJMdTBmVTZIUlZpZmxteHc1ZkE?oc=5",
+        "source": "Health & Medicine",
+        "summary": "GE HealthCare Announces FDA Clearance of Sonic DL for 2D Imaging Imaging Technology News"
       },
       {
-        "headline": "STAT+: Pharmalittle: We\u2019re reading about Sanofi \u2018lagging,\u2019 GLP-1 telehealth firms cutting corners, and more",
-        "url": "https://www.statnews.com/pharmalot/2026/12/07/sanofi-is-lagging-glp1-telehealth-firms-cutting-corners/?utm_campaign=rss",
-        "source": "STAT Health & Medicine",
-        "summary": "Sanofi is \"lagging,\u201d according to Paulo Fontoura, who took over R&D operations three months ago"
+        "headline": "New FDA Chief Used 'Liberty Bell' Alias to Secretly Advise Group of Federal Vaccine Resisters - Rolling Stone",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRnhJZER1RXI5YmEtY0RObWJHajlvOHlJRTlaSXVfbklyOWdFZFZjZ2N3UkNLdk8wa0JmR0U2Wlk0b3FOWUN2akREMFhPdGlhRFBidUE2VDJ2dmZzdnZ1Wk45LXZFR3dGN3VYNWc3SW96a3YxcHprU1c1V1FJU205WjgtQXFPdk1mM2ZSeHpzZE5vdmo0ZEtzUVl0dkpNUVJFXy14QURRdGFZRVQ5bm5zaEJUbUZqOGJuamctdGVPV3Q?oc=5",
+        "source": "Health & Medicine",
+        "summary": "New FDA Chief Used 'Liberty Bell' Alias to Secretly Advise Group of Federal Vaccine Resisters Rolling Stone"
       }
     ],
     "AI & Technology": [
       {
-        "headline": "OpenAI, Anthropic accelerate shift towards quantum-safe encryption - ET CIO SEA",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSHEydnB5YVBQcEZEVmlISzVKV0F3cTFvMkxSeDFrbGQ4OVpKWXFJUlotLWw0WDlIY0NFYkhRU1l2R0oxWENZLXdPQ2Z5bEl0T1BsQ1ZvQTI2d3hZWDFNTGJXZFJvTU5XTTdXb2tlcmhEWlk2UWRxemZ6RzdOdzQ1UllkcXFnaVhVY1ZqNlJpclEtZFg4NFZtVk81ZFNQS0ZzSEhFX1lPME02MFJHQ2RvMjJKYkZFblZwd2N3SENSbndJeG1MbDhiQm1KbFRkUQ?oc=5",
+        "headline": "Kaspersky warns of rising cybersecurity threats across Philippines in 2027 - ET CIO SEA",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOV0dCWDhHcmw1OW0xZ1dpN1VuWjlybXgycy1oOEdLcEI5cUIxc0FheWtYRU81ZmZUTzNSYVdlQ3dwcUVveEFUVkZobF9WMkYwSTIzTWNtcUEyWWp5X0F4bVhXd2d1VlBMMUxEQWJTQk0zUXgybDAwTXRKcmd5dlozSEl5NndwbHRjUExnUi1IeUpHbDR1QmR4aHFjaURiVUF2UGdDSzJKMk9yYmE0TThxVDBGdXZreUowY1NKM0ZfaHZBUjE0X0ZYSF9zNk1ZNjF5SzdSTHhXVF96UQ?oc=5",
         "source": "AI & Technology",
-        "summary": "OpenAI, Anthropic accelerate shift towards quantum-safe encryption ET CIO SEA"
+        "summary": "Kaspersky warns of rising cybersecurity threats across Philippines in 2027 ET CIO SEA"
       },
       {
-        "headline": "Cura\u00e7ao and PAHO/WHO Chart a Path Forward for AI, Cybersecurity and Telehealth - Pan American Health Organization (PAHO)",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQczU1RXBqR2pkT1N4QUNodlJrVUtCUGJNdHlGUFNLT2FNcjlsNXpaT09ER2lBVVllM2RxQ1lPTFRpS3k2ajEzdmdkUV9Oa3pqS1pZSVlaSjFmejJkRXdTNWVMcEdmOWJPYWhvZmR4WGdWdEd1alJfMk9vNmIyMXpWcEJyUmVzNWxqTGQ5d2lPdmg4ZWNBbUhxclBIT3hLUTh6X0s2c2hvQmxxV1VFR1E?oc=5",
+        "headline": "GCAC Signs Memorandum of Understanding for Proposed Acquisition of Altavane Cybersecurity Intellectual Property and Technology - TradingView",
+        "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOWU5jZ2c4WmNmT3FxSHEwZDd1QVF6VUpDWS1yTlIyalN0YXpPMkd4Slo2WXBlYWE2UmdDN1Z6UTBzQzRNY1dzQnVVRTNiVUVVNjF1VlFaaGJmVTFPelprZUxublFOaHVDdndxa24zTk1QMk1BbmotVHF4aHVrbVNtN2gxb1BXZXFtYUh2NXBwM0xMakJfQXFfMXltbUN6SjBvUmpJWGtNOVYyTjRBVUpVQU1QdEhjamNodzVkbmZLSGNNWndSSUpmTjFJQmIyc2dSaTl2Y3BWQlJ6MUtJNUhEamxjUm9xcEd6U1htREJ4Szdsc1BFaTJoekJ6eWQxRHlXYnVGRUhyVENoWkN2T0dKMEJoQmd5U1U1?oc=5",
         "source": "AI & Technology",
-        "summary": "Cura\u00e7ao and PAHO/WHO Chart a Path Forward for AI, Cybersecurity and Telehealth Pan American Health Organization (PAHO)"
+        "summary": "GCAC Signs Memorandum of Understanding for Proposed Acquisition of Altavane Cybersecurity Intellectual Property and Technology TradingView"
       },
       {
-        "headline": "Over 15% of UAE critical infrastructure entities begin quantum-resistant encryption shift - Gulf Business",
-        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOYlZkYW1DQms5VmxTeTJOdW1oTHNtSDBVd3RyRzdubWwtdTVSOTY2NXZXeWVqSlJFNzdKV2lOSE5ZZUFlZHVtOHlpSnVGVUF5VTJnVVVNQndWRTFqakZWejJFdWtaQk1xN1U1dzZ0ZjRiRGhOY3RmaU51enpwbTFPQnB3Z2RubTFrVzFtdkdabVhzcGo0em5rbmNmdFBEOV9UTU5xaVhCUHZLdXdqd1JMZkZyRUNIaXJqdS00SG9ZeXpneU1JdFYxMHpFTE9iOGxzU3ZtbEx0M2xTdWNGQnlyaXV0eU40SVlVaGVobm9zc24?oc=5",
+        "headline": "White House gathers leaders for AI cybersecurity talks - Ticker News",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObDNVYkFLUk9SMGZmRnJEZTZubFZ5WUFob2hZdU4tZU1ONnpGWlNkbGRvVTM4eTVKVjFUVXEwS0RrM1lFVFZGcUU4N1ptLXRZNVBpZVY3djhvZjVXQVZ6Wkw5SU5jQW1iZjFpQU1uT01FZVlDSll6VmREZUlPcEZZU0thNA?oc=5",
         "source": "AI & Technology",
-        "summary": "Over 15% of UAE critical infrastructure entities begin quantum-resistant encryption shift Gulf Business"
+        "summary": "White House gathers leaders for AI cybersecurity talks Ticker News"
       }
     ],
     "Business & Economy": [
       {
-        "headline": "Gold holds steady as investors await Fed decision - The Business Times",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNmpvbE5nSENadFo2Y0FSMDN3U216UmhhTmwzWWFyWF9mR09ISlhCSWp6LWJjbU95cF9IaFJZNjk0TFpMZ01QTkxWWE9VcHV2NHVPOGo0cjItN0xsSGVteVRqUHFxU0hVX2QyOURSa0xLV1N3YU42cGhNNWVkYTRmcVdhX0VzWEgzZjJfYjd3ZHhrNkpQR1lIWndKTG1kTS1CTHNJQ1BhSU1kaE53U0xTemJYY1FVOTQ?oc=5",
+        "headline": "Trump's baffling Fed threat could be gift to Warsh - Awani International",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVm9GQTBSQ3pkS2tBSGZteTVUdkZMMTFudDFyVW05ZVhqbWd6aXFlTm8zX2s1b0JZLUZISmo5bXBMb19uNDdJTkxRT3FLMnd2bVB1eXREOGY2MkEyeW9jd2NFQUVLWC1jcTVXOE5GcHBDVC1Ld1FGTEgtUEpQdlA4Zkd1T3BERWJmT0RyVDZsMXlEOFlaTVlFd2x6RzVHQQ?oc=5",
         "source": "Business & Economy",
-        "summary": "Gold holds steady as investors await Fed decision The Business Times"
+        "summary": "Trump's baffling Fed threat could be gift to Warsh Awani International"
       },
       {
-        "headline": "Fed Set to Raise Rates, but 2027 Path Sparks Debate - JournalArta",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTHVDTERlQ2s3clBiZHF1UEN3dU15dmhCbThvLVk1TkQxNDlVWEI3OUdOdEE2TkZjSUlzRGdVZUkyQ2V4OElHcjJ3N256Zm9MU3BnVEhfSE5HYm9FQmhpWnM2NnlTaHBsc1owbGF1LVQ0QllURDBkVUxucHlzdTNYbWNuX3U5QQ?oc=5",
+        "headline": "Federal Reserve likely to raise rates to keep up inflation fight - The Hill",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5OVFp6SmdwQXlhSlMxZDZQZzZiVDJHZzluU0lSWDRBSUo2UUpIWFd5TjdxajEzSUJ4QWh1YTlJZXlZRkNXVlVLdkZXcktWSWd5akxGQUNmeHpHNFZkaXpyTWoycks2UGdad3JuSHZ6Q21xZUNWRjZ30gF8QVVfeXFMT2lHZzdfYjlaQ3NmNFV6dkJIbUJrcWZGN00wTm1BVGVxS2tGbkd3YUpNd0pxZVJKdkFfM0taNS1QQ1oxVzZPTkkyUG95bjIwTzI4NS1EQ1ZTSzZEdzMtaDVlQWl6cEtiNXJDM210LWVWamVGelNJOFRZcjdjUg?oc=5",
         "source": "Business & Economy",
-        "summary": "Fed Set to Raise Rates, but 2027 Path Sparks Debate JournalArta"
+        "summary": "Federal Reserve likely to raise rates to keep up inflation fight The Hill"
       },
       {
-        "headline": "Federal Deficit Adds Momentum to US Economic Growth - Peradaban.id",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CSWtKVWxiWkYtUHlPUDViNEUwa01pSzRsM3pUYUZ0X2VXMVFpeENlV1BhdFNOTDlCaG1Uc2NPSERtLTNqTHZWd0NnRzNFbmdZRUlBYTk3eWVPS21QZzBlc0tocGZtZXRVenc?oc=5",
+        "headline": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Los Angeles Times",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVG93c0RWcU1YY29YVUJxOXhKNXFXNTBuZ0lEYXJwb2NZdk9NRmxvajlqaXRIX0FNUnJ0LW4xTUNsakNoM1dPR29NclNHU09nZTEwa2tkaUk2Q2JkUHFaMTRwS19vNUdRMzIybG1iQjZJT2xlcTIyRXBIUUxDMi1PeVJyaWxrbFAxRGZwTjJMSTdvN0Rvd2ZTdkFtWWd3ZGJkejctLTFLX205LWtvWWpickhudEloYW9nemVWenhXakR6b2VhdUEyQlcxZw?oc=5",
         "source": "Business & Economy",
-        "summary": "Federal Deficit Adds Momentum to US Economic Growth Peradaban.id"
+        "summary": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent Los Angeles Times"
       }
     ],
-    "Society & Culture": [],
+    "Society & Culture": [
+      {
+        "headline": "Moberly Area Community College Receives Workforce Pell Approval for Phlebotomy Program - Wisevoter",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQb0tIbWhYaEF5RVBPU2c2VGdNN1Z1LW5OemdKckcydGtvVEZBYUhibThrVVVOZ1BfWXk5WXJoRkpCWDRQbDhxZjR2ZUl4dVZoOGFva2lpYzNUMmtIRmJub1UzYzhHMlVwOFUtNjVXeEtrQl9rNkVFSE1EZHFzekVkcTg3OVNjMl9qeVRRRE5oanRJb2VneHg4Zlh3?oc=5",
+        "source": "U.S. News Society",
+        "summary": "Moberly Area Community College Receives Workforce Pell Approval for Phlebotomy Program Wisevoter"
+      },
+      {
+        "headline": "American College of Lifestyle Medicine receives Rockefeller Foundation funding to build scalable clinical model for Food is Medicine - PR Newswire",
+        "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQdGZqeFZnVEhzcm9nZV9JQ2pFSDd1bDRScHNRWkRGSVZhUjA1T3ZiTTlIV0FmamtzbmpMQWJSRU9IUTBDRGNiRW95LVpuSzBaZmhQY1VjcDlNYlB5bEh1dnZqOXJ4YzhaVVZ3RXVOMVNWRFlWdGRMM0hjcmhkN3hQQnMtSExtWm94M1p2cHlEUnRHMmt3dEVRX0NhYmJqTFVoU3FydXR6eGZyTHc1YnEyWVlvdXpWWWNvMGNNMW9yVVNRbnlYSjFIVEVneDZpb1RpU3pqNlpfWFR3X3FLc3FFRDg1WWZtdVdWOUlCd1htdE1BVmp0RUFIWC1PMjN4b3VkVTNwTl9xYnNKMmJpZTZQUWdqeWtOWXc?oc=5",
+        "source": "U.S. News Society",
+        "summary": "American College of Lifestyle Medicine receives Rockefeller Foundation funding to build scalable clinical model for Food is Medicine PR Newswire"
+      }
+    ],
     "Sports": [
       {
-        "headline": "Shaheed\u2019s 68-Yard Return Answered Lamb TD In Cowboys Loss - dallassportsjournal.com",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMzJ0QUVmLUlhRnl4am1VUnBtSFJOSEFvWDM3NldIaWZCM1phR1plM1FHaG9RMUtoa2VELWJOS3hTTnMtTVphOF95M01uM1Y0dXBmQks0WlAzMHhpblR0YkNGdG5LdDdYa2pGQ3JjUjNIelNSLXBMS0Y1dklfaFdtMXNvc0V0QQ?oc=5",
-        "source": "NFL Opening Week",
-        "summary": "Shaheed\u2019s 68-Yard Return Answered Lamb TD In Cowboys Loss dallassportsjournal.com"
-      },
-      {
-        "headline": "December 14, 2026: Phoenix vs Atlanta: 4th Quarter Prediction Market - Robinhood",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPc1h3dkZDYTJwbXZiaVB3VDFzSTItZERBcjVoWHR2YWJlakYxM2JxWXRjR2hHVlhSTGZTb01QLUhTUmpsNVo4RHlOV1JOUHJuakVuelgwV0ROZk9iYm9DUWJma2pyQnJ0UWl4b3M5Zk15Y1BQcEY3V2ozSXVLSURlM0VETFFIMmlWMnB1ODFaVnF6ZDR1Wnd0NnlQa3JrbUVHX19aaWwtVHdzRjk2dGU3aQ?oc=5",
+        "headline": "4 takeaways: Jayson Tatum-led Celtics drop Hawks to advance to Emirates NBA Cup Championship - NBA.com",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOVFveGFibUNEb3Qtbi1QUzZZZ0Z2aTA0dlRTaks0SURFbGZRYVlyU0VxemxOcVhLU1ViS0RFYl8yR2Y2SWVFWjE2aE0zYVA0NlZJbnZETHZzUG9ndWtDemlRdXZRRVhvZzMzeWpra19ER1hLYmdiWkwwN2hKbXdkYnZnbmw?oc=5",
         "source": "Atlanta Sports",
-        "summary": "December 14, 2026: Phoenix vs Atlanta: 4th Quarter Prediction Market Robinhood"
+        "summary": "4 takeaways: Jayson Tatum-led Celtics drop Hawks to advance to Emirates NBA Cup Championship NBA.com"
       },
       {
-        "headline": "Who is the real Simon Pearce, the \u2018architect\u2019 of Manchester City\u2019s \u2018sham payments\u2019? - The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVM3amZPc0U0c1NKR2Y2NmY3UkdkSm9XRU5mNGdzakxaY0l1QzQwZmFJR1NVOV84OFh1NDNVRV9ueENucENjbjhEcUh4VFR0UWxxUlpHZVRrVVRKeEg4Zl9WLTF5NTVVeGtidHJrTnlUZFFtSGdBeFhOVTFjMmdrU2ZYVlRiejY2eTNXbldWdElSZzh5Z3RfX3U1MzJrRmJNS3B4amlaVUo?oc=5",
-        "source": "Major Sports",
-        "summary": "Who is the real Simon Pearce, the \u2018architect\u2019 of Manchester City\u2019s \u2018sham payments\u2019? The New York Times"
+        "headline": "NBA Cup semifinals: Four teams fight for championship spots - Detroit Free Press",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVW1CYm5KVEtIN0FDNGZ6bWtKOW5VZ2FRUDVTMUxjem1mY2xybXNNMWVVcFlvOXVjMjktMXMzTEs2UzVhUzhoQnI1aHNld3dKMEYtWEdDZkhuVU9WZUctLWN1T3JPcGFKb3daTlFHMHVJSm9FY3NCazNYUkVzQ051VjRSY19nR0tzLWV2b1NGNGNuUTBIWktiVm5zZnppRmZNLTNwUmd1bjROSUNWTlI0Q1JrbVpJV2F0SnRybjRRLVNMSU11dW13?oc=5",
+        "source": "Atlanta Sports",
+        "summary": "NBA Cup semifinals: Four teams fight for championship spots Detroit Free Press"
+      },
+      {
+        "headline": "Indiana vs BYU picks, predictions, odds for College Football Playoff game - azcentral.com and The Arizona Republic",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOeG5ISU8waGNxelNRTnhHdlh3RlAydnpFb1ktRU5CMkpYYlVTRXNfWGxRU1pGTllMWUI3Zk1fbGZBeUQtdVpCYmZlMXJiZkI3dnRuTl9maERQT0lvc1ZtQlgyMkdQeFVkM0djNGNGOHcxTXZJQ1VzUXJFSWg5ZWVIcnE1dGxyM181Ymw0VkdVSjlTWkl5VUt6NG5OUGVKc2xXY0FUeEN4TFRhZ01OSjlFTGttbjBtZWN2MHMxcVl2T2JKNUk2NGR6dTY1a1pvWmFJN01keDNn?oc=5",
+        "source": "College Sports",
+        "summary": "Indiana vs BYU picks, predictions, odds for College Football Playoff game azcentral.com and The Arizona Republic"
       }
     ],
-    "Good News": []
+    "Good News": [
+      {
+        "headline": "After Child Called 911 Saying She Was Hungry, Police Officers Pool Money for Groceries",
+        "url": "https://www.goodnewsnetwork.org/244522-2/",
+        "source": "Good News Network",
+        "summary": "Oklahoma City police officers went grocery shopping for a family in need after a child called 911 saying she was hungry. \u201cShe knew that you\u2019re supposed to call 911 when you need help, so that\u2019s exactly what she did,\u201d Fox 25 reported those involved as having said. It was last week when the call came [\u2026] The post After Child Called 911 Saying She Was Hungry, Police Officers Pool Money for Groceries appeared first on Good News Network ."
+      },
+      {
+        "headline": "Farmers and Wildlife Alike Flourishing with Drought-Busting Weather Trends in North Africa",
+        "url": "https://www.goodnewsnetwork.org/farmers-and-wildlife-alike-flourishing-with-drought-busting-weather-trends-in-north-africa/",
+        "source": "Good News Network",
+        "summary": "Stretching across Africa along the southern edge of the Sahara, the Sahel region has long been synonymous with drought, famine, and advancing desert sands. But decades of growth in annual rainfall have catalyzed a remarkable revival of the region\u2019s hydrology, replenishing water supplies across rivers, lakes, and underground reserves. Endangered wildlife is benefiting from the [\u2026] The post Farmers and Wildlife Alike Flourishing with Drought-Busting Weather Trends in North Africa appeared first on Good News Network ."
+      },
+      {
+        "headline": "Local Farmers Volunteer to Harvest Firefighter\u2019s Barley After He Was Injured Battling Crop Fires",
+        "url": "https://www.goodnewsnetwork.org/local-farmers-volunteer-to-harvest-firefighters-barley-after-he-was-injured-battling-crop-fires/",
+        "source": "Good News Network",
+        "summary": "An incredible story of kindness and community comes now from Australia, where dozens of farmers have volunteered to pull in the barley belonging to a firefighter who was injured battling blazes in his hometown. Farmer, firefighter, and father of 4, Phil Down, responded to a major crop fire in the northern Australian state of Queensland. [\u2026] The post Local Farmers Volunteer to Harvest Firefighter\u2019s Barley After He Was Injured Battling Crop Fires appeared first on Good News Network ."
+      }
+    ]
   }
 }
