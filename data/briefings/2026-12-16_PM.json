@@ -1,259 +1,179 @@
 {
-  "generated_at": "2026-12-16T20:22:51.341649-05:00",
+  "generated_at": "2026-12-16T20:43:02.751026-05:00",
   "edition": "PM",
   "stories": [
     {
-      "headline": "Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict",
-      "summary": "The Supreme Court revived President Trump's challenge to a multi-million dollar jury award won by writer E. Jean Carroll for defamation. This ruling allows Trump's ongoing legal dispute over Carroll's accusations to proceed despite prior setbacks.",
-      "why_it_matters": "The Supreme Court's decision will determine legal accountability for high-profile defamation cases involving public figures, potentially affecting future litigation standards and political consequences.",
-      "perspective_one": "Supporters argue the Supreme Court must uphold Trump's right to appeal and carefully evaluate evidence to ensure fair legal process for all individuals, including public officials. ",
-      "perspective_two": "Critics believe allowing the appeal prolongs trauma for survivors of sexual assault allegations and undermines efforts to hold powerful individuals responsible for defamatory conduct.",
+      "headline": "Democrats\u2019 Push to Restrict Iran War Funding This Congress Is \u2018Probably\u2019 Dead - NOTUS",
+      "summary": "Democrats' effort to restrict U.S. funding for a potential Iran war in the current Congress is reportedly unlikely to succeed. This signals a diminished chance of legislative checks on military spending related to Iran during this term.",
+      "why_it_matters": "Failure to restrict war funding affects U.S. foreign policy oversight and could lead to unchecked military engagement in Iran, impacting international relations and regional stability.",
+      "perspective_one": "Democrats seeking restrictions argue that limiting war funding is essential to prevent unauthorized military escalation in Iran and protect Congressional authority over war powers.",
+      "perspective_two": "Opponents contend that restricting funding could weaken national security by limiting the executive branch\u2019s ability to respond swiftly to threats from Iran.",
       "uncertain": "",
       "confidence": "Reported",
-      "url": "https://www.npr.org/2026/12/16/nx-s1-6081351/e-jean-carroll-trump-defamation-supreme-court",
-      "source": "NPR Politics",
-      "published": "Wed, 16 Dec 2026 16:52:47 -0500",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaVFpZ3FPdDZLcTM3N1VFWjhYZnBKc25odi1OaXczWjZPcVZfMU9WWmpYcTRMeGFGVnFQeHBlc1VzXy1wUXlTQ0pMZ2oyNUNPdGg2dzNMMHY4bW1teHVpUlllTlpHZEFESHM4bkpobHJSYU9zandyUGtVX19HcENtQmExX3o?oc=5",
+      "source": "U.S. Politics",
+      "published": "Wed, 16 Dec 2026 19:42:18 GMT",
       "category": "U.S. Politics",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3444x2296+0+0/resize/3444x2296!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd4%2F78%2F984e87254c9da9b771bf281124e9%2Fap26119672196154.jpg",
-      "image_credit": "",
-      "image_source": ""
-    },
-    {
-      "headline": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
-      "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, a US immigration agent charged with murder in the death of US citizen Alex Pretti. Despite these charges, Ochoa remains at large and has not been apprehended.",
-      "why_it_matters": "The ongoing evasion of arrest by a charged US immigration agent raises critical questions about law enforcement accountability and the transparency of investigations involving federal agents.",
-      "perspective_one": "Advocates for strict enforcement emphasize the importance of holding federal agents accountable to maintain public trust and the rule of law. ",
-      "perspective_two": "Some argue systemic issues within immigration enforcement complicate accountability, and that due process must fully unfold before conclusions are drawn.",
-      "uncertain": "",
-      "confidence": "Reported",
-      "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC U.S.",
-      "published": "Wed, 16 Dec 2026 19:26:16 GMT",
-      "category": "U.S. News",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c2b8/live/3ce58280-f975-11f1-be5f-ddde268a644a.jpg",
-      "image_credit": "",
-      "image_source": ""
-    },
-    {
-      "headline": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
-      "summary": "For the first time, a federal agent, Jesus Ochoa, is charged with murder in the killing of Alex Pretti. The G20 summit concluded with China's president staying behind for additional diplomatic talks, highlighting shifting geopolitical dynamics.",
-      "why_it_matters": "Charging a federal agent in a citizen's death sets unprecedented legal standards for accountability in law enforcement, while post-G20 developments shape international relations and global policy agendas.",
-      "perspective_one": "Proponents see this charge as a crucial step for justice and reform in federal law enforcement practices. ",
-      "perspective_two": "Others caution that the legal process must remain impartial to ensure that evidence drives outcomes, warning against premature judgments. ",
-      "uncertain": "",
-      "confidence": "Reported",
-      "url": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
-      "source": "NPR World",
-      "published": "Wed, 16 Dec 2026 07:21:39 -0500",
-      "category": "World News",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8192x4608+0+428/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb1%2Fa8%2Fb7fffffb41879654de42288a7fde%2Fgettyimages-2258951737.jpg",
-      "image_credit": "",
-      "image_source": ""
-    },
-    {
-      "headline": "Syria, Saudi Arabia to begin military training as Yemen war intensifies - Al-Monitor",
-      "summary": "Syria and Saudi Arabia have agreed to launch joint military training as the war in Yemen escalates in intensity. This cooperation signals a major shift in regional alliances amidst ongoing conflict.",
-      "why_it_matters": "This military collaboration could significantly influence power balances and conflict dynamics in the Middle East, affecting stability and humanitarian conditions in Yemen.",
-      "perspective_one": "Supporters view the training as a necessary alliance to counteract opposing forces and restore regional order. ",
-      "perspective_two": "Critics warn that increased militarization risks exacerbating violence and undermining diplomatic solutions in Yemen. ",
-      "uncertain": "",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQnpGeHB6akFfU3hoNzM3enZFTXlhWjhEWW9pUGZscVRIUllYdVY3bXFWM2VGWmJlNm8zUHlnOW55YjVrbXN3VDA5THpoUUhJYkE2STZnSWh4QUZEamxFNXRWYlY5bVNrTTVFREhvR0JFOXNoZmQybGxBVzZ4OTJjcHpxNkRfUHhnaFYtdmZYWmplYXQ5Y2dsQjBEOGNQTWRFNXQwN2ZmWjhGUzZ1Z0E?oc=5",
-      "source": "Arab News Middle East",
-      "published": "Wed, 16 Dec 2026 14:39:31 GMT",
-      "category": "Middle East Affairs",
       "image": "",
       "image_credit": "",
       "image_source": ""
     },
     {
-      "headline": "Lawmakers introduce legislation to block prediction market bets on clinical trials, FDA drug approvals - STAT",
-      "summary": "US lawmakers have introduced a bill aimed at prohibiting prediction market bets related to clinical trial outcomes and FDA drug approval decisions. The legislation targets concerns about market manipulation and ethical boundaries in medical research.",
-      "why_it_matters": "This bill could reshape financial speculation surrounding healthcare innovations, influencing how drug development and regulatory processes are perceived and potentially safeguarded from conflicts of interest.",
-      "perspective_one": "Supporters argue these markets present risks of incentivizing premature disclosures and ethical breaches in clinical research. ",
-      "perspective_two": "Opponents claim that prediction markets can offer valuable real-time forecasting to enhance transparency and improve drug development efficiency. ",
+      "headline": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+      "summary": "Nvidia CEO Jensen Huang acknowledged having additional sexual encounters with foreigners during Congressional hearings. This admission comes weeks after his reinstatement amidst growing scrutiny over his personal conduct linked to national security concerns.",
+      "why_it_matters": "Huang\u2019s behavior raises potential national security issues, given Nvidia\u2019s role in U.S. technology leadership and sensitive AI chip manufacturing, increasing congressional and public scrutiny.",
+      "perspective_one": "Critics argue Huang\u2019s encounters may compromise sensitive technology and U.S. security interests, calling for thorough investigation and tighter oversight of tech leaders' foreign interactions.",
+      "perspective_two": "Supporters maintain Huang's professional achievements and leadership are paramount, suggesting personal conduct should not overshadow Nvidia\u2019s critical role in AI innovation and economic growth.",
       "uncertain": "",
       "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQY1lDSnlTVVhiVlo4QkpSUWV1N1A3XzJTOXRGcWJueTJuUkZiQ3JaQ0Y5UUtBc0NkYzd1dVJNZnFxYzFLNVdZOHZUdU5QcEwtRjBab00wY1FfaEo3SzJ4bmhldVNaaE1DRDJvNWhiUUtwUmRtMHlnSWw3RFdVQnNLNDlYRElmVHVXRjhVQmZ6bk5iWmFRcGhFcjRjLTFKRUNWdGNyZGM0TkcwRzh3ZG9jVS02VDZqZFVxeVNNaWZJbEZYLTlndlRiN0xR?oc=5",
+      "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC U.S.",
+      "published": "Thu, 17 Dec 2026 00:18:13 GMT",
+      "category": "U.S. News",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f5f2/live/afc53d00-f98d-11f1-9271-195d8410df2e.jpg",
+      "image_credit": "",
+      "image_source": ""
+    },
+    {
+      "headline": "Latvian security guard jailed for spying for Russia",
+      "summary": "Igors Andrejevs received an eight-year prison sentence for espionage, having gathered intelligence on Ukrainian supporters and border defenses for Russia. His actions constitute severe breaches during ongoing tensions involving Ukraine and Russian interests.",
+      "why_it_matters": "This conviction highlights continuing espionage threats in Eastern Europe, underscoring regional security vulnerabilities amid Russia\u2019s aggressive posture toward Ukraine and its allies.",
+      "perspective_one": "Latvia and allied governments view this conviction as a critical step to deter Russian spy activities and protect national and allied security interests.",
+      "perspective_two": "Russia likely denies espionage allegations, framing such actions as part of a broader geopolitical conflict and attempting to undermine Baltic security infrastructure.",
+      "uncertain": "",
+      "confidence": "Reported",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published": "Wed, 16 Dec 2026 22:15:30 GMT",
+      "category": "World News",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5278/live/b9e8a270-f98a-11f1-b462-6bbda1ac84cb.png",
+      "image_credit": "",
+      "image_source": ""
+    },
+    {
+      "headline": "Anthropic in talks for $17 billion financing to buy Nvidia chips, source says - Reuters",
+      "summary": "Anthropic is reportedly negotiating $17 billion in financing to purchase Nvidia\u2019s AI chips. This potentially large financing deal would secure chip supply crucial for scaling their artificial intelligence models.",
+      "why_it_matters": "Securing extensive Nvidia chip supply enables Anthropic to advance AI development, affecting competition and innovation in the rapidly growing AI technology sector.",
+      "perspective_one": "Anthropic aims to strengthen its AI hardware access to maintain competitiveness and accelerate AI capabilities expansion against major rivals.",
+      "perspective_two": "Critics worry such concentrated chip purchases could strain global semiconductor supply chains and raise concerns about market monopolization in AI hardware.",
+      "uncertain": "",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY1VaeFg4RjUwaDBiQ3I1TTl2VGFXNzh0enBhbk03Vm1EUEFIcXkxazE5aG5xNnN2VmkxY19mOGh6MHVJdjU1T08wckpVek1sQ3ZHb1pWUG0xdDZPYTFMMWMyNU90MldvTHZsMFJ2b2k2VTQwc3pELUh5M3VyQTh4TWE2V2FMSjQ3a2RCYjRxTVR5UzZwU1lHYkJTNnFzNGxrTUR2SDBkTXZkekJoYnJ4MjF5aDZRUmJBaklWa2FZTnRFRjJrcHg4a3NGZS1FdDJrN1E?oc=5",
+      "source": "Reuters Middle East",
+      "published": "Wed, 16 Dec 2026 22:58:44 GMT",
+      "category": "Middle East Affairs",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/2nd_CTBT_Science_Diplomacy_Symposium_%2827472625147%29.jpg/1280px-2nd_CTBT_Science_Diplomacy_Symposium_%2827472625147%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_credit": "Wikimedia Commons \u00b7 The Official CTBTO Photostream \u00b7 CC BY 2.0",
+      "image_source": "https://commons.wikimedia.org/wiki/File:2nd_CTBT_Science_Diplomacy_Symposium_(27472625147).jpg"
+    },
+    {
+      "headline": "FDA Sets July 2027 Target for Decision on Weekly HIV Treatment Pill - Gayety",
+      "summary": "The FDA has announced a target date of July 2027 to decide on a new once-weekly HIV treatment pill. This decision marks a significant potential advancement from daily medication regimens currently required by patients.",
+      "why_it_matters": "Approval of a weekly HIV pill could improve adherence, reduce side effects, and enhance quality of life for millions of patients managing HIV worldwide.",
+      "perspective_one": "Advocates emphasize that a weekly pill would greatly ease treatment burden and promote better health outcomes for HIV-positive individuals.",
+      "perspective_two": "Skeptics caution that long-term efficacy and safety must be thoroughly validated before replacing established daily regimens to ensure patient protection.",
+      "uncertain": "",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRWpheTBETjVHbXcyVjlUUkQxbWxvTDVaUjlsZjV0Y09RVS1hS0Z4NHdKNTBvMUdscTNaZ0FGcVhLU0gtd044NTRkN1lVSFd3cGtYZ1UydzZKRDllclNLRGpuT1FxWW0yNTBUSk1UNVNNR0I2bUItNVBzVW9pX1lwVQ?oc=5",
       "source": "Health & Medicine",
-      "published": "Wed, 16 Dec 2026 17:12:20 GMT",
+      "published": "Wed, 16 Dec 2026 22:49:37 GMT",
       "category": "Health & Medicine",
       "image": "",
       "image_credit": "",
       "image_source": ""
     },
     {
-      "headline": "AI Research Wins Distinguished Paper Award at Top Security Conference | Newswise - Newswise",
-      "summary": "A recent study in artificial intelligence (AI) earned a distinguished paper award at a leading security conference, recognizing its contributions to AI safety or security. This acknowledgment highlights innovative advancements in protecting AI systems from vulnerabilities.",
-      "why_it_matters": "Developments recognized at top security conferences influence the design of safer AI technologies, critical for reducing risks associated with AI deployment across industries and society.",
-      "perspective_one": "Proponents emphasize that cutting-edge research strengthens AI resilience against cyber threats and misuse. ",
-      "perspective_two": "Skeptics caution that even award-winning AI security solutions may face unforeseen challenges in real-world applications, necessitating ongoing vigilance. ",
+      "headline": "Artificial Intelligence and Cybersecurity: From Protecting Data to Protecting Autonomous Systems - Telef\u00f3nica",
+      "summary": "Telef\u00f3nica highlights the evolving role of artificial intelligence in cybersecurity, extending from data protection to securing autonomous systems. The integration of AI aims to improve detection and defense capabilities against increasingly sophisticated cyber threats.",
+      "why_it_matters": "Advancing AI-driven cybersecurity is critical to defend complex autonomous technologies and infrastructure, protecting against cyberattacks with potentially widespread societal impact.",
+      "perspective_one": "Proponents argue AI dramatically enhances cybersecurity efficiency by automating threat detection and response beyond human capabilities.",
+      "perspective_two": "Critics warn that overreliance on AI could introduce new vulnerabilities, including adversarial attacks that exploit AI system weaknesses.",
       "uncertain": "",
       "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ01hamhsNDV0VkM3YlM2aE5kb2QxdlEyMEhKSVQwYVZYLW5QZWVNT3N1d2RrM09kSUJOQm5QN09ZcFFwcVNiX3R3SVhKLWJJampQMjBZWjJISDhIanpFcXkycmJ6Mm9OQ0NGelg5d3VBRFhpdmJZTjJfOVFoYzA4NDIxWml2dHZvMm1rWjhHS0JTSWVVTUx3Umh4TFp1WmN4RVl4cTBR0gGmAUFVX3lxTE1DTWFqaGw0NXRWQzdiUzZoTmRvZDF2UTIwSEpJVDBhVlgtblBlZU1Pc3V3ZGszT2RJQk5CblA3T1lwUXBxU2JfdHdJWEotYklqalAyMFlaMkhIOEhqekVxeTJyYnoyb05DQ0Z6WDl3dUFEWGl2YllOMl85UWhjMDg0MjFaaXZ0dm8ybWtaOEdLQlNJZVVNTHdSaHhMWnVaY3hFWXhxMFE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMGxkMXJXajRiSVNpNF9fXzlTSlpjZWh4V28tU3Y5bGdGQVZ2TjlBaFh5VS1qWk9WUXdQanY5NnkxdWpFUmJQaDhaSlcyWDItYW5OWnp0SU51Wmg2dEFVRFAzWFdNOXlweVptcFRtaWR3WDQ2TDh1SEN5MGtUTU90Rk5lUkNoUGd0QnNQY19aU2xBN0FFMzVRMHBGOUE3akcxWERxeTFWUUVubHotMzNTaUxvbkZicDJ0VWoxLXFQNG5fUDRjRGFieWU0NE1Td2xOVkl1Vg?oc=5",
       "source": "AI & Technology",
-      "published": "Wed, 16 Dec 2026 21:25:00 GMT",
+      "published": "Wed, 16 Dec 2026 08:30:00 GMT",
       "category": "AI & Technology",
       "image": "",
       "image_credit": "",
       "image_source": ""
     },
     {
-      "headline": "New York Fed president signals more rate hikes needed to fight AI inflation - Baltimore Sun",
-      "summary": "The New York Federal Reserve president indicated that additional interest rate increases will be required to combat inflation driven by artificial intelligence advancements. This signals ongoing monetary tightening to control emerging inflation risks linked to technology-driven economic growth.",
-      "why_it_matters": "Monetary policy adjustments in response to AI-driven inflation will directly influence borrowing costs, investment, and economic stability worldwide, affecting multiple sectors and consumer prices.",
-      "perspective_one": "Some economists believe these rate hikes are essential to prevent an overheating economy fueled by rapid AI adoption. ",
-      "perspective_two": "Others warn that aggressive tightening risks triggering a recession and slowing innovation critical for long-term growth. ",
+      "headline": "2027 SEC football schedule by team: Key games, dates ahead of shift to 24-team College Football Playoff - CBS Sports",
+      "summary": "CBS Sports released the 2027 Southeastern Conference football schedule highlighting key matchups as the College Football Playoff expands to 24 teams. The schedule sets the stage for expanded playoff competition and tracking team performances across the season.",
+      "why_it_matters": "The expanded playoff format fundamentally changes college football competition dynamics, impacting team strategies, fan engagement, and playoff access compared to previous years.",
+      "perspective_one": "Supporters say the 24-team playoff expansion provides more opportunities for teams and fairness in postseason access.",
+      "perspective_two": "Opponents argue expansion may dilute competition quality and increase player fatigue and injury risk with more games.",
       "uncertain": "",
       "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWWNOTGRZNmF4RlhBeFhBU2ZEZTdNTk1NYnpLTVZ3cmlZa2c1YlM4aVA0cDE2clVONUxMRC1YUVNkX05wTW5odm9XVGtOanFsWkJsV2djWnYtZVlNMnFwX3lLX2hYdXdQWENKZGpCZ29JbkFKXzY2c19XM2Raak9fNjhkRXpXaWF5NEwteTRjY2tZN09GRDRUVDNlbWMzZDFHZnpSTE5RVVZ0NTBneVNPNUh3dTVJNWM?oc=5",
-      "source": "Business & Economy",
-      "published": "Wed, 16 Dec 2026 16:11:48 GMT",
-      "category": "Business & Economy",
-      "image": "",
-      "image_credit": "",
-      "image_source": ""
-    },
-    {
-      "headline": "American College of Lifestyle Medicine announces Stanford physician, researcher and chef Dr. Michelle Hauser as president - StreetInsider",
-      "summary": "Dr. Michelle Hauser, a Stanford physician, researcher, and chef, has been named president of the American College of Lifestyle Medicine. Her leadership marks an emphasis on integrating nutrition, research, and clinical practice in lifestyle medicine advancement.",
-      "why_it_matters": "Hauser\u2019s presidency is expected to drive evidence-based approaches emphasizing lifestyle factors to prevent and manage chronic diseases, impacting patient care and public health policy.",
-      "perspective_one": "",
-      "perspective_two": "",
-      "uncertain": "",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOcENBb29ybFppd1FWNWJrSmpvS1U4bDlZRlVVcm12VFA3cU5WSXNNV0h0S1hiNmNoRTBaM3h5bkFiTTBWcDBDamlzQnIxMmhlYkxWdjBHTFBOYWY4R0pSN0NiUXRUSC0yQVNBUUdZRjZCcFpMWGZqaU9JN1lpODdlZ1ZlWG5kaXBpZFRqQnlvanJqZ0ZQa0hPQmRqTDJWTlpUYTBvTXkyZFk0YzZCd0tlZ1VSanNnMWpseGVLNmN5dkRTNFItVmdobWFvbGhwQ09PUHphVEFPeEdidl96OFlWR3hrSmt6cTZZcFFtalh1bjJvZ3dDNEx5WDYyNGdSUjdBSUZzTDVKUk0wZw?oc=5",
-      "source": "U.S. News Society",
-      "published": "Wed, 16 Dec 2026 17:43:42 GMT",
-      "category": "Society & Culture",
-      "image": "",
-      "image_credit": "",
-      "image_source": ""
-    },
-    {
-      "headline": "What's your dream College Football Playoff national championship matchup? We ranked all 36 possibilities - Yahoo Sports",
-      "summary": "Yahoo Sports ranked all 36 possible College Football Playoff national championship matchups based on fan preferences and team potential. This comprehensive ranking highlights the diversity of competitive narratives shaping the upcoming season.",
-      "why_it_matters": "Such rankings influence fan engagement, media coverage, and even team morale, affecting the commercial and cultural landscape of college football nationally.",
-      "perspective_one": "",
-      "perspective_two": "",
-      "uncertain": "",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPX0xMRzFfQ3V2QXo5V0IwOW1zR0FwQmluRTM3UDN0ZHVLclEtZDNWcE5BVUZrcmZNREh3SFZjSmFXUmdHaXJNcWttZC1uSjZ1THhxb2xkaFJnN1lpajZmX3o1czczemYzVEVMd0U1Y2F4WFU1MUZxSnNaMDAzT0stTlBZdkR4cE5MeS1Pb3Q3a1U3NEgxSlJrdktDdFBWNTV1dGoxbEdmRHR5SzVmWDNvVVhtWFNIQUFDODJSUDBMMXNMQ2JRNDFVX19rQUFydWpwd3l3czVxbThIRGdNTzRBN01fUHhqbkE4N3VYalZ6RmNacjJvb0N1QWtVNA?oc=5",
-      "source": "Yahoo Sports NFL",
-      "published": "Wed, 16 Dec 2026 21:06:35 GMT",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSDNZRkZ3UUlRZDhnTXE4LU1NSXBQWTBhUHEwam1UaVRzWjYwNm5jdEVReXFEckw3SDV6SmlwNlMzcjkzNUlvT0E3YXRGc184VmU0Q1JQRDlIalctTkswNTdsZkRWQUtaQjBtWlNfTlladHRTNDg3MXV2TDdKdzVscGczT2FDcEtVb0d3b2J5a084cHFSQThz?oc=5",
+      "source": "CBS Sports NFL",
+      "published": "Wed, 16 Dec 2026 19:33:43 GMT",
       "category": "Sports",
       "image": "",
       "image_credit": "",
       "image_source": ""
     },
     {
-      "headline": "Teen Cancer Survivor Gives Away Make-A-Wish Wish to Help the Unhoused, Inspiring Others to Pay It Forward",
-      "summary": "Fourteen-year-old Jude Baker, after surviving Ewing sarcoma, used his Make-A-Wish to provide food and essentials to over 300 homeless people in Georgia. His altruistic act inspired others in the community to support unhoused individuals.",
-      "why_it_matters": "Baker\u2019s decision spotlights the power of youth-led charity to galvanize community support and shift perspectives on social responsibility and generosity.",
+      "headline": "Squirrel\u2019s Sneak Attack on an Owl Wins 2026 Comedy Wildlife Photo Awards (LOOK)",
+      "summary": "A photographer captured a dramatic moment where a young great horned owl fledgling was knocked from its perch by a squirrel, winning the 2026 Comedy Wildlife Photography Award. The image was produced after weeks of observation in a local park, showcasing wildlife humor.",
+      "why_it_matters": "This photo brings public attention to wildlife behaviors in an engaging way, fostering appreciation and awareness of animal interactions and natural ecosystems.",
       "perspective_one": "",
       "perspective_two": "",
       "uncertain": "",
       "confidence": "Reported",
-      "url": "https://www.goodnewsnetwork.org/teen-make-a-wish-feeds-homeless-gofundme/",
+      "url": "https://www.goodnewsnetwork.org/244772-2/",
       "source": "Good News Network",
-      "published": "Tue, 15 Dec 2026 20:19:17 +0000",
+      "published": "Mon, 14 Dec 2026 21:02:41 +0000",
       "category": "Good News",
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Jude-Baker-courtesy-of-Lacey-Gireath-Kevin-Godfrey-GoFundMe-.webp",
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/6783-e1797269656982.jpg",
       "image_credit": "",
       "image_source": ""
     },
     {
-      "headline": "Sarah McBride is still living \u2018rent free\u2019 in Nancy Mace\u2019s mind as Republican transphobe leaves Congress - Advocate.com",
-      "summary": "Sarah McBride continues to be a focal point in Republican Nancy Mace\u2019s rhetoric as Mace exits Congress. This ongoing public attention highlights persistent cultural and political clashes over transgender issues in US politics.",
-      "why_it_matters": "The narrative underlines how individual figures symbolize broader ideological conflicts, influencing voter attitudes and legislative agendas on LGBTQ+ rights and representation.",
-      "perspective_one": "Supporters see McBride's impact as advancing transgender visibility and civil rights progress in a resistant political environment. ",
-      "perspective_two": "Opponents view Mace's criticism as defending conservative cultural values and challenging what they consider radical identity politics.",
+      "headline": "How Democrats can start reforming elections \u2014 even with Trump in the White House - Democracy Docket",
+      "summary": "Democrats outline strategies to begin electoral reform initiatives despite Trump\u2019s White House tenure. These efforts focus on voting rights restoration, redistricting reform, and combating election misinformation.",
+      "why_it_matters": "Effective reform efforts could reestablish fairer election processes and protect voting rights against partisan obstruction, shaping future democratic participation.",
+      "perspective_one": "Reform advocates believe proactive legislation and litigation can mitigate voter suppression and improve electoral integrity despite executive resistance.",
+      "perspective_two": "Critics view such reforms as politically motivated attempts to influence election outcomes and threaten established state election authority.",
       "uncertain": "",
       "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa0xYMW0wenhRZW5kRkhFU2ktMks0OHktMkxtVHQ5VHhpYXNZM1BtOHhyUHdKNnctNDlLWjlRSWNrQmp6U2k3NUthTFhNd0x5eWVfbkNkZnFhcmRPM1ZjUFB3NjRsVThqX3NlZEc0bkdiWWM5ckpwUXpqSDU2UVpDbHRn?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVlRzbmN2SFppSWlfR2pWZERrdTlrMFk4Y29UR25Ya3Q0LTgwMUZmYnBOZnFDRDRmTWItbG15eEdickZFZl9uQjNxTWFmRW53X2s1czJjR2xPZW04Y3hDc254X2JZaXhHeUZTRGtsRlZtYzl6MTFJOTFTcEJKUFdUeFNxbjRvSVpDUlptQXgyczhUMFZjSDczMVpYN0lzNEJuMlJadjIyV05RNUVPejdBaDc5UHRnNU9SaGc?oc=5",
       "source": "U.S. Politics",
-      "published": "Wed, 16 Dec 2026 20:01:35 GMT",
+      "published": "Wed, 16 Dec 2026 19:44:19 GMT",
       "category": "U.S. Politics",
       "image": "",
       "image_credit": "",
       "image_source": ""
     },
     {
-      "headline": "After Supreme Court order, GOP is likely to gerrymander Alabama again - Democracy Docket",
-      "summary": "Following a Supreme Court directive, Alabama's GOP is positioned to redraw electoral maps once more, potentially shifting political power balances. This anticipated redistricting risks diluting minority voting strength under new boundaries.",
-      "why_it_matters": "Gerrymandering directly affects democratic representation and electoral fairness, potentially disenfranchising affected communities and influencing policy outcomes at state and national levels.",
-      "perspective_one": "The GOP argues redistricting is a legal exercise to comply with court rulings and preserve political interests fairly. ",
-      "perspective_two": "Opponents contend that the new maps will perpetuate racial gerrymandering, undermining equal representation protections guaranteed by law. ",
+      "headline": "Doctors, medical organizations urge caution after FDA approves 1st-ever multi-cancer blood test - ABC News - Breaking News, Latest News and Videos",
+      "summary": "Doctors and medical groups urge cautious interpretation following the FDA\u2019s approval of the first multi-cancer blood test designed to screen multiple cancer types. They highlight the need for further validation on accuracy and clinical utility before widespread adoption.",
+      "why_it_matters": "While promising for early cancer detection, premature use of the test could lead to overdiagnosis, false positives, and unnecessary treatments impacting patient care quality.",
+      "perspective_one": "Proponents emphasize the test's potential to transform early cancer detection and save lives through non-invasive screening.",
+      "perspective_two": "Skeptics stress risks of false positives and patient anxiety that may arise without robust evidence supporting broad clinical use.",
       "uncertain": "",
       "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQclU5Ym5HWHY5MkxhQ1FneUJXak5fMldZdzhpZ3EtZzhpSUJ4aXJ3X21DbjlESFNGaDFCMEpNME9INEx4eXF3WS0xdmZNY2I2UWhCUkdYanVQYVhkeWduUGotNnBhZnozc3BITW02b0RtRG1fU18xNVQxcldGSm1hRUtkbklIUTNQcEJrZnpHQm1lWW54SVNfMjNMX0VpQW5PWVJzRlBWVGs0ZVBvYVpVZk9RMA?oc=5",
-      "source": "U.S. Politics",
-      "published": "Wed, 16 Dec 2026 20:00:49 GMT",
-      "category": "U.S. Politics",
-      "image": "",
-      "image_credit": "",
-      "image_source": ""
-    },
-    {
-      "headline": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "summary": "Howard Lutnick, US Commerce Secretary, is scheduled to testify before the Senate Banking Committee about Nvidia's semiconductor technology and China. His testimony may clarify US policy on trade controls amid rising geopolitical tensions involving advanced chips.",
-      "why_it_matters": "Lutnick's answers will influence US regulatory approaches to safeguarding technology while balancing global supply chains and economic interests between major powers.",
-      "perspective_one": "Some senators prioritize stringent export restrictions to prevent sensitive technology from reaching China and enhancing military capabilities. ",
-      "perspective_two": "Others advocate for calibrated policies that avoid disrupting innovation, business competitiveness, and fragile semiconductor supply networks. ",
-      "uncertain": "",
-      "confidence": "Reported",
-      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC U.S.",
-      "published": "Wed, 16 Dec 2026 14:30:12 GMT",
-      "category": "U.S. News",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
-      "image_credit": "",
-      "image_source": ""
-    },
-    {
-      "headline": "Israel Iran war: Two foreign tankers get attacked by drones in Iraqi waters as ship catches fire after mis - The Economic Times",
-      "summary": "Two foreign oil tankers were attacked by drones in Iraqi waters amid escalating conflict between Israel and Iran, with one vessel catching fire. These attacks signify a troubling expansion of hostilities disrupting key maritime routes in the region.",
-      "why_it_matters": "Such maritime assaults threaten global energy supplies, heighten geopolitical instability, and risk broader military escalation in the already volatile Middle East.",
-      "perspective_one": "Supporters of Israel view countermeasures as essential to safeguard maritime traffic and national security. ",
-      "perspective_two": "Iranian allies deny involvement, criticizing foreign intervention and warning that increased aggression destabilizes the region further. ",
-      "uncertain": "",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPWjBnOHExX3F3empmSEV4NFEzVmMwUmVtMTZEZEJpS2Y2dUozazBGdTlqcnFoQWxIQUkwcEszbUlpU3N5a3JPc1YxZERQakJJaFE0VWFTX1Y3WXhVT21iYmlwNGd6dXZQLTlYYklJSDI2dDNiOW9DVnIzMUd0ZDBpcjFqSWt1X0t0REJDcmtBYk1HZ0szWUJkQVlTMV9XNG9jWUYxRmJhUngtZWVzS3lNQi1ILWROMnkzSGRqM3U2dEo2UXlJNDNtcEhuMGlDbVZsMzEzTzJvQmVfa3pDQW93d3Yxa1oybHlfY18wUXJ5TldzMUo0OTZzczRValZEM0NpSTVLbzJkalN3TVpzUHRtQVpiWU5nRUtXamIxRDRabG10UdIBpwJBVV95cUxNLWFWYndadlZlc0pKOW15Snk2ZmhBYWJQbjRIRWtMWnEzZXo4MnNabzExZlE2VDJ1TkZ1VmQzZmNzUDJzM3EwSGFxZzg5NUk4eHNaaWpsaTlyc0ktZlZWVmRBd3NWWVFHbmlxSldUM3g0YktUcDQtR0pVNUxGWjBSRnBFNTZRd01LeHFXQ3Zvb3plVW80Z2wyUHNld0hTaGZKTlRPS2hHeVVaZU5TNklzaVVUdzRKSEQ3UTgzQzNMT1ZwdHpOVlFQUldTZnpZdjA1LXhOcF82dzhJMzZyaV9mcGVSdjNKdW53aHRxOUd5MnJqLUlOV2RDZHlWYWZxQjlSS3BzU0poRGRIOGRmcE5YRmMtNmUwcmhoa1NySG84elB6Z3dBRU1J?oc=5",
-      "source": "Middle East Affairs",
-      "published": "Wed, 16 Dec 2026 14:25:56 GMT",
-      "category": "Middle East Affairs",
-      "image": "",
-      "image_credit": "",
-      "image_source": ""
-    },
-    {
-      "headline": "A Former President Calls for Change \u2013 And Backs Down - \u0627\u0644\u062d\u0631\u0629",
-      "summary": "A former president publicly called for political change but subsequently retracted their statement amid pressures and shifting dynamics. This episode reflects the complexities and volatile nature of leadership in the region.",
-      "why_it_matters": "Such contradictions from influential figures affect political reform trajectories and public confidence in governance and democratization efforts.",
-      "perspective_one": "",
-      "perspective_two": "",
-      "uncertain": "",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBDZVVNcEt1WE9jOHA4MmlPV1FwV1lCS2ozZi1ycW9haEVkM0pGSGUtU1BLSUgwbV91VkdyaUN3U0xrQQ?oc=5",
-      "source": "Arab News Middle East",
-      "published": "Thu, 17 Dec 2026 01:14:18 GMT",
-      "category": "Middle East Affairs",
-      "image": "",
-      "image_credit": "",
-      "image_source": ""
-    },
-    {
-      "headline": "FDA approves Galleri blood test designed to detect multiple types of cancer - WSMH",
-      "summary": "The FDA has approved the Galleri blood test, able to detect more than 50 types of cancer from a single sample. This innovation may enable earlier cancer detection and improve outcomes through less invasive testing.",
-      "why_it_matters": "Widespread use of Galleri could transform cancer screening protocols, facilitating earlier diagnosis and potentially reducing mortality rates for multiple malignancies.",
-      "perspective_one": "",
-      "perspective_two": "",
-      "uncertain": "",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUFJtQWJPWTRKSXRVdVZ0OEd0NHk4a25ody1FY28wZkVLb3NkMnlmOHZMeXgwbXpXd2d1MkhmZTlnUjdXbDlfRUdoVDQyUUtjSmlsSGJDVjQ5aUVsdHNqUm5pTnhIOHJnQ01ybWc5dllEbVVZVmx1STcxM01KdDZqd2FwZEZNNzFOcUxsWVJyX2ZZRmFZcmU1TGhBRklsQTBwSjQ0NEdzc0stal85bVZOelRNYw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONDZqNVdLb0ljb05pejZrUHlxQ3p0ZmpnR29ZQm9Sb2dwRFlwRzZnT1p6b2w0c28wQXBnSVliX2xFcFRmVUpZd3dSQWUxYXVzLTdXTEdMU0psVmFsRTBYV3lTeWhvUGJnYTktSTlZU2Z4NWVBcm5wNWRyRHNkYklaYVN4anh6UXJuR2tZeE9lZXc5Z1E3TGVpY2hwLUNOWkNCV3VuNkdTUzExNW8?oc=5",
       "source": "Health & Medicine",
-      "published": "Wed, 16 Dec 2026 23:09:33 GMT",
+      "published": "Wed, 16 Dec 2026 20:46:56 GMT",
       "category": "Health & Medicine",
+      "image": "",
+      "image_credit": "",
+      "image_source": ""
+    },
+    {
+      "headline": "One fatal flaw for all 12 teams in the College Football Playoff: What could doom each contender - CBS Sports",
+      "summary": "CBS Sports analyzed each of the 12 College Football Playoff teams, identifying one critical vulnerability that could prevent their championship success. These weaknesses range from injuries and coaching to schedule challenges and inconsistent play.",
+      "why_it_matters": "Recognizing these flaws informs coaching adjustments, fan expectations, and betting markets, shaping narratives as the playoff season unfolds with heightened scrutiny on team weaknesses.",
+      "perspective_one": "Supporters argue identifying flaws promotes strategic focus and team improvements vital for playoff success.",
+      "perspective_two": "Critics say overemphasizing flaws can create biased narratives that unfairly affect team morale and public perception.",
+      "uncertain": "",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNTVMOGphNHZ4WTRSSnRGdVVRRmRmWDBqWmQxM3NyWEc1QnA2Vm92bWRPWEt0U3hlOGlkbk1pVUo3OV9XNHEzaURuT280SXdMSkNNUUFZSDBLbWJyQmFzb2R0TXBVN1FjeGVsemxnVW0zbE0wdGRvN3JDZTVoamJscW5BTmdPYUtMZllZcEQyTzcyQ3ZxaHgwTV9XZw?oc=5",
+      "source": "CBS Sports NFL",
+      "published": "Wed, 16 Dec 2026 18:07:00 GMT",
+      "category": "Sports",
       "image": "",
       "image_credit": "",
       "image_source": ""
@@ -261,12 +181,6 @@
   ],
   "more_stories": {
     "U.S. Politics": [
-      {
-        "headline": "How Democrats can start reforming elections \u2014 even with Trump in the White House - Democracy Docket",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVlRzbmN2SFppSWlfR2pWZERrdTlrMFk4Y29UR25Ya3Q0LTgwMUZmYnBOZnFDRDRmTWItbG15eEdickZFZl9uQjNxTWFmRW53X2s1czJjR2xPZW04Y3hDc254X2JZaXhHeUZTRGtsRlZtYzl6MTFJOTFTcEJKUFdUeFNxbjRvSVpDUlptQXgyczhUMFZjSDczMVpYN0lzNEJuMlJadjIyV05RNUVPejdBaDc5UHRnNU9SaGc?oc=5",
-        "source": "U.S. Politics",
-        "summary": "How Democrats can start reforming elections \u2014 even with Trump in the White House Democracy Docket"
-      },
       {
         "headline": "LIVE: Senate panel weighs risks of Supreme Court expansion - The Hill",
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPanhqTU5VUDdPellRZFpOelVkLW95TGZJQkxpc2tHMThvRF9XMnlxVjEyLTF4TVZUbXMyM1BnUlI2NE4xUTJYcF9GVkVzNjRfOHFQZlptZEZBYVotRGd2UEZaaVh5NU0tUnlqVmxOZm8xVnhyWVdkMEV2WEJmVENUQTEyaXJ2dExMTTM1R20yT2JmcUdTX2liTVNrdTJTUU9xems3d0RFYzNhWGlU?oc=5",
@@ -278,15 +192,15 @@
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaGpWcmxneldrQktqcG1SUlFoWXdrOFBqaFFqenV2N3pkSS1DaHpKZ2xkaGw4d0txMXdfUlE1MEhvbDBWa0hGZGdLVjZBTEltazJMX08tdFFVTlpjWHRfWjlIS2NaaHpQWTd0V1dXZ2Jkb0ZTVHc0ZWo3Qlp0V052akdaSDMycl8t0gGOAUFVX3lxTFB3WVZJR0hDWDJUVmFjZkNkVFJMTXB6MXdBT2hOSkpHTTd1dklRTldwRFQxMVo4N1ZlTnpTUXpub0Yzb3dFNUowSm9NT3ZPRkp2Qjg1UlVBRDBuenRfR1Jjc0phdm5jVHJtdjhRbkdZQmtuNzN0bUcyWW9kV0t4NERRbkV2aGEzOHRGQ1Fjc2c?oc=5",
         "source": "U.S. Politics",
         "summary": "Supreme Court tosses ruling against Alabama GOP House map The Hill"
+      },
+      {
+        "headline": "How best to resolve the court\u2019s latest election law case - SCOTUSblog",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOR0xza2NHb2UwZHJpOWhhdEdCakk1Q0pLS0d0Wnp6b2lwVDQ4a25UN00tanB4Y2t2c1JnZUNfSThQRjdyMTJwOFFqb0k4bS1PTllJeVhhbkJnMzhMU2pCWnBoa05lLWxQbFVLZ2VsakpoLVVzeTlXNU5CN0txLTVBcVY5VmExcGU3TkM3ekFESjJCbmpfUXc?oc=5",
+        "source": "U.S. Politics",
+        "summary": "How best to resolve the court\u2019s latest election law case SCOTUSblog"
       }
     ],
     "U.S. News": [
-      {
-        "headline": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-        "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC U.S.",
-        "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive."
-      },
       {
         "headline": "Rapper Doechii responds to Gotye's lawsuit over Anxiety sample",
         "url": "https://www.bbc.co.uk/news/articles/cmn0d60g97pwo?at_medium=RSS&at_campaign=rss",
@@ -298,15 +212,15 @@
         "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOTZ1MmFMMFdCRzc1bDl4ZkY5UUxpOEFnT1d0YjZfQm9KOThQVkNPeWR6LXRubjBhYlhWY1VHTUVkYlV4djQ4YmNNZl9hQ0dfbzNFYjBxMnphZ3JvQ1phZjFZSnRMVEZHQ0RsLUZPeXdNdmUyQ2xLQldCOVlCZWNaVkIzV21wNVlGM01sSTFfZHhlQVUyNUtZQlhtb1F2MlF6YzN1cXh6X1NmZm5zSFd6Sk82Z25uc1k?oc=5",
         "source": "Associated Press U.S.",
         "summary": "The New York attorney general is investigating Nvidia, a source tells AP WTOP News"
+      },
+      {
+        "headline": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
+        "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC U.S.",
+        "summary": "Newly released footage played in court shows the build up to the killing of Liang Jie Cai last month."
       }
     ],
     "World News": [
-      {
-        "headline": "Latvian security guard jailed for spying for Russia",
-        "url": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "summary": "Igors Andrejevs is jailed for eight years for gathering information on Ukraine supporters and border defences."
-      },
       {
         "headline": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
         "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
@@ -318,16 +232,16 @@
         "url": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
         "summary": "The butterflies began their trip in Canada between late August and September to make the two-month journey ahead of winter."
+      },
+      {
+        "headline": "The New York attorney general is investigating Nvidia, a source tells AP - WXOW",
+        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOcUdxd1RldzFRRHNvY2s3Y3dkOVBtYnpOM1I4SDRhcWRtYWRPUW02RVVuV1RDQTNZRi0zdmRGNFJmdXZNaU9iRHBFSlY1M29vYWdIZWctaXNKbGxGby1YZmFWSDNJM0VSZXJtdDV4NU5rcnItbW5WWExfOVUtenMxLU9WbjFJdG90QlE3R1NSOU9zckpmc0ZhbUgxQzhOby1BWUpHeVZzeXgtUFhNWHFQY2VuQU01SVFUcGEzMVh5YWpzVDZlOGFmYUFRbTJCR29UM001Y0xhRkYtU2NuRWZCUlVvR2hUemVrNVdORTZKMENmc00?oc=5",
+        "source": "Associated Press World",
+        "summary": "The New York attorney general is investigating Nvidia, a source tells AP WXOW"
       }
     ],
     "Conflicts & Security": [],
     "Middle East Affairs": [
-      {
-        "headline": "Anthropic in talks for $17 billion financing to buy Nvidia chips, source says - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY1VaeFg4RjUwaDBiQ3I1TTl2VGFXNzh0enBhbk03Vm1EUEFIcXkxazE5aG5xNnN2VmkxY19mOGh6MHVJdjU1T08wckpVek1sQ3ZHb1pWUG0xdDZPYTFMMWMyNU90MldvTHZsMFJ2b2k2VTQwc3pELUh5M3VyQTh4TWE2V2FMSjQ3a2RCYjRxTVR5UzZwU1lHYkJTNnFzNGxrTUR2SDBkTXZkekJoYnJ4MjF5aDZRUmJBaklWa2FZTnRFRjJrcHg4a3NGZS1FdDJrN1E?oc=5",
-        "source": "Reuters Middle East",
-        "summary": "Anthropic in talks for $17 billion financing to buy Nvidia chips, source says Reuters"
-      },
       {
         "headline": "Saudi Arabia says no casualties from attack on Jazan power plant - Middle East Eye",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeUJGY1VXMUMtOVpjQmlKUTZLOG5QeTB5RU5YX1ZoUFVLcXV1YmJHTDF3RGRfaElLRlV2ZW8zb3FpLS1OYld0c1RIcW5lckNVd0EzLXVOaGpGMzJUQkVrQVc2YVBBNzRFT0pnQlYzNjl0QjktWUF6cEtFa3hLTXZqeUZlY1FlZkxqVTZsM1E0YlpZX2t3d2t0endYd1I0cDcyXzFiRXBBSGRadDI0azE5bktXZw?oc=5",
@@ -339,34 +253,40 @@
         "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdFFINHVCZm4zcDFHbHc1UjQ5a1lrNDRVLXZXbHlzc0RQaXhNMWxVV3k2TVZIMFdWRi15aXl2dkNKa0V4U21heEZCZUpXNjg5MS1LdE1RTm5nVDVycENWY196N0NEUkcxVzhTVXlIMHZ4RlZvaWQwdmdOVl90Q0JxZGlGQTlTLWR3SW5mdFhEVzVJWndjaGkwdnFNMHAxYm1SQkdSYXJhcDdZR0ZSbVdwRWpUb0tfRVdPZ1Aw?oc=5",
         "source": "Reuters Middle East",
         "summary": "EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say Reuters"
+      },
+      {
+        "headline": "Israel approves plans for over 2,000 settlement units in West Bank under Eisenkot government: Report - US Muslims",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPT3lwc3pqaXhTVmI1X2tFMk4zMFpqSF9uRUl3eW9RSkFJMHZ0X2hwazlPeDhBSFdYRFVULTJmUWdXMFJzU193ZTNzYmp3NmxpRV9Yc0tIdEFVQ1VjTTA1SFVYSFFXN0dIZ1Q2ejlnTjQ2eTg4RllKRzdSQTIzQWhpd0ZidElvSnJxZGFSdGJ0clhlZ3c2REotcmprQ0dhN2IxcUlqam1EODlGVDQ1Z2RjZ1BGUGdDYWxtNUHSAcoBQVVfeXFMUG9HbFFSUkc2eG9YSlM5SjN2bUQzLV9YeHlmVTIwWlI2YzNCa1NyMllVb3N5MVV0ZUJfY0twcHB1bm1VdUVtTU5UU01ZRDl1akFYd0xEQWhWRG5YQk9lVWFUNENzRlBacVVJZ2lTcUE3dWl6cFRBUHdDTmtJb3RLRGt4TmpqdjhpSWZLQzNpLWdyRTJRQWtMUHBfUmtiUldXbjhrOG9tN200ZGV4WEcwWUE3MU04aF9nXzlaem1qVVNCNU9jWmNfTU13Zw?oc=5",
+        "source": "Middle East Affairs",
+        "summary": "Israel approves plans for over 2,000 settlement units in West Bank under Eisenkot government: Report US Muslims"
       }
     ],
     "Health & Medicine": [
-      {
-        "headline": "The FDA Just Approved the First Multi-Cancer Blood Test - Yahoo Health",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTjZqUS1YUFBDeC03Um9OWmhQQ2xBdjd0WkZZNmZMTjZaS3FabjlyTUNyOFRZRVpCMW9JU3J2bERicXlYQncxbjVhZk5nYXNCS2F4RzBvdldCM1ZGaEVUVEUtTTJVcTY0aGcwNnU4YkwwUnF6bFoyZmZya1N3WnVLWm9XbWpqRUZULTdrdmpldnlnTGkzU095VjhpYWw?oc=5",
-        "source": "Health & Medicine",
-        "summary": "The FDA Just Approved the First Multi-Cancer Blood Test Yahoo Health"
-      },
-      {
-        "headline": "FDA Sets July 2027 Target for Decision on Weekly HIV Treatment Pill - Gayety",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRWpheTBETjVHbXcyVjlUUkQxbWxvTDVaUjlsZjV0Y09RVS1hS0Z4NHdKNTBvMUdscTNaZ0FGcVhLU0gtd044NTRkN1lVSFd3cGtYZ1UydzZKRDllclNLRGpuT1FxWW0yNTBUSk1UNVNNR0I2bUItNVBzVW9pX1lwVQ?oc=5",
-        "source": "Health & Medicine",
-        "summary": "FDA Sets July 2027 Target for Decision on Weekly HIV Treatment Pill Gayety"
-      },
       {
         "headline": "Psychedelic medicines face another challenge beyond FDA approval - Drug Discovery News",
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUW55M1IzQkJKN0JqRjFoTHFvM280TG9aYUViV0lobVJNUldvY00zNzhfeEc1ZWkzWURQd2t3Vm9aMzhyZXhYdERwakhMZ1kwcUlVMV84SFZwUUczLWMtNkU4T3NSTjlMU01OVC1RemZ6SU85SWJMS18yaTlqbU5VOEIwamJMdEMzSzVURmowVHdaSjNhUXN3bGR3RHdOeGY5MThhOWdKNA?oc=5",
         "source": "Health & Medicine",
         "summary": "Psychedelic medicines face another challenge beyond FDA approval Drug Discovery News"
+      },
+      {
+        "headline": "Galleri's FDA approval brings new choices for adults 50 and older - qz.com",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMUVPN2FTYUlHOUVSelJpTEJTZ1JSRjJJajJ2engwZXFlajU3aWhXYWIycGhTZ0ZLWUt3ZEl3NFJNMXJtNUNnaGhNN2FrTTlrVksxekJXQ0JGYzU0R1JvNXB0SmU1STdCTmV6R2cxUDdVbkRCVG5TWkJrRXN6ZkQ4YWRBb3F4U3lCYTBmZg?oc=5",
+        "source": "Health & Medicine",
+        "summary": "Galleri's FDA approval brings new choices for adults 50 and older qz.com"
+      },
+      {
+        "headline": "FDA approves Galleri blood test that screens for head and neck and other cancers - Oral Health Group",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNGR2LUU0aUVUZDBZZW1FRXp2N2tDakQ0MmN4d1VNWnBVZWFqTC1OczhHNXpaS3ktQkZpSjNPV3kxR2l2elk5aVNoOW9rRGE3ZWo2Sk9rcmtRRkFrLWozcHhMbk04V1NTXzRjWHJPLVVUREk4SUo1RUxDUk56TGpTNGp1ZGFneXJjbEpFTW1oWkNnQjM5dk5WWjIzZ2JUd3pNTjBXd282dnlKZ005WDNXUTRvYkUzVFFzbVVIOXNadVFrQmVyQlE1ckU4dVh2MkxzVHc?oc=5",
+        "source": "Health & Medicine",
+        "summary": "FDA approves Galleri blood test that screens for head and neck and other cancers Oral Health Group"
       }
     ],
     "AI & Technology": [
       {
-        "headline": "Artificial Intelligence and Cybersecurity: From Protecting Data to Protecting Autonomous Systems - Telef\u00f3nica",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMGxkMXJXajRiSVNpNF9fXzlTSlpjZWh4V28tU3Y5bGdGQVZ2TjlBaFh5VS1qWk9WUXdQanY5NnkxdWpFUmJQaDhaSlcyWDItYW5OWnp0SU51Wmg2dEFVRFAzWFdNOXlweVptcFRtaWR3WDQ2TDh1SEN5MGtUTU90Rk5lUkNoUGd0QnNQY19aU2xBN0FFMzVRMHBGOUE3akcxWERxeTFWUUVubHotMzNTaUxvbkZicDJ0VWoxLXFQNG5fUDRjRGFieWU0NE1Td2xOVkl1Vg?oc=5",
+        "headline": "Microsoft Urges Nigeria to Invest in AI, Cybersecurity, Digital Infrastructure - THISDAYLIVE",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMlctanY4cWJKOGg3ZHNOTlZiMWY1Qk9WY2Q4cmFJNUZWdTFFcVNzbWJZZTJyMnZDR2NrajZWVTNRVGUza0xzVldXUUpTU2U2QTdCeU1fQjU2Nkw5d25BcVpGalVBWjY5S0hUd2FDRU43d0FEVXBHVk40QXdwZG9rN0xRWnp3UVZ5ZC1WX1V5QlVFVmx1UFB4SWFVREVCT1diVXd4SC1fT0l0YlVuNzh4T2VEcEJsTlU?oc=5",
         "source": "AI & Technology",
-        "summary": "Artificial Intelligence and Cybersecurity: From Protecting Data to Protecting Autonomous Systems Telef\u00f3nica"
+        "summary": "Microsoft Urges Nigeria to Invest in AI, Cybersecurity, Digital Infrastructure THISDAYLIVE"
       },
       {
         "headline": "DOJ targeted in AI-powered cyberattack exploiting Microsoft systems - Washington Examiner",
@@ -381,45 +301,26 @@
         "summary": "Google says the first autonomous AI cyberattack has happened. It won't be the last. Mashable"
       }
     ],
-    "Business & Economy": [
-      {
-        "headline": "Fed's Bowman won't commit to 2027 rate cuts, warns of AI data-center financing risks - CEO Economy",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdzlXYmoxbGo4dG41NmJRUEtvME1EeC1CaUttR0xrYzJsZXFNbVZLMXFzdXh5Qzd4dEhmZmtmakF1LUw4aHdnMDZaSzFXY0V2LS1NZVc5d1lsME5MNEtvRjc4alRndk9SNjVfZnlMZERVcDFKZUkwR2FOVDRLYVhyUDFXS1o5eWd6ejhINzdGZlloWTBrR0VIZnlOMjBZWms5MnlF?oc=5",
-        "source": "Business & Economy",
-        "summary": "Fed's Bowman won't commit to 2027 rate cuts, warns of AI data-center financing risks CEO Economy"
-      },
-      {
-        "headline": "AI-driven stock market boom powers consumer spending amid stubborn inflation - Hartford Courant",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TMEo4WUdqeUJVMnB1YnZWelFIQlpaUi1reFN4c0l0cXZMUlNyYWZEOGNaaWVyYW9oMEl3dzd3d3pSTU1RMnVYLWFLWldVbW8xU21MT0FsVFpwdk11UlhqZzRwLV8xeUpoR2lFcTFPLVI?oc=5",
-        "source": "Business & Economy",
-        "summary": "AI-driven stock market boom powers consumer spending amid stubborn inflation Hartford Courant"
-      },
-      {
-        "headline": "Fed Rate Outlook 2027: US Inflation and January Decision - Equiti Global",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY1lsOGNvbDRpcVZmaDhmc3dJQm5ZcjVGZ3l5YkFydXJUZHBCRml1R1ZmN0FCMXZkcEl1cFFVTGMwcTJTa0ctaVA5TUNGOHktWUFOdzFOUWdSY0diQVVsMUlja2F1SGRKZWUtUmxBSFdkSFRLOXFxZUxjSFhkSk5TT3FmUGh3MFNiT28wa0c4WlhXOUljWWFEajQtR0Fkcm41?oc=5",
-        "source": "Business & Economy",
-        "summary": "Fed Rate Outlook 2027: US Inflation and January Decision Equiti Global"
-      }
-    ],
+    "Business & Economy": [],
     "Society & Culture": [],
     "Sports": [
       {
-        "headline": "Indiana vs. BYU Prediction: College Football Playoff December 18, 2026 - VSiN",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQXNDOUhqSVVFdXZkbUVTUkVKTDlUT1ROVVV6Q3dmOW8tNVVKMzZKaHJ2QllWeVNfWlR0Z1Z0bVF3TTE2aEhnbXUyRktYSzFEUFBVTWsxckgwQlBNejlxbmJ3aDQxZTJndkhzYnNTYmtWbElqTGhBN1Z5dVVKcFpyNEp1LVZYN2VNQWFaZWhsRng2T1pud2tHYzVNcFJIbmtrSjBIbQ?oc=5",
+        "headline": "Oregon visits TCU on Sept. 18 in a College Football Playoff-driven Power Four matchup - Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUjNodGtVSnFBN1FXdXl3SkZMZ2ZXTGRIZmFHOFpzMV92SlFjZUVQYkVLM2xIblcwWTI2R0RaQ1FDN0hhWTQzN2FaQzZya19WWmV5WUJFVmlsc3JMWGI2WDlXNndOTzZ5Z0ozSExEME10S3NYczB6N29JVGJzQklCQkVKOWZrNGE4TEhXdXBHVlBLQUdWUGc?oc=5",
+        "source": "Yahoo Sports NFL",
+        "summary": "Oregon visits TCU on Sept. 18 in a College Football Playoff-driven Power Four matchup Yahoo Sports"
+      },
+      {
+        "headline": "From the College Football Playoff to the World Cup, finding the game is getting more complicated - Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT0psNS01X0xQU3Vab1ZOQlNzSmJsYUQ1M0ZvcEJaNkxsUnZ4Wm5zNkNHbE1BbzZGMEVxd2dISVJDRlRINm1GZV9zTmhqQjJpNzg1US05ZFRIYnlFMDl5ejh5aVpXZmFDT0pMbWNiYWlzVzNFMHpoejF1OVBmQ0JSUTVnemZwVi1qeTREZ1Eta0FhbDh6M1VucjJyQ0VIY0pl?oc=5",
+        "source": "Yahoo Sports NFL",
+        "summary": "From the College Football Playoff to the World Cup, finding the game is getting more complicated Yahoo Sports"
+      },
+      {
+        "headline": "College Football Playoff first round odds, picks against the spread: BYU-Indiana, Tennessee-Iowa - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOS05hQU5zTnN3bDJuM3BxMlBpRDd1YTlyWnlJWXhUM3ptdHp4Z3VBTl8tUHBuWWE1aTByLVhIY1J1NC1TOVhUTHVrLUYzZXotZllIamxWRW1jLXNKY3JPa3RxMDgwazQ1bmlmUjFLS2N0cEhZZnJpOFV3aW9qbzVJMEcyWWlDZmlyX0pEYnZYeWJYbVVpeFloUFhR?oc=5",
         "source": "College Sports",
-        "summary": "Indiana vs. BYU Prediction: College Football Playoff December 18, 2026 VSiN"
-      },
-      {
-        "headline": "2027 SEC football schedule by team: Key games, dates ahead of shift to 24-team College Football Playoff - CBS Sports",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSDNZRkZ3UUlRZDhnTXE4LU1NSXBQWTBhUHEwam1UaVRzWjYwNm5jdEVReXFEckw3SDV6SmlwNlMzcjkzNUlvT0E3YXRGc184VmU0Q1JQRDlIalctTkswNTdsZkRWQUtaQjBtWlNfTlladHRTNDg3MXV2TDdKdzVscGczT2FDcEtVb0d3b2J5a084cHFSQThz?oc=5",
-        "source": "CBS Sports NFL",
-        "summary": "2027 SEC football schedule by team: Key games, dates ahead of shift to 24-team College Football Playoff CBS Sports"
-      },
-      {
-        "headline": "One fatal flaw for all 12 teams in the College Football Playoff: What could doom each contender - CBS Sports",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNTVMOGphNHZ4WTRSSnRGdVVRRmRmWDBqWmQxM3NyWEc1QnA2Vm92bWRPWEt0U3hlOGlkbk1pVUo3OV9XNHEzaURuT280SXdMSkNNUUFZSDBLbWJyQmFzb2R0TXBVN1FjeGVsemxnVW0zbE0wdGRvN3JDZTVoamJscW5BTmdPYUtMZllZcEQyTzcyQ3ZxaHgwTV9XZw?oc=5",
-        "source": "CBS Sports NFL",
-        "summary": "One fatal flaw for all 12 teams in the College Football Playoff: What could doom each contender CBS Sports"
+        "summary": "College Football Playoff first round odds, picks against the spread: BYU-Indiana, Tennessee-Iowa The New York Times"
       }
     ],
     "Good News": [
