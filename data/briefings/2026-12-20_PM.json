@@ -1,291 +1,275 @@
 {
-  "generated_at": "2026-12-20T18:20:17.841079-05:00",
+  "generated_at": "2026-12-20T19:13:35.326423-05:00",
   "edition": "PM",
   "stories": [
     {
-      "headline": "Politics chat: Republicans break with Trump on the Epstein files",
-      "summary": "Congressional Republicans have delivered setbacks regarding the Epstein files, yet President Trump maintains that his influence within the GOP remains unchanged. The dispute centers on party alignment over the handling and disclosure of Epstein-related information.",
-      "why_it_matters": "This split reveals challenges to Trump's control in the GOP, potentially shifting party dynamics and affecting legislative priorities tied to his political agenda.",
-      "perspective_one": "Some Republicans argue distancing from Trump on Epstein files is essential to uphold ethical standards and restore GOP credibility ahead of future elections.",
-      "perspective_two": "Trump supporters contend that his political influence remains strong and that distancing dilutes party unity and undermines his leadership role.",
-      "uncertain": "",
+      "headline": "Trump claims US report on election fraud and foreign interference submitted - The Guardian",
+      "summary": "Donald Trump claims that the US government has submitted a report on election fraud and foreign interference. The specific contents of the report and its verification remain unavailable publicly, raising questions about its impact.",
+      "why_it_matters": "If verified, this report could influence ongoing debates about election security, voter confidence, and foreign interference policies in US elections.",
+      "perspective_one": "Trump and his supporters argue the report evidences significant election fraud and interference, justifying stricter election laws to protect future polls.",
+      "perspective_two": "Critics contend the report lacks transparency and may be politically motivated, risking undermining public trust in democratic processes without substantial evidence.",
+      "uncertain": "The report contents and official government confirmation are currently unclear.",
       "confidence": "Reported",
-      "url": "https://www.npr.org/2026/12/20/nx-s1-6085578/politics-chat-republicans-break-with-trump-on-the-epstein-files",
-      "source": "NPR Politics",
-      "published": "Sun, 20 Dec 2026 07:02:57 -0500",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbEZXQmdXTW43R1FrbG9VTlBHejlsZU9maldBS1F3alhRM0ItdVRQSEVWV19TbGYwbUxtY08ycjRheEZKeG5NakdTSkdrNHA3cnVyUTBudldkUFR1bkdJZ0RtMHdVcXZaQ2duTE1xM1FsVXppTlF5MHBRNkFINVJINzd4ZEI2WXlRUUstei0yd2llZw?oc=5",
+      "source": "USA Today Politics",
+      "published": "Sun, 20 Dec 2026 18:41:00 GMT",
       "category": "U.S. Politics",
-      "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+      "image": "",
       "image_credit": "",
       "image_source": ""
     },
     {
-      "headline": "Vance calls out hecklers as he's booed at conservative conference",
-      "summary": "Vice President Vance criticized hecklers as protesters chanted opposition to the Iran war at a conservative conference where he was booed. The event highlighted sharp divisions within conservative audiences over U.S. foreign policy in the Middle East.",
-      "why_it_matters": "This confrontation signals growing unrest among conservatives about military involvement in Iran, possibly influencing policymakers' approach to the conflict and public support.",
-      "perspective_one": "Supporters of the Iran war argue that confronting threats decisively is necessary for national security and regional stability.",
-      "perspective_two": "Opponents view ongoing conflict as costly and unjustified, calling for restraint and alternative diplomatic solutions to avoid deeper entanglement.",
+      "headline": "Two more touchdowns for Chuba Hubbard in Week 15 vs. Bengals - Yahoo Sports",
+      "summary": "Chuba Hubbard scored two additional touchdowns in Week 15 during a game against the Bengals, enhancing his season record. This performance highlights his growing impact in the current NFL season.",
+      "why_it_matters": "Hubbard's consistent scoring boosts his team's offensive capabilities and informs strategic decisions for playoff positioning and player utilization.",
+      "perspective_one": "",
+      "perspective_two": "",
       "uncertain": "",
       "confidence": "Reported",
-      "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC U.S.",
-      "published": "Sun, 20 Dec 2026 15:29:13 GMT",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNUN2bk5CTUpFZ2o3d3Q5UDJwWHh1OGNMN0hxRl9WM1c1VlB1bEhKeDYtSURIeXZad3lXUjgtdEZaREczTE5oTERCRmhQR0IxQms1UGVkbEdQdDBCNldfUXRhWFF3d1FRdWs2TFFEZUI3RDBHVWl4RGphRW0tZDh1M2FJaEhmcG9Bb19VeGRxRQ?oc=5",
+      "source": "USA Today U.S.",
+      "published": "Sun, 20 Dec 2026 23:43:11 GMT",
       "category": "U.S. News",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a0dc/live/052d4110-fc6e-11f1-83aa-1be806eb3ef7.jpg",
+      "image": "",
       "image_credit": "",
       "image_source": ""
     },
     {
-      "headline": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
-      "summary": "Allie Pasieka, deputy director for the IRC in Haiti, reports escalating challenges in delivering aid amid pervasive gang violence, worsening hunger, and child malnutrition. The deteriorating security conditions hinder humanitarian operations and jeopardize vulnerable populations\u2019 survival.",
-      "why_it_matters": "Increased gang violence disrupting aid severely impairs efforts to combat hunger and malnutrition, risking a humanitarian crisis that threatens children\u2019s health and community stability in Haiti.",
-      "perspective_one": "Humanitarian agencies emphasize urgent need for enhanced security measures to ensure safe delivery of aid and prevent widespread starvation.",
-      "perspective_two": "Some local actors argue that addressing root political instability is crucial before aid can be effective, warning against short-term fixes alone.",
+      "headline": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+      "summary": "Thousands of protesters in Israel blocked a major highway and lit bonfires in the largest anti-government rally since Prime Minister Gadi Eisenkot assumed office earlier this month. Authorities increased warnings about protest violence, especially risks targeting Arab citizens amid tensions.",
+      "why_it_matters": "This large-scale protest challenges Eisenkot's nascent government authority and risks escalating ethnic tensions, potentially destabilizing social cohesion and security in Israel.",
+      "perspective_one": "Protesters see their mobilization as crucial to resisting policies they view as undermining democratic norms and minority rights under Eisenkot\u2019s leadership.",
+      "perspective_two": "Government and security officials warn that protest violence risks inflaming ethnic divisions and must be controlled to preserve public safety and order.",
       "uncertain": "",
       "confidence": "Reported",
-      "url": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns",
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
       "source": "NPR World",
-      "published": "Sun, 20 Dec 2026 17:28:46 -0500",
+      "published": "Sun, 20 Dec 2026 01:27:11 -0500",
       "category": "World News",
-      "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3017x2011+0+0/resize/3017x2011!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6b%2F1d%2F72945155483a9fc009e6daac44a3%2Fap26353854561422.jpg",
       "image_credit": "",
       "image_source": ""
     },
     {
-      "headline": "Lebanon\u2019s president hits back at Hezbollah as power struggle intensifies - Al Jazeera",
-      "summary": "Lebanon\u2019s president publicly opposed Hezbollah amid escalating power struggles between the government and the militant group. This confrontation marks increasing tensions threatening Lebanon\u2019s fragile political balance and security.",
-      "why_it_matters": "Heightened rivalry risks destabilizing Lebanon\u2019s governance and exacerbating sectarian divides, complicating regional diplomacy and prolonging domestic unrest.",
-      "perspective_one": "The president asserts defending state sovereignty requires resisting Hezbollah\u2019s dominance to maintain political independence and national security.",
-      "perspective_two": "Hezbollah views itself as a legitimate resistance movement and protector of Lebanese interests, opposing what it sees as external and political interference.",
+      "headline": "Eisenkot Shifts Israel Iran Strategy Toward Uranium - Peradaban.id",
+      "summary": "Prime Minister Gadi Eisenkot has altered Israel\u2019s strategic approach to Iran, focusing more on uranium-related concerns. This shift signals a recalibration of security priorities in response to perceived nuclear threats from Iran.",
+      "why_it_matters": "Redirecting focus to uranium increases Israeli attention on nuclear proliferation risks, likely affecting regional security policies and international diplomatic tensions.",
+      "perspective_one": "Supporters argue this strategy better addresses evolving nuclear threats from Iran, enhancing national defense capabilities and deterrence.",
+      "perspective_two": "Critics caution that emphasizing uranium may escalate regional arms races and complicate diplomatic efforts toward nuclear nonproliferation.",
       "uncertain": "",
       "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVWJIYUZBNDZFWk1rdnlHVmlqSWR3aUdfSXhiRmp5MkNwVy01c2k1Q0JlOHVNLXlidFRPNlVKRFFhYm9Cd2lWcDR5cVpIVTZOUHNRNjRBMC1aV1c2b0lyNk1kUnRGNUp3bkhGc2k0OVlMbGZZb0tUcWJIQ0dHTmJhTXNNUDAzcHc2SFR3NThDdExGMmlrblhNOHR4RkNqNlgzNXZ1Rmd3d3lRbjNUdzhtUm5WamlLTWfSAbwBQVVfeXFMT1RzazluZGxyU0ZZNFhfRlp0RHVuU25HTzVXRmFqaW5OMjl4NjdoTDBPZWw0UEI3dFg3aE1KVWRyaFNmcy1MU0xjcVQ2STk4UlNnSC13NGpjMHRtcFhKUTRTQUdXYW1lRWVKY2UzSFAxeVN4U3hwVEFZUFRYVUxuN2tfV2ZiUFdlZTk4S3pJamF2SDZWMWxYcFR4ME9tYW1PYnR2X0ozZ2R2OXBCc3VqVVlobGROV1pYT2p4dTc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBHUXlEYzF0T3BwUHZWb3c1MTFMek9ENXNKYWdRbDZPR0lZbk9BY0tPZXEtU2Q3dkhpY012cDdPNjBwZW1GSGFGSXhDNWNITXA4Q0NIU1AwdzZVMzBpRllONDVTbC0xbGlsaVo4bFR3?oc=5",
       "source": "Middle East Affairs",
-      "published": "Sun, 20 Dec 2026 20:37:30 GMT",
+      "published": "Sun, 20 Dec 2026 12:05:18 GMT",
       "category": "Middle East Affairs",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/2nd_CTBT_Science_Diplomacy_Symposium_%2827472625147%29.jpg/1280px-2nd_CTBT_Science_Diplomacy_Symposium_%2827472625147%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_credit": "Wikimedia Commons \u00b7 The Official CTBTO Photostream \u00b7 CC BY 2.0",
-      "image_source": "https://commons.wikimedia.org/wiki/File:2nd_CTBT_Science_Diplomacy_Symposium_(27472625147).jpg"
-    },
-    {
-      "headline": "STAT+: Congress passes major health package, confirms surgeon general and HHS appointees",
-      "summary": "The U.S. Senate approved a comprehensive health care package and confirmed several nominees for Surgeon General and Health and Human Services posts. These appointments advance the administration\u2019s healthcare reform agenda and strengthen public health leadership.",
-      "why_it_matters": "The legislation and confirmations will shape U.S. health policy, impacting healthcare access, public health initiatives, and pandemic preparedness nationwide.",
-      "perspective_one": "Supporters argue the package improves healthcare equity and addresses urgent public health challenges through strengthened leadership and resources.",
-      "perspective_two": "Critics caution that certain provisions may increase federal spending and bureaucracy without guaranteeing improved outcomes for all patient groups.",
-      "uncertain": "",
-      "confidence": "Reported",
-      "url": "https://www.statnews.com/2026/12/20/congress-passes-health-package-confirms-surgeon-general-nicole-saphier/?utm_campaign=rss",
-      "source": "STAT Health & Medicine",
-      "published": "Sun, 20 Dec 2026 19:56:40 +0000",
-      "category": "Health & Medicine",
-      "image": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2307067333-1024x576.jpg",
+      "image": "",
       "image_credit": "",
       "image_source": ""
     },
     {
-      "headline": "Veeam Appoints Nitin Ahuja as Vice President, Data and AI Security for Asia Pacific and Japan - https://hrtoday.in/",
-      "summary": "Veeam named Nitin Ahuja Vice President of Data and AI Security for Asia Pacific and Japan, bolstering leadership in cybersecurity. This appointment aims to enhance the company\u2019s strategy in protecting data and AI applications in a rapidly evolving digital environment.",
-      "why_it_matters": "Strengthening executive focus on data and AI security is critical as cyber risks grow, impacting trust and compliance across diverse industries in Asia Pacific and Japan.",
-      "perspective_one": "Proponents believe that appointing senior specialists will advance Veeam\u2019s capabilities to counter emerging cyber threats and support business resilience.",
-      "perspective_two": "Some industry watchers question whether hiring alone can keep pace with the sophistication of AI-enabled cyberattacks without broader systemic upgrades.",
+      "headline": "\u2018It only takes one\u2019: Poison center doctor warns against gas station drugs as FDA cracks down on 7-OH - MyNorthwest.com",
+      "summary": "A poison center doctor warns about the dangers of drugs sold at gas stations containing 7-OH, a substance targeted by the FDA for crackdown. This alert underscores the risks posed by potentially lethal substances available outside regulated pharmaceutical channels.",
+      "why_it_matters": "The warning highlights urgent public health risks from toxic drug variants in unregulated markets, influencing FDA regulatory actions and public safety advisories.",
+      "perspective_one": "Public health officials stress the need for strict enforcement against unregulated drugs to prevent poisonings and overdoses associated with 7-OH substances.",
+      "perspective_two": "Some users and retailers may downplay risks or challenge regulation, citing access and demand issues for alternative pain relief.",
       "uncertain": "",
       "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSFhBWHJNeXVvQ0REcUxTR3RhZzg1X2tfYVJibjRkejRDWDN1ckllOEthWWJKMDVucHdyNUZTUEd0S1dYYk8zZ2JEWG9PT1dZSDRCUXZvMWZUWVZlZ3FSbmJEVG5LZXRlMUs5RnRIRk1CT3JRazA4TEVJek12Wi16NFEyWXlOOF9rMkpTUlNRUTVmVExfRlp0ODBFVlIwdHo1amlPZ3BDRDl2Q3B4Ni13eFJn?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FVzJBN19kR1VZM2pzaGRmQUw1U0RodFNFN2t5Q1lPUldtMWNuSzZ5bVpFNGprSWtjbmlKa0h3U1UxM1U2NC0ydlJvdlRqczgxN0xnUDRrQVFuNXhUbmtfN0pVZG5yc0RWU0p1eHI4Zk81amV3bVE?oc=5",
+      "source": "Health & Medicine",
+      "published": "Sun, 20 Dec 2026 13:00:20 GMT",
+      "category": "Health & Medicine",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Galdan-Tseren%E2%80%93Yongzheng_War_map.png/1280px-Galdan-Tseren%E2%80%93Yongzheng_War_map.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_credit": "Wikimedia Commons \u00b7 Hemmy67 \u00b7 CC BY-SA 4.0",
+      "image_source": "https://commons.wikimedia.org/wiki/File:Galdan-Tseren%E2%80%93Yongzheng_War_map.png"
+    },
+    {
+      "headline": "Microsoft\u2019s Nadella warns AI cyberattacks threaten to impose \u2018permanent tax\u2019 on global economy - Seeking Alpha",
+      "summary": "Microsoft CEO Satya Nadella warns that increased AI-driven cyberattacks could impose a persistent economic burden globally. This emergence of AI-powered threats signals heightened risks for cybersecurity defenses and economic stability.",
+      "why_it_matters": "AI-enabled cyberattacks could increase costs for businesses and governments, reducing economic growth and requiring substantial investment in cybersecurity infrastructure worldwide.",
+      "perspective_one": "Nadella and industry leaders advocate stronger AI security measures and collaboration to mitigate AI threat impacts on critical economic systems.",
+      "perspective_two": "Some skeptics question the scale of the threat, highlighting the challenge of balancing AI innovation with adequate risk management.",
+      "uncertain": "",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNUxOaGtNRVVkdTExajBBajJldUlKUkl0S1Q1ckZxTlpHU0FsUG1MeENRNGV0QXFPZnBsck5zYW1xdWR4ck96bm9YTGdjd0FST2dJN2JQSzI3ZTY3SjktbUJqckJQRDZhek9Kb0hvbUgwUEYwaS1oS1VLR1VfUGs0WTAwVjEwV2l6ZU4zMzJmQXVJckFDZUdRZUJlU2Q1cEJhejFRSzVkal9ndkpjMDlGWk5zY0JxdERFV0UzbGkwMmVWR1JnMHZlakd3?oc=5",
       "source": "AI & Technology",
-      "published": "Sun, 20 Dec 2026 21:01:45 GMT",
+      "published": "Sun, 20 Dec 2026 16:59:21 GMT",
       "category": "AI & Technology",
       "image": "",
       "image_credit": "",
       "image_source": ""
     },
     {
-      "headline": "A Damning New Inflation Report Spells Disaster for President Donald Trump's Economy and Wall Street's AI-Fueled Stock Market - Yahoo Finance",
-      "summary": "A recent inflation report signals severe economic challenges for President Trump\u2019s policies and undermines confidence in Wall Street\u2019s AI-driven stock rally. Rising prices threaten economic recovery and investor sentiment during this administration\u2019s term.",
-      "why_it_matters": "Inflation pressure may hamper economic growth, increase living costs, and trigger market volatility, complicating policy decisions and financial planning.",
-      "perspective_one": "Critics argue the administration\u2019s economic strategies failed to control inflation, risking recession and eroding public trust.",
-      "perspective_two": "Supporters contend that inflation is driven by global factors beyond policy control and that AI-led stock gains reflect long-term innovation potential.",
+      "headline": "No escape from inflation in 2027 amid Corporate America's price hikes and Trump's new tariffs - Fortune",
+      "summary": "Inflation is expected to persist into 2027, driven by Corporate America\u2019s ongoing price increases and new tariffs introduced by former President Trump. These factors suggest sustained cost pressures on consumers and businesses alike next year.",
+      "why_it_matters": "Persistent inflation affects household budgets, alters corporate planning and investment, and complicates monetary policy efforts to stabilize the economy.",
+      "perspective_one": "Proponents of tariffs argue they protect domestic industries and jobs despite risking price increases.",
+      "perspective_two": "Opponents warn tariffs and corporate price hikes worsen inflation, harming consumers and slowing economic growth.",
       "uncertain": "",
       "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSU5RbVBLZ2E4VVNmbkV6Wlk0eTJ6V1hxNVl5T0dDaWVlSEx5aXV2N3VXNnhtSzBkY3U3VnFmTzRYaHI4R3kwVF9jSVNqUEpmWEdqa2lUb1JmV0NpajM1WmJ3YjQwR3RjN3BsMVBDdnVCaU52Z3ctTGxpWWFZa19wVFJkUTdZREpmaE1panYyRmFobTQtSWZZOUp0MTdoX2o3S1U3UEMxd2M?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObF9wR2ljU0xxdG0xcGZ6Mml5NExxZk81Tmc4WGpwMU80elJxU0pIN2NpSEhCbmVVWXVEc3pEd3pHUWNYS29YVUlUUFM3LTdqU1cyQXVRM3NRRzJjbzhEZWJfMXJGUFZHSzBDeXlYaUFVckt1QnMyQy02dDNUNjhILWI3TE1nRmpGYUptT0RONi04ZEZoWW55QzhwU2RRVXl3ZUZPOW9yb2RkcERQTzZhMjNaOVdMWFNRUHNWRkVn?oc=5",
       "source": "Business & Economy",
-      "published": "Sun, 20 Dec 2026 16:21:01 GMT",
+      "published": "Sun, 20 Dec 2026 23:57:00 GMT",
       "category": "Business & Economy",
       "image": "",
       "image_credit": "",
       "image_source": ""
     },
     {
-      "headline": "College Football Playoff grades: BYU earns 'A' mark, Tennessee gets 'C-' in 2026 first round report card - CBS Sports",
-      "summary": "In the 2026 College Football Playoff first round, BYU received an 'A' grade for strong performance, whereas Tennessee earned a 'C-' reflecting disappointing results. These outcomes highlight disparities in program execution and competitiveness within the playoff field.",
-      "why_it_matters": "Playoff grading affects team reputations, recruiting prospects, and fan engagement, influencing collegiate football\u2019s competitive landscape and revenue generation.",
-      "perspective_one": "Fans and analysts praise BYU\u2019s disciplined strategy and execution as a model for successful playoff competition.",
-      "perspective_two": "Critics of Tennessee\u2019s program point to leadership and preparation deficiencies as factors undermining the team\u2019s playoff potential.",
+      "headline": "College Football Playoff quarterfinals odds: Notre Dame, Georgia open as big favorites in CFP second round - CBS Sports",
+      "summary": "Notre Dame and Georgia are favored in the College Football Playoff quarterfinals as the second-round matchups begin. These odds reflect their season performances and position them as strong contenders for the championship.",
+      "why_it_matters": "Understanding team odds helps fans, bettors, and organizers gauge competitive dynamics and anticipate tournament outcomes in college football.",
+      "perspective_one": "",
+      "perspective_two": "",
       "uncertain": "",
       "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcmtoWURKXzF0dWs1OTh1dE1YcDluYlpmMzJncGJQVmNaRjlEM19iTGdTN2NfZEl1dEdZZVRERTR4enZhenFtbmd3WGMyV05lTVd6UmRrSVJMRllYYld3eWpNV2R4UEgyb1c1RnMtWURUZFVaMDVQN252RFBHUDEtYzhkZ3ctUHRicGxBTTRKWkVBZFQzaUp6UEhyUERsdVRET1VnNmUxd3NXajg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQ1N5b0ZaT0FPU1czN0JSQ3lDUUdPbC1XQi1OVTF1Vk5wYlkwSVdCbEZHZWxrcG1DOW9aR2VnaUs3OFZHZ0xhRkZHMTlua3FDTlFfNzF5YjhXYi1pRndHdEw2UWp2TS1ydlB4TG1PTEd4Y0J2dmtkYjlDSGtIdTl5bm10YjlpdnFzbHh0b1hTM1NGVkp3VXBaRWhMQW5fa1h4bTNvZGk5aFM3bkN2?oc=5",
       "source": "CBS Sports NFL",
-      "published": "Sun, 20 Dec 2026 19:31:27 GMT",
+      "published": "Sun, 20 Dec 2026 16:02:13 GMT",
       "category": "Sports",
       "image": "",
       "image_credit": "",
       "image_source": ""
     },
     {
-      "headline": "Good News in History, December 20",
-      "summary": "On this day 23 years ago, \"Gangs of New York\" premiered, portraying the brutal gang violence of New York's Five Points in the 19th century. Directed by Martin Scorsese and starring Daniel Day Lewis, the film earned 10 Academy Award nominations and acclaim for its historical depiction.",
-      "why_it_matters": "The film\u2019s critical recognition and portrayal of immigrant struggles highlight cultural history and the cinematic influence on public understanding of 19th-century urban America.",
+      "headline": "Key \u2018Missing Link\u2019 Now Connects Belgium-Sized Area of Jaguar Habitat, Containing Over 1,000 Cats",
+      "summary": "A new 110,000-acre wildlife reserve in Brazil now links an 8.6 million-acre corridor, supporting an estimated 1,000 jaguars. This connection enables jaguars greater movement freedom across an extensive habitat shared with Paraguay.",
+      "why_it_matters": "Improved habitat connectivity aids jaguar population health and conservation, preserving biodiversity and ecological balance in a globally important wetland ecosystem.",
       "perspective_one": "",
       "perspective_two": "",
       "uncertain": "",
       "confidence": "Reported",
-      "url": "https://www.goodnewsnetwork.org/events061220/",
+      "url": "https://www.goodnewsnetwork.org/key-missing-link-now-connects-belgium-sized-area-of-jaguar-habitat-containing-over-1000-cats/",
       "source": "Good News Network",
-      "published": "Sun, 20 Dec 2026 08:00:00 +0000",
+      "published": "Thu, 17 Dec 2026 19:30:42 +0000",
       "category": "Good News",
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2021/12/Gangs-of-New-York-Fair-Use-Copy-e1671458586179.jpg",
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-Steve-WinterPanthera.jpg",
       "image_credit": "",
       "image_source": ""
     },
     {
-      "headline": "Darren Soto heads into next Congress chairing influential CHC as Democrats take control - Florida Politics",
-      "summary": "Darren Soto will chair the House Climate Crisis Committee in the upcoming Congress, coinciding with Democrats gaining control. His leadership position aims to shape environmental and climate legislation central to the new majority\u2019s agenda.",
-      "why_it_matters": "Soto\u2019s chairmanship signals a stronger congressional focus on climate policy, likely accelerating legislative efforts addressing environmental challenges and sustainability.",
-      "perspective_one": "Proponents expect proactive measures to combat climate change and promote green energy under Soto\u2019s committee leadership.",
-      "perspective_two": "Skeptics question whether the committee can implement impactful reforms amid political resistance and economic concerns.",
+      "headline": "A surge of productivity in the Senate, as unified Republican control of Washington ends",
+      "summary": "With the Republican Senate nearing its end of unified Washington control, there was an uptick in legislative productivity. This surge contrasts with expectations ahead of a Democratic congressional majority takeover.",
+      "why_it_matters": "Last-minute legislative activity affects policy priorities and governance as partisan control shifts, impacting ongoing and future political agendas.",
+      "perspective_one": "Republicans aimed to finalize key bills before losing majority to secure their policy legacy and limit Democratic influence.",
+      "perspective_two": "Democrats view the surge as rushed and potentially insufficient, preferring a mandate to implement broader agenda changes after gaining control.",
       "uncertain": "",
       "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPLTlCOHFveGU1c2ZsTmcxZ2RpdGNkNnhTQlIwa0FtTnNHT0RJRW9aQkk1VmFubGdiZEJBZWNKUnpQOEVtNFJfNjYtdVdaNVRzX1U0VFc3U2M2X2s1NlZ5OHQ4SFNlQXFPa04zWWNnYkQ0bE02QUJxWWxuX0xkWDNkMTNfVXRJQjBtVFZ2eTdUN2tTLXluNFpTOEdvNHlEUzJ2elhXcUJ6aHJIYW5RSGhiVjNTSDN1X1lrRVdwRVQ1bUdndVpDNWRBeF9EUGY?oc=5",
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6081483/a-surge-of-productivity-in-the-senate-as-unified-republican-control-of-washington-ends",
+      "source": "NPR Politics",
+      "published": "Sun, 20 Dec 2026 17:23:28 -0500",
+      "category": "U.S. Politics",
+      "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+      "image_credit": "",
+      "image_source": ""
+    },
+    {
+      "headline": "Defense bill fails to advance despite a six-decade streak of passage in Congress - PBS",
+      "summary": "A defense authorization bill has failed to progress in Congress, breaking a continuous six-decade streak of annual approval. This legislative impasse reflects heightened political divisions affecting national security funding.",
+      "why_it_matters": "Blockage of the defense bill risks delays in military funding, procurement, and readiness, potentially weakening national defense capabilities.",
+      "perspective_one": "Supporters stress the necessity of timely defense appropriations for military effectiveness and strategic stability.",
+      "perspective_two": "Opponents critique aspects of the bill, raising concerns over budget priorities and governance amid broader partisan conflicts.",
+      "uncertain": "",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN0R0VnpVLXZMaDdYVGdsTndqdUhtQm4wNUhKSm9BZGllZUxNWlFxaC0ybmZYdTN3aW10aU5oOXd4b2IzcVNSOTVDX0hnMEJMazV4emtqdFNtc1RBek9MX21OYWFaV3Nab2otVkJkem1QRUtBWkJST3NTeGMtYWd3LW5YQjJ0aExIZkRlX3VYaUpXVHZTTURqVXVPdGlnSE9XUXNqNXhLLTRmN1hyMFdQM2xZX0ZBTHoyM1E?oc=5",
       "source": "U.S. Politics",
-      "published": "Sun, 20 Dec 2026 23:02:44 GMT",
+      "published": "Sun, 20 Dec 2026 16:04:28 GMT",
       "category": "U.S. Politics",
       "image": "",
       "image_credit": "",
       "image_source": ""
     },
     {
-      "headline": "Orleans Jail ICE Detainer Decree Lapsed, Louisiana Supreme Court Rules - immigration-analytics.com",
-      "summary": "The Louisiana Supreme Court ruled that the ordinance allowing Orleans Jail to hold detainees on ICE detainers has lapsed. This means local authorities are no longer required to detain individuals for ICE without a judicial warrant.",
-      "why_it_matters": "The decision limits cooperation between local law enforcement and federal immigration authorities, affecting policies on detention and immigrant community relations.",
-      "perspective_one": "Advocates for immigrant rights view the ruling as protecting constitutional due process and preventing unlawful detentions.",
-      "perspective_two": "Opponents argue that restricting detainer enforcement hinders immigration law and public safety efforts by impeding federal-facility cooperation.",
+      "headline": "7 landmark medical breakthroughs and FDA approvals that defined 2026 - Interesting Engineering",
+      "summary": "The year 2026 saw seven significant medical breakthroughs and FDA approvals spanning treatments and technologies. These advances mark milestones impacting patient care, therapeutic options, and healthcare innovation.",
+      "why_it_matters": "These breakthroughs can improve disease outcomes, expand treatment access, and influence regulatory standards affecting medical practice and public health.",
+      "perspective_one": "",
+      "perspective_two": "",
       "uncertain": "",
       "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeC1Dd2hWejdidFVFSFZNVzg1MDFCaWotQzNmdVJPNFVKZzRRNTRCZGo5YTZhVDV1VjVHeEhWaHpmMDRJbElHM1JPN1haUlRwcnRIWXU2ZEZhWC00TE1nRFRYcWVXNEdBbEVTYVR3RUdEb0Nja1NvT1d2VFlfM3dRamdoTmRwUEVtSTVPYUVCaEtzM2djNHE2VzR4c0h1Zw?oc=5",
-      "source": "U.S. Politics",
-      "published": "Sun, 20 Dec 2026 20:59:52 GMT",
-      "category": "U.S. Politics",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV3gzSWs1dUtNOEFMTG9BSUlZajN0UkhKeFhZX3NMYXVJY2gtUzc3YlBJNWMxOFBta1kwNTlLUnViTUNUd3JzZ0ptbUc1N1JXb2M5ME5XVF9XRFZsNU5TamJqYXg2ZlFwdUQ4TzMybjZsVlpkWjFicHphQldQbTRZSU1FOVRDcVR5?oc=5",
+      "source": "Health & Medicine",
+      "published": "Sun, 20 Dec 2026 12:20:00 GMT",
+      "category": "Health & Medicine",
       "image": "",
       "image_credit": "",
       "image_source": ""
     },
     {
-      "headline": "Tracking the 2026 Early Vote: Midterm Election Results - NBC News",
-      "summary": "NBC News is tracking early voting trends and results for the 2026 midterm elections, providing updates on voter turnout and key races. The early vote analysis offers insight into potential shifts in political power and voter engagement nationwide.",
-      "why_it_matters": "Understanding early voting patterns helps predict election outcomes and informs campaign strategies for both major parties as they compete for congressional control.",
-      "perspective_one": "Democrats view strong early turnout as a sign of energized base motivated by key policy issues and opposition to Republican agendas.",
-      "perspective_two": "Republicans contend early voting does not guarantee election success and emphasize mobilizing support closer to election day.",
+      "headline": "As AI Accelerates Ransomware, Vulnerability Transparency Becomes a Security Imperative - Cybersecurity Insiders",
+      "summary": "The rise of AI-enhanced ransomware intensifies cybersecurity risks, making transparent reporting of vulnerabilities essential. This dynamic threatens digital infrastructure, urging open information sharing for improved defenses.",
+      "why_it_matters": "Increased ransomware sophistication requires new security strategies and transparency protocols to mitigate cybercrime impacts on businesses, governments, and individuals.",
+      "perspective_one": "Security experts argue that openness about vulnerabilities is critical to develop timely protections against evolving AI threats.",
+      "perspective_two": "Some stakeholders fear that revealing vulnerabilities might enable attackers, complicating disclosure policies and response strategies.",
       "uncertain": "",
       "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CNDhGdFFLbHU0dnFMZGZ5T2Z4LVNzYk5Mb0lHNXZhQW56U09sX1RmWmRLZmlvRnQtOHNHUlZlS3NZckF2WHF0LXVZOHROTTBCMnQzbkM2X1JCYkY5RGpwamRubEc4M3lPaFE?oc=5",
-      "source": "USA Today U.S.",
-      "published": "Sun, 20 Dec 2026 14:30:21 GMT",
-      "category": "U.S. News",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSkJ4dWZLSHRHRG90MjR2dFNYS1pBNlFuU0VtOWtYY0xmVWhKY3FuRi1DeGlmMEtUb3ZWRWdDMDhGQXotNE11OW9qMU1GRTN6Nm5XdF9pLXVBUV9hZ1lvUWM5ZjNlLTZzcDFzTmliVDlFTW56V0EyaEp3MXk0Zm5rbVdDdEJnVnd1WEhzVDNPSng3WUlnRFNneTVQNWVSWVp3OC0xdmdReXhYNTFLbjhGWkhSTEpNOTE0enpBczVpQnVsd1U?oc=5",
+      "source": "AI & Technology",
+      "published": "Sun, 20 Dec 2026 15:29:06 GMT",
+      "category": "AI & Technology",
       "image": "",
       "image_credit": "",
       "image_source": ""
     },
     {
-      "headline": "Congress approves sweeping overhaul of college sports, sending it to Trump",
-      "summary": "The Senate approved a sweeping overhaul of college sports, creating national rules on athlete compensation and transfers. This intervention addresses longstanding regulatory gaps in a sector struggling with inconsistent state laws.",
-      "why_it_matters": "National standards will bring uniformity to college athletics, impacting athlete rights, recruitment practices, and the economic structure of collegiate sports.",
-      "perspective_one": "Advocates argue the overhaul ensures fairness and transparency for student-athletes, empowering them financially and academically.",
-      "perspective_two": "Critics worry that federal regulation may disrupt established collegiate systems and impose burdens on athletic departments and schools.",
+      "headline": "Warsh Defies Trump as Fed Prioritizes Inflation Control - cwibc.co.id",
+      "summary": "Economic adviser Kevin Warsh opposes former President Trump\u2019s economic views as the Federal Reserve focuses on controlling inflation. This stance highlights tension between differing approaches to economic policy and inflation management.",
+      "why_it_matters": "Fed prioritization shapes monetary policy decisions affecting inflation rates, interest rates, and overall economic stability in the US.",
+      "perspective_one": "Warsh and Fed officials emphasize inflation control through monetary restraint to preserve long-term economic health.",
+      "perspective_two": "Trump criticizes such measures, advocating for policies aimed at economic growth and opposing interest rate hikes that may slow business activity.",
       "uncertain": "",
       "confidence": "Reported",
-      "url": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
-      "source": "NPR U.S.",
-      "published": "Sun, 20 Dec 2026 03:27:10 -0500",
-      "category": "U.S. News",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5156x3438+0+0/resize/5156x3438!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F30%2Fba%2Fcc840e3344f2bbf17269e62a2f9a%2Fap26354125165327.jpg",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5GZEhBVmtXX2dlTm9mNHg1bzFWOG9ZWndscHZOcEZuQWFXTXNUOHhhVlBaX3RVcFNMTGR5aFVQLUdMYThGeERkOVdNNkU1NXZMeUItaG9JM0JmUEwzdnc?oc=5",
+      "source": "Business & Economy",
+      "published": "Sun, 20 Dec 2026 10:15:35 GMT",
+      "category": "Business & Economy",
+      "image": "",
       "image_credit": "",
       "image_source": ""
     },
     {
-      "headline": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
-      "summary": "Pope Leo expressed support for Christmas initiatives including prisoner releases in Cuba and calls for a ceasefire in Ukraine during his final Sunday blessing before Christmas. His remarks underscore the Vatican\u2019s appeal for peace amid ongoing international conflicts.",
-      "why_it_matters": "The Pope's endorsements elevate these initiatives\u2019 diplomatic visibility, potentially encouraging negotiations and humanitarian gestures during a critical holiday period.",
-      "perspective_one": "Peace advocates see these initiatives as hopeful steps toward easing suffering and fostering dialogue in polarized conflicts.",
-      "perspective_two": "Skeptics warn that such gestures may be symbolic without sustained political commitment from involved parties.",
+      "headline": "NFL Week 15 Winners and Losers: Panthers and Bryce Young are coming alive right before the playoffs - Yahoo Sports",
+      "summary": "In NFL Week 15, the Carolina Panthers and quarterback Bryce Young showed marked improvement just before the playoffs, boosting their postseason prospects. Their emerging form may influence strategies and expectations heading into the critical playoff phase.",
+      "why_it_matters": "Increased performance from key players and teams can shift playoff dynamics, impacting competitive balance and fan engagement.",
+      "perspective_one": "",
+      "perspective_two": "",
       "uncertain": "",
       "confidence": "Reported",
-      "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
-      "source": "NPR World",
-      "published": "Sun, 20 Dec 2026 09:12:40 -0500",
-      "category": "World News",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2570x1713+0+0/resize/2570x1713!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2Fd3%2F0af0b854425a85af190303c336bd%2Fap26354417616161.jpg",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQV1lncXVBMURfLVZMdzAxZnEwY2RXN053ejIwb3hfUVpwZjZEMk1JbFRRWFZuT1BxMEFVd2VMSW1CRFJzNzdURHNNcldQMHlYUFpwUGxzaVNhM3ZnNlpSc283bU5GVW56WGdCSWxyVUhlMjVNdmV5MGpGNjNOcWY5SUszb3NYTnVEU01aN3VXVjhFaTNqb2Y3ak9wRW9qNXhkbG1kdjZJdUdVakNLbUhuWG92MkJ4Y1BkNThrVjJQOERjbXJBV2w0RDRxbDdkQS14ejRyQVhqRUlqY292amJSdFhGQXU?oc=5",
+      "source": "Yahoo Sports NFL",
+      "published": "Sun, 20 Dec 2026 21:29:31 GMT",
+      "category": "Sports",
+      "image": "",
       "image_credit": "",
       "image_source": ""
-    },
-    {
-      "headline": "Trump vows 'no truce until victory' over Iran & holds crunch talks in 'war room' - The Irish Sun",
-      "summary": "President Trump declared no ceasefire until victory is achieved in conflict with Iran, conducting critical strategy sessions in a dedicated 'war room.' This posture signals a hardline approach amid escalating regional tensions.",
-      "why_it_matters": "Such resolute rhetoric could escalate military confrontations, impact diplomatic relations, and influence global security dynamics in the Middle East.",
-      "perspective_one": "Supporters believe a firm stance is necessary to deter Iran\u2019s regional aggression and protect U.S. interests.",
-      "perspective_two": "Opponents warn that uncompromising policies risk prolonged conflict, civilian harm, and broader instability.",
-      "uncertain": "",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOVhvclRTRkpicVdwWWMwanhaUUFOckR6SU9NS0w3bDljbjFwYkJ6RUlsb1dvcWZXYV9XT0JXMFdMLURUMjEzTFRYVC0xT2gwMW1HYlFwQWs1d0F6ZklSS0pDSmo3OVI0b0lWT3c2R2VrNXR5RmxCUmplclExNVJQUkp3?oc=5",
-      "source": "Reuters Middle East",
-      "published": "Sun, 20 Dec 2026 20:01:05 GMT",
-      "category": "Middle East Affairs",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/2nd_CTBT_Science_Diplomacy_Symposium_%2827472625147%29.jpg/1280px-2nd_CTBT_Science_Diplomacy_Symposium_%2827472625147%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_credit": "Wikimedia Commons \u00b7 The Official CTBTO Photostream \u00b7 CC BY 2.0",
-      "image_source": "https://commons.wikimedia.org/wiki/File:2nd_CTBT_Science_Diplomacy_Symposium_(27472625147).jpg"
-    },
-    {
-      "headline": "How the US-Iran war is reshaping regional security - Arab News",
-      "summary": "The ongoing US-Iran conflict is significantly transforming security dynamics across the Middle East, altering alliances and military postures. New regional security architectures are emerging in response to escalating tensions and proxy confrontations.",
-      "why_it_matters": "These shifts affect global energy markets, war risks, and diplomatic relations, influencing international strategies to maintain regional stability.",
-      "perspective_one": "Some regional actors view the conflict as an opportunity to assert influence and redefine security alignments.",
-      "perspective_two": "Others fear it increases vulnerability to wider wars and undermines efforts toward diplomatic conflict resolution.",
-      "uncertain": "",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUmxuRUVpeGs0WFVFUE0yaGl0M1l5ekk3QTVMaGJSMHF0OUU4N0RwVkxTQ01rc2wtXzFLYjYtc2ZHZUxBTmgybGRBS1FUNkNRNC03bDgybjg0b0J4OWhCSTE5bEUxUEpRdDRvVExZYlBfWHFiN1hMTEdLMUF6dXlQdFpmNVZtSk9nTUt2TEROcHJzRXRoWVE?oc=5",
-      "source": "Arab News Middle East",
-      "published": "Sun, 20 Dec 2026 17:12:47 GMT",
-      "category": "Middle East Affairs",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/2nd_CTBT_Science_Diplomacy_Symposium_%2827472625147%29.jpg/1280px-2nd_CTBT_Science_Diplomacy_Symposium_%2827472625147%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_credit": "Wikimedia Commons \u00b7 The Official CTBTO Photostream \u00b7 CC BY 2.0",
-      "image_source": "https://commons.wikimedia.org/wiki/File:2nd_CTBT_Science_Diplomacy_Symposium_(27472625147).jpg"
     }
   ],
   "more_stories": {
     "U.S. Politics": [
       {
-        "headline": "A surge of productivity in the Senate, as unified Republican control of Washington ends",
-        "url": "https://www.npr.org/2026/12/20/nx-s1-6081483/a-surge-of-productivity-in-the-senate-as-unified-republican-control-of-washington-ends",
-        "source": "NPR Politics",
-        "summary": "NPR's Felix Contreras talks with Dan Diamond, a Washington Post reporter, and Shrai Popat, of The Guardian, about a surge in productivity in the GOP held Senate just before a Democratic majority takes both chambers of Congress."
-      },
-      {
-        "headline": "Defense bill fails to advance despite a six-decade streak of passage in Congress - PBS",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN0R0VnpVLXZMaDdYVGdsTndqdUhtQm4wNUhKSm9BZGllZUxNWlFxaC0ybmZYdTN3aW10aU5oOXd4b2IzcVNSOTVDX0hnMEJMazV4emtqdFNtc1RBek9MX21OYWFaV3Nab2otVkJkem1QRUtBWkJST3NTeGMtYWd3LW5YQjJ0aExIZkRlX3VYaUpXVHZTTURqVXVPdGlnSE9XUXNqNXhLLTRmN1hyMFdQM2xZX0ZBTHoyM1E?oc=5",
-        "source": "U.S. Politics",
-        "summary": "Defense bill fails to advance despite a six-decade streak of passage in Congress PBS"
-      },
-      {
         "headline": "Indian-origin Congressman Ro Khanna eyes 2028 Whiten House race - Telugu Times",
         "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNb0Z4MmdTRnA3X3VySXdOcTlEOWVNM1Q5eE5QTS1rZlhOVlZZdWY1M2xVWHdCWW43R2VGWVJjQjUxd1B0bzBILXBNbDdHVElSVWtBQk56NlJRdml0QTZ5dFhZZmh1VFdNUDM4ZmpJRUVwYnRkUzlPY3h6a0RwTXBiYW1vN01OaW5IcVZFbVhwX3pYUG4zLWVVZ1g1Wng0SmVmRTZhWUZ3?oc=5",
         "source": "USA Today Politics",
         "summary": "Indian-origin Congressman Ro Khanna eyes 2028 Whiten House race Telugu Times"
+      },
+      {
+        "headline": "4 million Americans have no vote in Congress. Who represents them?",
+        "url": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
+        "source": "NPR Politics",
+        "summary": "Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to the economy and serve in the military, but have no vote in Congress."
+      },
+      {
+        "headline": "In last-minute sprint before the holidays, Senate approves flurry of major bills - USA Today",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRW1acXVXVTRoQ3M5bW44a3pNc21IZWFmeW1OREpnaFRKWEpSWVZUWUJtamZRNU9SMEswUkt0clRoLUI1SVhxQnBMc3FBd2c5YmxwV0M1dzJvT2JGRkZSLTU2X0VmSTRrOVphaUltMTQ2d2k5QkJZOVRlWlB2eFlHUUdDeldhQnU1dklELUZOSjBhdjJrLVRyQjRGUW1pWlphMzN1YUNDOVhTY3g0OXRQUnFCMk90dw?oc=5",
+        "source": "USA Today Politics",
+        "summary": "In last-minute sprint before the holidays, Senate approves flurry of major bills USA Today"
       }
     ],
     "U.S. News": [
       {
-        "headline": "Josh Jacobs posts over 100 total yards in Week 15 - Yahoo Sports",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORlBoUXlZV0ZYOEUxVG1mVzFhUU1LSWhTTjJ3LVVhMzJ6SzZIUjdsNkpuNGxwbVNwRnpyTldXMXJpVHJCd2FXLXd1amQxTFJ5SFBLVEJuckh6SzRBdFJwNkZ1LVdPZU1LRi05NTVmWVVQdWJucFZnd2NSOGdhT2ExVWxwT2VoZw?oc=5",
+        "headline": "Matthew Golden catches four passes in Week 15 - Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaS1kODF1SkVjTHZKZDQwQWdZOVhCWFBkYXdYOWh4ZXhsZmZVU1hzNzB6ZF9lT3hVOEI2U0NZWmt2U0NqZllzQUZwdnBPWnhTR3lnal9aUnFWaVdQS0pTY2h3Y3hvTnA2MHl1Zk9zYU5GVWVwRng5TXp4ZDVvakVtOThWUS05c3hZZXc?oc=5",
         "source": "USA Today U.S.",
-        "summary": "Josh Jacobs posts over 100 total yards in Week 15 Yahoo Sports"
+        "summary": "Matthew Golden catches four passes in Week 15 Yahoo"
       },
       {
         "headline": "In last-minute sprint before the holidays, Senate approves flurry of major bills - USA Today",
@@ -302,12 +286,6 @@
     ],
     "World News": [
       {
-        "headline": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
-        "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
-        "source": "NPR World",
-        "summary": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens."
-      },
-      {
         "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
         "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
@@ -318,76 +296,76 @@
         "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
         "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades."
+      },
+      {
+        "headline": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+        "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "summary": "Thomas Massie does not back down on Sunday, calling the first lady's comments a political \"distraction\"."
       }
     ],
     "Conflicts & Security": [],
     "Middle East Affairs": [
       {
-        "headline": "Eisenkot Shifts Israel Iran Strategy Toward Uranium - Peradaban.id",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBHUXlEYzF0T3BwUHZWb3c1MTFMek9ENXNKYWdRbDZPR0lZbk9BY0tPZXEtU2Q3dkhpY012cDdPNjBwZW1GSGFGSXhDNWNITXA4Q0NIU1AwdzZVMzBpRllONDVTbC0xbGlsaVo4bFR3?oc=5",
-        "source": "Middle East Affairs",
-        "summary": "Eisenkot Shifts Israel Iran Strategy Toward Uranium Peradaban.id"
+        "headline": "Parts of South Sudan could face famine as early as this month, sources say - Arab News",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTzlXN3NRNF8xZnhfNWNuUVYtbnFSQWhkZnBKX2RwZGlLcVVnazJrTjVXTEh6b2wzUzd5Z0pxdGQwOEV1S3E5dV9SdC1WVVFkbkhoTUVmVGhwQXQ3WFRUSDBJQmV1YUxIYWxER3d1WE1sS3NJMTRoN05CX1hnOWZGWFJYZk1mWEcwbU10dHR5S2ZyNzgtVGpjWmF2dFhFRXpzV2xNVmdSTF9HRlFrb2tidU1R?oc=5",
+        "source": "Arab News Middle East",
+        "summary": "Parts of South Sudan could face famine as early as this month, sources say Arab News"
+      },
+      {
+        "headline": "Bulk carrier struck by projectile in Strait of Hormuz, UKMTO says - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQnQxWFJGMHBCNjRrZm9Wc3pXMDZTaVRUX2tWMTdvSkZUVXdlSnpjRnZFU1pReHViamVweUh5RXdrbGpmWFZWMTNKejVVSjZwOTdqTE5zUENTamRxV2JTTE81Yy1UVFJJS2RrdVNkT1kwLU5OTk94NUJPOVNZbTV5RnhxYUIxTzhDZ3FDSDBYTzRmT0Q5QkI4M2xWOE1MdVdBZGdoZWx1RlFQdlMwYnV0a1RR?oc=5",
+        "source": "Reuters Middle East",
+        "summary": "Bulk carrier struck by projectile in Strait of Hormuz, UKMTO says Reuters"
       },
       {
         "headline": "Saudi-led coalition says Houthis attack pier at Jazan City industrial port - Reuters",
         "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYUlnRTQ5YXRuazZYOXZZbTJTMVlSTjBDc3Z3X1RsdE1GUEpLaGJfNWY5NlhmUkZ2VG5mbDF0d1JsSkszaXpRLXlSRVQxQnlVR0xUNFZ0c3FkY2FXbTFrVzBIUHY0d2k2Zm1jLXBoRzJ5RGpHVTFnLXpnaUxnYWlvTkZPUEM2aHhjMlhqbVU0SXM2bi1PMjhPd1FaXzM4ZjRONTd3N0hMSmlfMUdIVTFIR25QRkF3b1hJWDBKaE4zRWtjLXM?oc=5",
         "source": "Reuters Middle East",
         "summary": "Saudi-led coalition says Houthis attack pier at Jazan City industrial port Reuters"
-      },
-      {
-        "headline": "Four Palestinians killed in Israeli strikes across Gaza - Latest news from Azerbaijan",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxON3ltOEs4WkROUUtVbENNWkF6bElVRFZvTTRfWENhaGdMVWdJMDNnZEtHOVFFemw3Nm1FNXhHa0paRUFyOTU0MG9xeFVIb1hfSzI1aGFqWHF4eDhwaEF2VVR1c2FqcE5Tdl9xSDNEaHJnRjFhSkt2X3pBZGFzT1BiQ0tR?oc=5",
-        "source": "Reuters Middle East",
-        "summary": "Four Palestinians killed in Israeli strikes across Gaza Latest news from Azerbaijan"
       }
     ],
     "Health & Medicine": [
-      {
-        "headline": "\u2018It only takes one\u2019: Poison center doctor warns against gas station drugs as FDA cracks down on 7-OH - MyNorthwest.com",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FVzJBN19kR1VZM2pzaGRmQUw1U0RodFNFN2t5Q1lPUldtMWNuSzZ5bVpFNGprSWtjbmlKa0h3U1UxM1U2NC0ydlJvdlRqczgxN0xnUDRrQVFuNXhUbmtfN0pVZG5yc0RWU0p1eHI4Zk81amV3bVE?oc=5",
-        "source": "Health & Medicine",
-        "summary": "\u2018It only takes one\u2019: Poison center doctor warns against gas station drugs as FDA cracks down on 7-OH MyNorthwest.com"
-      },
-      {
-        "headline": "7 landmark medical breakthroughs and FDA approvals that defined 2026 - Interesting Engineering",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV3gzSWs1dUtNOEFMTG9BSUlZajN0UkhKeFhZX3NMYXVJY2gtUzc3YlBJNWMxOFBta1kwNTlLUnViTUNUd3JzZ0ptbUc1N1JXb2M5ME5XVF9XRFZsNU5TamJqYXg2ZlFwdUQ4TzMybjZsVlpkWjFicHphQldQbTRZSU1FOVRDcVR5?oc=5",
-        "source": "Health & Medicine",
-        "summary": "7 landmark medical breakthroughs and FDA approvals that defined 2026 Interesting Engineering"
-      },
       {
         "headline": "FDA\u2019s December 2026 Proposed Rule Under Operation TrialBlazer Targets First Major Overhaul of Clinical Trial Framework in Approximately 40 Years - The Clinical Trial Vanguard",
         "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQM0twMEVOeWthNnhtTEN2YlNMZ1ZBc0lqMnprUFFIMGNoRW4zVmlHSE5IdERDbG5KV1Q1cUZ0SjBMQVZsXzNiV1ZMODVuSVpnczkxVVJ1dHBCNk1XX1ljbjhLU0V3TGIwYjhkcnAxT0ZjM3E2RjcycVpyY2IySkRjWHQ1VFJoSThuNHFTUlVzZFYwcElGSWV0Zm5RRHVNZjFEYVpYUUhZdmVFRkp3NTdhX056X2hkeFY1LVNxYUtjcW4wdmFHelhhS1Bwejh4NWgyMkdwaGxVTVVmN2F6VEV2NnBvTVBkY0R2Y2NMMS1uRUxKQ3ZER01lVjRGbnBjanZXQWxfanZvZnB3WjFKWGJZbTEzSU5CR1YyZXc?oc=5",
         "source": "Health & Medicine",
         "summary": "FDA\u2019s December 2026 Proposed Rule Under Operation TrialBlazer Targets First Major Overhaul of Clinical Trial Framework in Approximately 40 Years The Clinical Trial Vanguard"
+      },
+      {
+        "headline": "Did the FDA Really Just Approve a Bleach-Injection Trial for Cancer Patients? - Gizmodo",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUHZNV0pLdjQ5MHFNMGQwY2FPWjByT2t3UGZ5T2dJYWpBQV9QMlNmdDNlVnNWNzFwMWVXMGpqZFI4eTYzelFYNklRbGRxaS1jcVlDSWZLWUxfclZXRlltcGxIRnQ0emtTYWN5MGhpM0xkY0hNQW9Cc25vN0t1aWZ6dkFETEpDRl9TM1dtaXFyRnIwdXc1anhJNFY0QlN6ejJhTkdxRDdCZkkxbVU?oc=5",
+        "source": "Health & Medicine",
+        "summary": "Did the FDA Really Just Approve a Bleach-Injection Trial for Cancer Patients? Gizmodo"
+      },
+      {
+        "headline": "Everest Medicines Secures US FDA IND Clearance for Personalised mRNA Cancer Immunotherapy - BioPharma APAC",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNWpULVJpZlAxcjU4Nm9VYkVIZUhOaHlOMy14ZElQUUUyYWwtT2x1aTU2VTJ1Wnhqb2p1VXVraXB6M1lZbEY3QkhXTlhyS3gxSUxxMFBYY0ZJRFBYZU5FeC1VN1EwYVJqMVMtSkNzVUlENmVSWTkyRzhrZ0h1eGNlcDlNaV91Zl9ndWdSaFdsQlUtejdlQ1NyYV9aSTV5Vk9FcVh6cVJTd01ZZGUzRUNpSUFsT0tYLXdqckpsdG40SVVpb0N1eWxoWjRPc1h1UQ?oc=5",
+        "source": "Health & Medicine",
+        "summary": "Everest Medicines Secures US FDA IND Clearance for Personalised mRNA Cancer Immunotherapy BioPharma APAC"
       }
     ],
     "AI & Technology": [
       {
-        "headline": "Microsoft\u2019s Nadella warns AI cyberattacks threaten to impose \u2018permanent tax\u2019 on global economy - Seeking Alpha",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNUxOaGtNRVVkdTExajBBajJldUlKUkl0S1Q1ckZxTlpHU0FsUG1MeENRNGV0QXFPZnBsck5zYW1xdWR4ck96bm9YTGdjd0FST2dJN2JQSzI3ZTY3SjktbUJqckJQRDZhek9Kb0hvbUgwUEYwaS1oS1VLR1VfUGs0WTAwVjEwV2l6ZU4zMzJmQXVJckFDZUdRZUJlU2Q1cEJhejFRSzVkal9ndkpjMDlGWk5zY0JxdERFV0UzbGkwMmVWR1JnMHZlakd3?oc=5",
+        "headline": "Tetris and Pong could slow down AI cyberattacks, researchers say - Mashable",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVVdRWW5vTkYzR0pScHVnb05TXzE2aEVvb0taN2F1MGl5SWUxRGNyRHdRWUJsY0cyTDlYM2h4eUVENlNoR001WG9Hc3JFZDFPLU04WDNBQlByVktlS0FFWG5OQVZROFREeG9XbWI1QnpBekxZX2N3OUdMaEJheTVENnZIUFJVRUE3aHJKUDZXcFM2SkduNnFFbDFBb2U?oc=5",
         "source": "AI & Technology",
-        "summary": "Microsoft\u2019s Nadella warns AI cyberattacks threaten to impose \u2018permanent tax\u2019 on global economy Seeking Alpha"
-      },
-      {
-        "headline": "As AI Accelerates Ransomware, Vulnerability Transparency Becomes a Security Imperative - Cybersecurity Insiders",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSkJ4dWZLSHRHRG90MjR2dFNYS1pBNlFuU0VtOWtYY0xmVWhKY3FuRi1DeGlmMEtUb3ZWRWdDMDhGQXotNE11OW9qMU1GRTN6Nm5XdF9pLXVBUV9hZ1lvUWM5ZjNlLTZzcDFzTmliVDlFTW56V0EyaEp3MXk0Zm5rbVdDdEJnVnd1WEhzVDNPSng3WUlnRFNneTVQNWVSWVp3OC0xdmdReXhYNTFLbjhGWkhSTEpNOTE0enpBczVpQnVsd1U?oc=5",
-        "source": "AI & Technology",
-        "summary": "As AI Accelerates Ransomware, Vulnerability Transparency Becomes a Security Imperative Cybersecurity Insiders"
+        "summary": "Tetris and Pong could slow down AI cyberattacks, researchers say Mashable"
       },
       {
         "headline": "Executives predict AI boards, cyber breaches in 2027 - SecurityBrief Australia",
         "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYnY2MjlBRVZTUTAxbWtvRmRUa1diRzkxUGlMSGEwZzVEN21CN0xpck5SSThZWFZwOEU5Wmg5bWhyak83cUlzb2xOekZhR2xRVktMd0xSY3l0VWlZeWwxVHlHc2tFblp4OTN6Sm1SVUVoVVEyLVRmQTdScFRfcmdOUllPdFZoVTZSVlBQVGpLUQ?oc=5",
         "source": "AI & Technology",
         "summary": "Executives predict AI boards, cyber breaches in 2027 SecurityBrief Australia"
+      },
+      {
+        "headline": "AI-powered identity attacks: Why businesses face a new cybersecurity challenge in 2027 - Digital Journal",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNb1E1NzcwcEdlTmtPOEZHSWI0ZEtRTE5DQVgyWVZxMkNvZ0ZZTURhV1hjOVM4R3dYUjFvSmZxczBRczRJQ3JNMHZTd3B3Tk4wSVc2Nmtsb05YSmRodXMxQ2k2ZGQySGVXenJCQl9mc3RaU21UaVpjWmEtTF9jcUFRT0dqWTN3T0cwRnNoLUZMZmtvU2dLT1liM2R4WGtOWG9Rem9RMjNLUXpGNlVCdVJuRXdUYnlfejV4RDBWU0pxemk0RnM?oc=5",
+        "source": "AI & Technology",
+        "summary": "AI-powered identity attacks: Why businesses face a new cybersecurity challenge in 2027 Digital Journal"
       }
     ],
     "Business & Economy": [
-      {
-        "headline": "Warsh Defies Trump as Fed Prioritizes Inflation Control - cwibc.co.id",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5GZEhBVmtXX2dlTm9mNHg1bzFWOG9ZWndscHZOcEZuQWFXTXNUOHhhVlBaX3RVcFNMTGR5aFVQLUdMYThGeERkOVdNNkU1NXZMeUItaG9JM0JmUEwzdnc?oc=5",
-        "source": "Business & Economy",
-        "summary": "Warsh Defies Trump as Fed Prioritizes Inflation Control cwibc.co.id"
-      },
       {
         "headline": "Ticker: Inflation, consumer sentiment on tap - Boston Herald",
         "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMGUwY25UR2twZkRMSFdPQnFtWGlqcjdyX09rVERoRTZ5U2pFNnZyaUJEck9Nd1FKMGc1UGJBYUVtb192MVBJZUY5ZFp1WE5wZ1pNWkNPWFRRZnZoZXpHVE83dV9nT2h4MFVrT3l2dkVZS0xWLVZPLW9oa3dmUVRFc013eHY0TlB2cGFB?oc=5",
@@ -399,36 +377,36 @@
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBacUtrOXJlRzhTY1FHR3VBMVBkWFk1SmtiWjA3ZUhCZWdCRjlFU2NxQ3FfdDEwams4eFliTmdaUFJfckpGUXhiMkF4VGVUeFhFV2hBcTB2eENMQllBaEZLZW02Z0hFb01acFRDYg?oc=5",
         "source": "Business & Economy",
         "summary": "Vanguard challenges Fed\u2019s approach to fighting inflation TheStreet"
+      },
+      {
+        "headline": "China rates, US inflation data to test thin holiday markets - China Labour Bulletin",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZk1pSk9XcVZFajhoUDhCNUNEaHo5LWJ1OGQ4SzQyRjgxSkI4Y3JOSFZEdHI0cFQ3bXVwWFlZU3RjemttaEpsd3Y1LW9wZTN5aVYwNHB4MW1mNUkwSGNQc3dTQTRfc0drV1BNdE56aERGODljYjRBeEVIdWZWeGJ4b0N4anNTcXl3LUdYemtTY2ZNSHRKYUM1cVFhOWw?oc=5",
+        "source": "Business & Economy",
+        "summary": "China rates, US inflation data to test thin holiday markets China Labour Bulletin"
       }
     ],
     "Society & Culture": [],
     "Sports": [
       {
-        "headline": "College Football Playoff quarterfinals odds: Notre Dame, Georgia open as big favorites in CFP second round - CBS Sports",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQ1N5b0ZaT0FPU1czN0JSQ3lDUUdPbC1XQi1OVTF1Vk5wYlkwSVdCbEZHZWxrcG1DOW9aR2VnaUs3OFZHZ0xhRkZHMTlua3FDTlFfNzF5YjhXYi1pRndHdEw2UWp2TS1ydlB4TG1PTEd4Y0J2dmtkYjlDSGtIdTl5bm10YjlpdnFzbHh0b1hTM1NGVkp3VXBaRWhMQW5fa1h4bTNvZGk5aFM3bkN2?oc=5",
-        "source": "CBS Sports NFL",
-        "summary": "College Football Playoff quarterfinals odds: Notre Dame, Georgia open as big favorites in CFP second round CBS Sports"
-      },
-      {
-        "headline": "NFL Week 15 Winners and Losers: Panthers and Bryce Young are coming alive right before the playoffs - Yahoo Sports",
-        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQV1lncXVBMURfLVZMdzAxZnEwY2RXN053ejIwb3hfUVpwZjZEMk1JbFRRWFZuT1BxMEFVd2VMSW1CRFJzNzdURHNNcldQMHlYUFpwUGxzaVNhM3ZnNlpSc283bU5GVW56WGdCSWxyVUhlMjVNdmV5MGpGNjNOcWY5SUszb3NYTnVEU01aN3VXVjhFaTNqb2Y3ak9wRW9qNXhkbG1kdjZJdUdVakNLbUhuWG92MkJ4Y1BkNThrVjJQOERjbXJBV2w0RDRxbDdkQS14ejRyQVhqRUlqY292amJSdFhGQXU?oc=5",
-        "source": "Yahoo Sports NFL",
-        "summary": "NFL Week 15 Winners and Losers: Panthers and Bryce Young are coming alive right before the playoffs Yahoo Sports"
-      },
-      {
         "headline": "How the Bears can clinch a playoff spot in Week 15 - Yahoo Sports",
         "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNlpLaEd1VDFud25tRDlHRW9oLVFYTVdRaWVwbjFzVDZyMmJsaC1FWWQtS3p1dU5jRS1aa280SEctTHRRUU1WZ0NOeGswT3JiNVZ0d0NNSFNrWWp3M1M2OFdLVEZEdTB4REh5T1JocGlUNklVckFMdWVybS1fd1N4bjNmTG94Y1BqSVhJ?oc=5",
         "source": "Yahoo Sports NFL",
         "summary": "How the Bears can clinch a playoff spot in Week 15 Yahoo Sports"
+      },
+      {
+        "headline": "What Packers win over Dolphins means for playoff picture - SB Nation",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYl91d2F0WklIRDk5c0VHNU1kWW5weUkycmRkQVZIYmYxVzR4RE5jMmVYekczcFN0a3hkMUdFQ2hYRHV1a1pUQ1RmMlVVT1pBRFpFcVpHVnNTOGtZTm1TeDkwVXEwYk5qODlwNi1hUmtvQXA3aEg0VTRvXzlDRGdUY1FDZ3lZZ09FLXlSS3RqMlB2NGg4ZlE?oc=5",
+        "source": "Braves Playoff Race",
+        "summary": "What Packers win over Dolphins means for playoff picture SB Nation"
+      },
+      {
+        "headline": "Tytus Howard ruled out - Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5WaFI5dkdJaXRzbGRoSTBHRGRMRHc1aDljTmdnWjktQ2lSY01zYk5mQzFlQ25wUUVscC1SZVRFenRlQkpsTUIzbUppQjRodjdONzRwNnJPWkhjdEtGZVpfb2dvOGJfS2hWd0VuMXdUR0t2QWc1ejQ2dU9GQQ?oc=5",
+        "source": "Yahoo Sports NFL",
+        "summary": "Tytus Howard ruled out Yahoo Sports"
       }
     ],
     "Good News": [
-      {
-        "headline": "Key \u2018Missing Link\u2019 Now Connects Belgium-Sized Area of Jaguar Habitat, Containing Over 1,000 Cats",
-        "url": "https://www.goodnewsnetwork.org/key-missing-link-now-connects-belgium-sized-area-of-jaguar-habitat-containing-over-1000-cats/",
-        "source": "Good News Network",
-        "summary": "Though small by itself, the creation of an 110,000-acre wildlife reserve in Brazil has suddenly united an 8.6 million-acre wildlife corridor through the world\u2019s largest wetland. 1,000 jaguars are estimated to live here, and they\u2019ll now have the freedom to wander from the southwest border of Brazil where it touches Paraguay across an area the [\u2026] The post Key \u2018Missing Link\u2019 Now Connects Belgium-Sized Area of Jaguar Habitat, Containing Over 1,000 Cats appeared first on Good News Network ."
-      },
       {
         "headline": "Meet the 105-Year-Old Prom Queen. See How Her Community Came Together to Celebrate her Big Day",
         "url": "https://www.goodnewsnetwork.org/105-year-old-winter-wonderland-prom-germantown/",
@@ -440,6 +418,12 @@
         "url": "https://www.goodnewsnetwork.org/sistine-chapel-of-the-andes-and-its-sumptuous-murals-reopen-following-years-of-restoration/",
         "source": "Good News Network",
         "summary": "A 17th century church adorned with spectacular murals of biblical scenes infused with indigenous Andean imagery has reopened in Bolivia following an extensive restoration. Known as the \u201cSistine Chapel of the Andes,\u201d the Church of Curahuara de Carangas is one of the country\u2019s most treasured examples of colonial religious art, with the elaborate paintings covering [\u2026] The post \u2018Sistine Chapel of the Andes\u2019 and its Sumptuous Murals Reopen Following Years of Restoration appeared first on Good News Network ."
+      },
+      {
+        "headline": "Human Jawbone Found on the Beach Believed to Belong to Viking",
+        "url": "https://www.goodnewsnetwork.org/human-jawbone-found-on-the-beach-believed-to-belong-to-viking/",
+        "source": "Good News Network",
+        "summary": "A dog walker found a human jawbone washed up on a beach\u2014and it\u2019s thought to have belonged to a Viking. David Shand was strolling along the east side of the coastal stream known as the Dunnet Burn when he saw a mandible with five teeth sitting on the sand. The 66-year-old was walking at the [\u2026] The post Human Jawbone Found on the Beach Believed to Belong to Viking appeared first on Good News Network ."
       }
     ]
   }
