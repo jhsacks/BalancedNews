@@ -1,260 +1,260 @@
 {
-  "generated_at": "2026-12-22T19:20:03.073473-05:00",
+  "generated_at": "2026-12-22T20:03:44.619509-05:00",
   "edition": "PM",
   "stories": [
     {
-      "headline": "Democrats plan to fight Red Cross building sale",
-      "summary": "Democrats oppose President Trump's plan to convert the Red Cross headquarters into a home for his presidential library foundation. They intend to leverage their Congressional majority to prevent the sale, citing concerns about the building's future use and ownership.",
-      "why_it_matters": "The dispute could influence government oversight of nonprofit assets and affect precedent for repurposing landmark properties for presidential projects.",
-      "perspective_one": "Democrats argue the Red Cross building should remain dedicated to humanitarian efforts and public use, opposing privatization that could limit community access.",
-      "perspective_two": "The Trump administration views the sale as a legitimate means to establish the library foundation's headquarters, which they claim will preserve the building's legacy and increase public engagement.",
+      "headline": "Congress follows through on stricter chips export rules, more possible in 2027 - WCTI",
+      "summary": "Congress has enacted stricter export controls on semiconductor chips, with the likelihood of further tightening by 2027 to restrict technology transfer. These measures aim to limit foreign access to advanced chip technology amid growing geopolitical tensions.",
+      "why_it_matters": "This legislation reshapes global semiconductor supply chains, affects U.S.-China technology competition, and could influence innovation and security in the tech sector.",
+      "perspective_one": "Supporters argue that tighter export controls protect national security by preventing adversaries from acquiring critical chip technology that could be used for military or surveillance purposes.",
+      "perspective_two": "Critics contend that the rules could disrupt global supply chains, harm U.S. chip manufacturers\u2019 competitiveness, and provoke retaliatory measures from affected countries.",
       "uncertain": "",
       "confidence": "Reported",
-      "url": "https://www.npr.org/2026/12/22/nx-s1-6088900/democrats-plan-to-fight-red-cross-building-sale",
-      "source": "NPR Politics",
-      "published": "Tue, 22 Dec 2026 17:05:41 -0500",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMUtsekV4blJIUHd3UEhINHdXcmZVdFloV2hUREJIOXB0RGt4Yk5OYXpfUjZHaGNMWmxNUldlTFE5eURlYXFtZEtSZXlRcHROQWpJeTZZaXZpMU50RDJLdVEtSjVMdVdRR3ZTdWtFdUJyQy11bkpqYlJUdFREclVrNDFvN29VVnMweExOVHczanQwLXltNXhmSUdtYmhveXZjZlV6WnRaT2YxcUxxeVJiUldvc2dVUGxCdTUzeXJvWGFYTFNPaWtZLUgtbk9PSXhUSVFzSTZCaHVnSmFJ?oc=5",
+      "source": "U.S. Politics",
+      "published": "Tue, 22 Dec 2026 21:47:03 GMT",
       "category": "U.S. Politics",
-      "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+      "image": "",
       "image_credit": "",
       "image_source": ""
     },
     {
-      "headline": "Sports Illustrated names two championship teams Sportsperson of the Year for 2026 - Yahoo Sports",
-      "summary": "Sports Illustrated awarded the Sportsperson of the Year for 2026 to two championship teams, recognizing their exceptional athletic performances this year. This dual honor highlights the evolving recognition of team achievements in sports journalism.",
-      "why_it_matters": "Honoring multiple teams sets a precedent for celebrating collaborative athletic excellence and reflects broader cultural appreciation for teamwork in sports.",
+      "headline": "Severe weather threatens busy US holiday travel",
+      "summary": "Powerful winter storms are impacting much of the United States, bringing heavy rain and snow just before Christmas. These conditions pose significant disruptions for holiday travelers nationwide.",
+      "why_it_matters": "These storms increase the risk of travel delays and accidents during a peak travel time, affecting families and businesses relying on timely holiday activities.",
+      "perspective_one": "",
+      "perspective_two": "",
+      "uncertain": "The severity and exact impact on specific travel hubs remain uncertain as the storm progresses.",
+      "confidence": "Reported",
+      "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC U.S.",
+      "published": "Wed, 23 Dec 2026 00:07:08 GMT",
+      "category": "U.S. News",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/611b/live/91704330-fe48-11f1-8cef-45f1626873d5.jpg",
+      "image_credit": "",
+      "image_source": ""
+    },
+    {
+      "headline": "Trump confirms deal to sell historic property near White House to his library foundation",
+      "summary": "Donald Trump confirmed a $25 million deal to sell the former Red Cross headquarters near the White House to his presidential library foundation. Critics argue the price undervalues the property, while the administration maintains the sale complied with legal requirements.",
+      "why_it_matters": "The transaction raises concerns about potential conflicts of interest and government asset valuation practices involving a former president.",
+      "perspective_one": "Supporters claim the sale was conducted lawfully, emphasizing transparency and the foundation\u2019s commitment to preserving the property for historical purposes.",
+      "perspective_two": "Opponents argue the discounted price reflects improper favoritism, potentially shortchanging taxpayers and undermining trust in government property sales.",
+      "uncertain": "",
+      "confidence": "Reported",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published": "Tue, 22 Dec 2026 23:41:27 GMT",
+      "category": "World News",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
+      "image_credit": "",
+      "image_source": ""
+    },
+    {
+      "headline": "Canada diversifies trade in tariff-free sectors, while manufacturers struggle - Reuters",
+      "summary": "Canada is expanding trade in tariff-free sectors but its manufacturing industry faces challenges amid shifting global demand and supply chain disruptions. This trade diversification aims to offset weaknesses in traditional manufacturing exports.",
+      "why_it_matters": "These trends could reshape Canada\u2019s economic composition, influencing employment patterns and trade policy priorities as manufacturing declines relative to other sectors.",
+      "perspective_one": "Proponents emphasize diversification as vital for economic resilience and for tapping into emerging high-growth industries without tariff barriers.",
+      "perspective_two": "Critics worry that manufacturing struggles signal deeper structural issues, risking job losses and weakening Canada\u2019s industrial base.",
+      "uncertain": "",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQTRfNVVoSG5EMTRLYklMck5xM2JXVnJ4eS1OSFYwU2MybkNjQmctRXpxOXFJYktkMWs4Ykd3Y24tM2xXLW1fVVZId0hGc3o0dktBOVl4YndpVjhoalNZQ3d6SnpYN01Fby1LLXozdDljQ2Q4TjZTWElpbGVpTGM2VzRsY1VaY1UwWW83TUdQTm8zYlMwTk8za0pBUUNzZzhfV2pfMDh6NFl5akZWLWFwaFZxZ3I0R2VwUS1tUA?oc=5",
+      "source": "Reuters Middle East",
+      "published": "Tue, 22 Dec 2026 21:17:32 GMT",
+      "category": "Middle East Affairs",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/PIIGS_Mk_4_map.png/1280px-PIIGS_Mk_4_map.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_credit": "Wikimedia Commons \u00b7 The original uploader was Snow storm in Eastern Asia at English Wikipedia . \u00b7 CC BY 3.0",
+      "image_source": "https://commons.wikimedia.org/wiki/File:PIIGS_Mk_4_map.png"
+    },
+    {
+      "headline": "FDA Proposes First Major Clinical Trial Rule Overhaul Since 1987 to Speed Drug Development - GeneOnline",
+      "summary": "The FDA proposed significant updates to clinical trial rules for the first time since 1987, aiming to accelerate drug development and approval. Modernized guidelines would improve efficiency and patient access to innovative treatments.",
+      "why_it_matters": "These regulatory reforms could shorten timelines for bringing new drugs to market, potentially improving patient outcomes and stimulating pharmaceutical innovation.",
+      "perspective_one": "Advocates argue the overhaul is essential for keeping pace with scientific advances and reducing bureaucratic delays that hinder new therapies.",
+      "perspective_two": "Skeptics caution that relaxed rules might compromise trial rigor or patient safety if oversight standards are weakened.",
+      "uncertain": "",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU0FjUzZyMkUzSjRWRnhpSWkwZGt2S01DT2FJREExcmRGWm9uYU4tT21jaFdfS0dRWXNkR0FTWXRWNDFXVDEwQ2toUndxamYzZFVVdG1NV3FiQkxqV29NNnAyS0ViejNlNmpIOGFydFotT2ZDWS1sUmZCYXcwTkY1UVVXU0tUZW5mcVRpLWdTREhOeGoyMktaX1c2UDQ5ODVQZDNjRkd6SkMyLUpJOTJLNTEwRXpWSXRHT0E?oc=5",
+      "source": "Health & Medicine",
+      "published": "Tue, 22 Dec 2026 08:54:44 GMT",
+      "category": "Health & Medicine",
+      "image": "",
+      "image_credit": "",
+      "image_source": ""
+    },
+    {
+      "headline": "Santa\u2019s tech stack is swarmed with AI goodies - CIO",
+      "summary": "Santa Claus\u2019s operations leverage emerging AI technologies across logistics, gift prediction, and communication systems. This integration showcases AI\u2019s growing role in enhancing seasonal business efficiency and consumer engagement.",
+      "why_it_matters": "The application illustrates AI\u2019s potential to optimize complex distribution challenges during peak demand periods, setting precedents for broader retail and logistics uses.",
       "perspective_one": "",
       "perspective_two": "",
       "uncertain": "",
       "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZTRhTW9zSmlCNG9EcWtJRm84MXlfOEJjRlFqMnJVdnp1MHZqYmlrQ0FCTVIxMExSRGpVZ0drNVFEZVZQbXBScy1RTWRIa2FDdVlXaU9fNW1YWEcwcGdKMWFBNXZkQ1k0MjFxWDJpbHc5VzV6ZENsYjJPQUYtV0RTVm1ZUi1WUGRZd0hxNEQwWTJ2WFZGcHh6ODJDMmFQUlE?oc=5",
-      "source": "USA Today U.S.",
-      "published": "Tue, 22 Dec 2026 16:27:52 GMT",
-      "category": "U.S. News",
-      "image": "",
-      "image_credit": "",
-      "image_source": ""
-    },
-    {
-      "headline": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
-      "summary": "China has warned of retaliatory actions if the U.S. Congress passes stricter export controls on artificial intelligence technologies, potentially disrupting AI industry cooperation. Analysts note that these controls may delay Chinese AI developers in launching new advanced models.",
-      "why_it_matters": "Heightened export restrictions could slow AI innovation globally and escalate tech tensions between leading economies, affecting international AI development and supply chains.",
-      "perspective_one": "The U.S. government argues controls are necessary to prevent advanced AI technologies from enhancing China's military capabilities and augmenting global security risks.",
-      "perspective_two": "China views these restrictions as economic protectionism that stifles legitimate business and technological exchange, threatening its global competitiveness in AI.",
-      "uncertain": "",
-      "confidence": "Reported",
-      "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
-      "source": "NPR World",
-      "published": "Tue, 22 Dec 2026 08:19:50 -0500",
-      "category": "World News",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8058x5372+0+0/resize/8058x5372!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe5%2F1b%2Ff5957eba47db8d486e8b24c93079%2Fap26337671041054.jpg",
-      "image_credit": "",
-      "image_source": ""
-    },
-    {
-      "headline": "US approves $12bn ballistic warning system for Saudi Arabia: What we know - Al Jazeera",
-      "summary": "The US government has authorized a $12 billion ballistic missile warning system for Saudi Arabia, aiming to enhance the kingdom's defense capabilities against regional threats. This approval reflects expanding US-Saudi security cooperation amid persistent Middle East instability.",
-      "why_it_matters": "The deployment of advanced missile defenses may alter regional power dynamics and escalate arms competition in the volatile Middle East theater.",
-      "perspective_one": "The US sees the system as vital for protecting a key ally from missile threats, contributing to regional stability and deterring hostile actors.",
-      "perspective_two": "Critics warn the deal could fuel arms races and enable Saudi military assertiveness, potentially exacerbating conflicts and human rights concerns.",
-      "uncertain": "",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ0MyWjdJM2IycWhKbThrSVpOcWU5Y2RuUkt6dFkzSnRyTGNac2ZKY0ZXTm1oanBQZWRJZkZkNWNGUUptZUhhTFZWa3BhUUJSVmFsVl96dTE0MWhvQjk5elRjbGZPa2ZQT08teGZQeng1WERMeFJnSXNCaUoxcVBxdDh2N1hxSVZ5Q3FWb1NWUlFXdmpnaE9SaU1yM3E1T2JFWHRCZFYzLTh3NHFMYndjbXMxUdIBuAFBVV95cUxOMkhpeTFSSHVSYlRMY3lqWFNRLWtYZkd0ZTVPOTFTd09oT3IxMU9WekFmOURoaW5nSHY0LVBjUF8wMGxmOEF2NXYxdmpWRTlGemlMQXJsOE13ZmZWTDBLbUxMS3lOcHh1SGwxUG5XdVh4UTNOckR4WGRITEplS0lPU1ctUjE5RW1MSGdBUVZaWHNVcFNPcEN4TUt4NzZMb2RfLVhFNG44NElGTEt2dkd6c1F1NzBzYnRJ?oc=5",
-      "source": "Middle East Affairs",
-      "published": "Tue, 22 Dec 2026 22:39:30 GMT",
-      "category": "Middle East Affairs",
-      "image": "",
-      "image_credit": "",
-      "image_source": ""
-    },
-    {
-      "headline": "\u201cThis Probably Won\u2019t End Well\u201d \u2013 Martina Navratilova Warns of Dangers as Trump\u2019s FDA Greenlights Chinese Inventor\u2019s Cancer Trial - Yahoo",
-      "summary": "Martina Navratilova has expressed concern after the FDA, under President Trump\u2019s administration, approved a cancer clinical trial initiated by a Chinese inventor. Critics worry about the trial\u2019s safety and regulatory rigor given its rapid approval and origin.",
-      "why_it_matters": "FDA decisions on experimental treatments impact patient safety standards and public trust in regulatory oversight of innovative but unproven cancer therapies.",
-      "perspective_one": "Supporters argue the trial could pioneer novel cancer treatments, advocating expedited approvals to provide new hope for patients with limited options.",
-      "perspective_two": "Skeptics caution that rushed approvals may compromise patient safety and ethical standards, especially when involving foreign-developed experimental therapies without extensive vetting.",
-      "uncertain": "",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTkxQYlMxcjBzcTExOWlrQzlhaFpSMXdodFZ0b1ZyZC1QLXR3czlHa1FmaEVVMXdJeXdZMVVXdU14dkExTy0wbklQbEQwdWljc1FCelBsTXAxaEozQUFVa213emx1bXRHNi1CNEgyUWk4RlRoME9UcE9PN20zX2FQbndPenBHdmlMdVN3?oc=5",
-      "source": "Health & Medicine",
-      "published": "Tue, 22 Dec 2026 09:30:40 GMT",
-      "category": "Health & Medicine",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Exit_and_Entrance%2C_Library%2C_Guangta_Branch%2C_Guangdong_Hospital_of_Traditional_Chinese_Medicine_20250106.jpg/1280px-Exit_and_Entrance%2C_Library%2C_Guangta_Branch%2C_Guangdong_Hospital_of_Traditional_Chinese_Medicine_20250106.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_credit": "Wikimedia Commons \u00b7 \u4e2d\u5c11 \u00b7 CC BY-SA 4.0",
-      "image_source": "https://commons.wikimedia.org/wiki/File:Exit_and_Entrance,_Library,_Guangta_Branch,_Guangdong_Hospital_of_Traditional_Chinese_Medicine_20250106.jpg"
-    },
-    {
-      "headline": "U.S. Government Cybersecurity Agencies Urge Accelerated Transition to Post-Quantum Cryptography Amid Advances in Artificial Intelligence - Inside Privacy",
-      "summary": "U.S. cybersecurity agencies are calling for an expedited shift to post-quantum cryptographic algorithms to safeguard data against emerging quantum computing threats. This push comes as advances in AI increase both security risks and computational capabilities that could break current encryption.",
-      "why_it_matters": "Transitioning to quantum-resistant cryptography is essential to protect sensitive government and private sector data from future quantum-enabled cyberattacks.",
-      "perspective_one": "Cybersecurity leaders emphasize urgency in adopting new encryption to preempt vulnerabilities before quantum computers can exploit them.",
-      "perspective_two": "Some caution that moving too rapidly may introduce implementation risks, interoperability challenges, and high costs for industries and agencies.",
-      "uncertain": "",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPRFU4dERIQ2t1WjB2OHQ3YlAzbk80bnJMeHM0X2JBU0lXLUYxZmVQQnpyMEVTMDhDLUlqOUxTUFlVZEdOckVmcWFFTXU1S2w5cFBvU1NrR1VTREE3czN0WjhqWk0tMzh4eWtraFBpVGQ3X043LWhSU0pfOVFBYmY2QzNybHA0Q1ZCYkxTUVVJODJsSmJPSHZUaUhWczZmMmRSRW5mMmNNbW02b2FsN2RyakZCbmY4R1pMR1lYQ2Y3NDdWUmxoa2ZrdlRvejhHMXlQWXpNU1FfTzhhXzNsM2tfa1ZvaXVtS0M0d2NJaXpScmd0WEJ4Y2FBWnJwVTAwRHJGY1JyM2RtQmdjMW0tQXpV?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNM3ZlVUk1RjdyejJvejVLdlFVd24xcHhPODBXZFZHWGJQQ0h1bnJYUF9Bekl2QzRxVVRtay1xZjA5TGUwdndwU3pzY1BBNDdQQkRkc1VVb0Q5YkYtREM5WWYxME5UaTdibjZTNG95a21ROFpaUExaaG9SWm1YOHJoV291MmRwQWdqbGtZM2t3?oc=5",
       "source": "AI & Technology",
-      "published": "Tue, 22 Dec 2026 18:34:45 GMT",
+      "published": "Tue, 22 Dec 2026 12:32:45 GMT",
       "category": "AI & Technology",
       "image": "",
       "image_credit": "",
       "image_source": ""
     },
     {
-      "headline": "U.S. consumer confidence slumps after post-election bump with anxiety over jobs, inflation persistent - Toledo Blade",
-      "summary": "U.S. consumer confidence dipped following a temporary post-election rise, as concerns over job security and inflation remain widespread. This persistent anxiety signals caution in consumer spending patterns despite political shifts.",
-      "why_it_matters": "Fluctuations in consumer confidence influence economic growth projections and can affect policy decisions related to inflation control and employment support.",
-      "perspective_one": "Economists emphasize that sustained inflation fears and employment uncertainty constrain consumer optimism and spending power.",
-      "perspective_two": "Some policymakers argue that recent improvements in labor markets should gradually restore confidence, advocating further stimulus measures.",
+      "headline": "US consumer confidence drops 10.2 points in December as job concerns mount - CEO Magazyn",
+      "summary": "US consumer confidence declined by 10.2 points in December amid heightened worries about job security. This downturn signals growing economic uncertainty as the labor market shows signs of strain.",
+      "why_it_matters": "Reduced consumer confidence often precedes decreased spending, potentially slowing economic growth and influencing policymaker actions on employment support.",
+      "perspective_one": "",
+      "perspective_two": "",
       "uncertain": "",
       "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQVDRMek9SVkMwUGV0bjFEYldkUDhDQXBpbklxWVBKV3IyMXZYcjNzODFydkJ4Ujd5VTF4MXhORVNFd0hXWWZQOHVrQlUtbWR3ZV8yNDlnZXNhY1dPUUpIb2dNbUU4bjM5VWp6UFgzNHNMSDdkUFBHV0NId2g2RDcwZi1ZaVl1bXN4UzdXV1hpZmgxY05tcld0eUI5X0V6c3dFYURyTmRobWd4c21MeDRBVW1NZEhIbnVDTC1uc0t3X0FNYk1jQ0JrUzI0U0tBcTBfbmZUQ2puUl9hVEVBR2JwaC1JZjVsaXZmb1FYM1BoeWxYS3RVOG8ya2lVeEdMcUxIR0U0?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWWQtQlh4VWcwaGFkcTJwVjZ5SzdxcHJ1akpVRVkxSGk1dTdFZDV5Nm5ETDlkcVFxUnRnV3BHS0VXYmpEeHROaUhHaG9sQWt1TzFsMHp6elExd3BJZXRuRksxOHd6TlQtYWJHQlpMelc5Z0hUVDduY2pQQTZBTm1XOURB?oc=5",
       "source": "Business & Economy",
-      "published": "Tue, 22 Dec 2026 16:44:52 GMT",
+      "published": "Tue, 22 Dec 2026 19:30:31 GMT",
       "category": "Business & Economy",
       "image": "",
       "image_credit": "",
       "image_source": ""
     },
     {
-      "headline": "The Bank of Missouri Donates $1,000 to Support Local Nursing Students - Bolivar Herald-Free Press",
-      "summary": "The Bank of Missouri contributed $1,000 to aid local nursing students in continuing their education and training. This donation aims to address nursing workforce shortages by supporting future healthcare professionals.",
-      "why_it_matters": "Financial support for nursing education helps alleviate local healthcare staffing challenges and improves patient care availability in underserved areas.",
+      "headline": "Nearly $1.5 million awarded to strengthen rural public health in Nevada - University of Nevada, Reno",
+      "summary": "Nevada received nearly $1.5 million in funding to enhance rural public health services. The grant aims to improve healthcare access and outcomes in underserved rural communities statewide.",
+      "why_it_matters": "Boosted funding can address health disparities, enabling better resource allocation and care delivery for rural populations with limited medical infrastructure.",
       "perspective_one": "",
       "perspective_two": "",
       "uncertain": "",
       "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQkw3YU8zaTk1bzJab25iOS1hbGctbkJsYmQzdjdkemtmQ2tscXV6bG4ySlE0Ujd3bVMySm9BLUI2VWtRUTA5VDl5R3NHRFM5VDJXQlRmRGpiMDZqb2ZWS3lYd09Uc3JYa2gtZ0pPOGJFSHVSNXhlQndSOE81Z2FWelNldUhLWHRySDdUZ3RCTjlGa2RhY0x5S0J4amVQMFNvV3VDR2cwaUY?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9zMXBtajZqWGRieFpWWWdfMkFSVExhWkQwZkpHVW54MGlpdzc0enh3OTh3ZDBFV3ViRGpRWWhOYVhNTVpFZHlvUzBvd1FadGhkNjdMT3liZ1F4b0ZMUUdQQ3VSRHdCWTJLbWpiWmdJWXUxQ240?oc=5",
       "source": "U.S. News Society",
-      "published": "Tue, 22 Dec 2026 16:53:20 GMT",
+      "published": "Tue, 22 Dec 2026 20:03:29 GMT",
       "category": "Society & Culture",
       "image": "",
       "image_credit": "",
       "image_source": ""
     },
     {
-      "headline": "2026 NFL Playoff Picture, Standings: Four Divisions Clinched Entering Week 16 - Sports Interaction",
-      "summary": "By Week 16 of the 2026 NFL season, four divisions have been clinched, solidifying playoff spots for those teams. This early dominance shapes postseason matchups and highlights competitive balance across the league.",
-      "why_it_matters": "Clinching divisions impacts playoff seeding and home-field advantages, which are critical for teams\u2019 championship aspirations and fan engagement.",
+      "headline": "BYU vs. Indiana Picks, Predictions: Updated Odds, Expert Best Bets for 2026 College Football Playoff - Action Network",
+      "summary": "Updated betting odds and expert picks for the BYU versus Indiana matchup in the 2026 College Football Playoff were released. These predictions analyze team performance metrics and key player impacts.",
+      "why_it_matters": "The game\u2019s outcome will influence playoff standings, fan engagement, and sports betting markets during a critical college football postseason event.",
       "perspective_one": "",
       "perspective_two": "",
       "uncertain": "",
       "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZXlGTWs5Wl9qUmE2SnJZUVRBekZWQWpERUpSei1CU29hbDljeEhqWmROYUotbGoxelRJVUVyb3I0UFUtb0xiNE5Sdzl1d3MxMW5mcGRKRi14cXdVaXhTczhzVFVtNG9rSEVicnpLNVkwUmFJRGdUUkkybFNmZnV6eTRJbTlaNUNFN1dpSFJZNEV2WWVUQlNyMDVJc20xR3pSQTZqREh5MFBmdkN5VEFpUUFUTGRiTm0xSUZaREk5U2FUR3loekE?oc=5",
-      "source": "Braves Playoff Race",
-      "published": "Tue, 22 Dec 2026 19:33:46 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWHVHVEdBOVh3bWhkR3hfVWczZjdjUklLTnVEVkxXeGswSDk2UnV6ZnlMeUZBVnBoY19oTEtZa0lXbHZlZTlqNkJnZDYwa2pLNGIyRjdXUXdJR25WOWUxLXFqZ1IxS1BESE5tVGlUZmlxcU4xblRtUzZYQUhhOW9QVHpGa3BLOWh0OG92TkNkZF9saTNxSzl2SkE2ZXQ5clI2NW05TjNYWDZjek4xMUlzblpubU43MUxOT1plVjdsbFdEUXl6TnhPRmpOU3h1WnlVbGxLbG5n?oc=5",
+      "source": "College Sports",
+      "published": "Tue, 22 Dec 2026 19:13:00 GMT",
       "category": "Sports",
       "image": "",
       "image_credit": "",
       "image_source": ""
     },
     {
-      "headline": "Good News in History, December 20",
-      "summary": "On December 20, 1999, Martin Scorsese's film 'Gangs of New York' premiered, offering a vivid portrayal of 19th-century New York gang violence. Despite receiving ten Academy Award nominations, the film did not win, though Daniel Day-Lewis earned several accolades for his role.",
-      "why_it_matters": "This film remains a culturally significant representation of immigrant struggles and urban violence in American history, influencing portrayals of social conflict in cinema.",
+      "headline": "Ancient Forests Swallowed by the Ocean Have Become \u2018Peat Reefs\u2019 Teeming with Marine Life",
+      "summary": "Researchers discovered ancient coastal forests beneath the sea off Mozambique transformed into 'peat reefs' now supporting diverse marine ecosystems with biodiversity levels comparable to coral reefs. This raises questions about the global prevalence and ecological role of these submerged peat reefs.",
+      "why_it_matters": "Identifying and protecting peat reefs highlights a previously underappreciated marine habitat critical for biodiversity, carbon storage, and coastal ecosystem health.",
       "perspective_one": "",
       "perspective_two": "",
-      "uncertain": "",
+      "uncertain": "The extent and distribution of such peat reefs worldwide remain unknown.",
       "confidence": "Reported",
-      "url": "https://www.goodnewsnetwork.org/events061220/",
+      "url": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/",
       "source": "Good News Network",
-      "published": "Sun, 20 Dec 2026 08:00:00 +0000",
+      "published": "Tue, 22 Dec 2026 19:30:06 +0000",
       "category": "Good News",
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2021/12/Gangs-of-New-York-Fair-Use-Copy-e1671458586179.jpg",
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Peat-reef-habitat-fauna-with-a-bluebanded-snapper-credit-Bazaruto-Center-for-Scientific-Studies-BCSS-Ocean-Observatory.jpg",
       "image_credit": "",
       "image_source": ""
     },
     {
-      "headline": "2028's presidential swing states could be larger after Democrats won big this year",
-      "summary": "Democratic victories in traditionally Republican states during the recent midterm elections are prompting a reassessment of the 2028 presidential swing state map. Expanding the list of competitive states could reshape campaign strategies and electoral outcomes.",
-      "why_it_matters": "A broader and more diverse set of swing states alters presidential campaign resource allocation and could influence voter engagement and election results.",
-      "perspective_one": "Democrats view expanded swing states as evidence of shifting political demographics that could favor their candidates in future elections.",
-      "perspective_two": "Republicans argue these midterm gains may be temporary and urge caution against overstating Democratic momentum in historically red regions.",
+      "headline": "Trump administration's deal to sell Red Cross HQ to president's library for $25M sparks backlash - ABC News - Breaking News, Latest News and Videos",
+      "summary": "The Trump administration arranged the sale of the Red Cross headquarters near the White House to the president's library foundation for $25 million. The deal has sparked public backlash over concerns of undervaluation and conflicts of interest.",
+      "why_it_matters": "This deal highlights potential ethical questions regarding government property sales and the transparency of transactions involving former presidents.",
+      "perspective_one": "Defenders argue the sale was legally compliant and benefits heritage preservation through the foundation's stewardship.",
+      "perspective_two": "Critics contend the $25 million price vastly understates market value, suggesting favoritism and a loss to taxpayers.",
       "uncertain": "",
       "confidence": "Reported",
-      "url": "https://www.npr.org/2026/12/22/nx-s1-6058839/swing-state-2028-presidential-election",
-      "source": "NPR Politics",
-      "published": "Tue, 22 Dec 2026 05:00:00 -0500",
-      "category": "U.S. Politics",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6321x4214+0+0/resize/6321x4214!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd9%2Fe0%2F84b194d0433686ab17e537c45f15%2Fgettyimages-2302445866.jpg",
-      "image_credit": "",
-      "image_source": ""
-    },
-    {
-      "headline": "Policy Priorities for the 120th Congress: Advancing Rights for Black People - Legal Defense Fund",
-      "summary": "The 120th Congress is prioritizing policies that advance civil rights and social justice for Black Americans, focusing on combating systemic inequality and discrimination. These initiatives aim to enact legislative reforms that promote equity in voting rights, criminal justice, and economic opportunity.",
-      "why_it_matters": "Effective policy changes in this area can reduce barriers to equality and improve socioeconomic outcomes for Black communities across the United States.",
-      "perspective_one": "Advocates emphasize that robust legislative action is essential to address ongoing racial disparities and fulfill civil rights promises.",
-      "perspective_two": "Opponents may view some reforms as excessive government intervention or express concerns about implementation costs and legal challenges.",
-      "uncertain": "",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQVBpSGx5Zkk1VEcwNUlmeWU0Nml6NHhfWFBibGp2X2UtYnViZmtmelZlT1Jib0lpZnVTRW9FbGpWNnlUTGpObF9NNnBRdHpCNVBJMFhzbkNDVF93R0dWVENveGpPc1ZHQkdZV2xRaHBvT19CX3hiWVdmYi1YeXl1X1BsTkt6ZTZFX3h0OFZ3N29FS0o2?oc=5",
-      "source": "U.S. Politics",
-      "published": "Tue, 22 Dec 2026 22:41:18 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLWt5YXZ5Z0Mxb19UY19na0xIXzFGMU1mSUNzb2w5NVIwRV85b2tDaElwUlVRLXVKVWF2Tlg0Tzd1cFBWQkZLbldWQURCRHMwV2VzZ0NyTVFZOFlUNmU4VUZSYzdtRHJCLUR6ZEl3V0YyWnZ6RmJGU2N5QTFuOFNETGhsZE5qazlMOTVOdTdweFJLYTZpSnpDQ3pDT2tOYzJ1VC1QMjNXQWXSAa4BQVVfeXFMUFF0eXpLTVA4S1BfQTcwYXdQQjhER3dFU0NUMjVCeHpPLXpvRlBURHByQUI0YUIzRFVmMDZRZlYyMF9jSlVIMG85d0o5TDRBbTZtcWpUSi1sdXFxOWxMZGFBMEVkNzlFMjQxZmRQU2hyakt0THNGNWdxWngxbkZKZkw3NzdjNVNfSW9zeVQ3Uy1oSk1PUmc4NTFMTmlNbnZ2cGVWS1lrZkRtZFMxV3ZR?oc=5",
+      "source": "USA Today Politics",
+      "published": "Tue, 22 Dec 2026 20:50:07 GMT",
       "category": "U.S. Politics",
       "image": "",
       "image_credit": "",
       "image_source": ""
     },
     {
-      "headline": "Rapper 50 Cent pardoned of drug-related crimes he committed at 19",
-      "summary": "Fifty Cent, the Grammy Award-winning rapper, has received a pardon for drug-related offenses committed during his late teens. He stated that these non-violent charges previously created significant obstacles in his personal and professional life.",
-      "why_it_matters": "The pardon highlights ongoing debates around criminal justice reform, rehabilitation, and the long-term impacts of early offenses on individuals' opportunities.",
+      "headline": "Congress sends Trump a Chinese-car ban. Even 2042 may not be the finish line. - Digg",
+      "summary": "Congress imposed a ban on Chinese-made cars under the Trump administration, with restrictions potentially extending beyond 2042. The legislation seeks to limit Chinese access to the U.S. auto market amid geopolitical and economic concerns.",
+      "why_it_matters": "This ban reshapes automotive trade relations and reflects escalating tensions between the U.S. and China, affecting manufacturers, consumers, and bilateral commerce.",
+      "perspective_one": "Proponents argue the ban protects U.S. industry and national security by reducing dependence on Chinese imports.",
+      "perspective_two": "Opponents warn it could provoke trade retaliation and raise costs for consumers, harming the automotive sector.",
+      "uncertain": "",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jQ2xOZ2JSbHZrX1FleWpmZjdhNWh2cXNySXJWTnhYUG1adjdrd1dlTDcxRl9mMTFmNXpMWGdPVmpSTURoaU9lY1MwR3h4eUR2Unc?oc=5",
+      "source": "USA Today Politics",
+      "published": "Tue, 22 Dec 2026 17:17:56 GMT",
+      "category": "U.S. Politics",
+      "image": "",
+      "image_credit": "",
+      "image_source": ""
+    },
+    {
+      "headline": "US warns Americans in the Middle East of attack threats, potential airspace closures and flight cancellations | Hindustan Times - Hindustan Times",
+      "summary": "The United States issued warnings to American citizens in the Middle East about credible attack threats and the possibility of airspace closures and flight cancellations. These advisories respond to escalating regional tensions and security risks.",
+      "why_it_matters": "Such warnings can disrupt travel and business operations, and signify heightened geopolitical instability affecting safety and diplomatic relations in the region.",
+      "perspective_one": "The U.S. government prioritizes citizen safety by issuing precautionary alerts and preparing contingencies for air travel disruptions.",
+      "perspective_two": "Some view the warnings as exacerbating regional fears and potentially impacting economic and diplomatic engagement negatively.",
+      "uncertain": "",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOa2FLQWNFd2ZoV1l4UFBYc3Fhc08tNnJWM2xXY2xHOUNfczRUS2NDblBEaHRvbnRCTWNFZUZPZXBLUFI5ZlNqQzRUNkNVa2N0WTVwX2VjNC1VSGVaUTJkMHVFbDVES0xaSDNUQXhCTTBzYkZhTmFfME1XRW5mYm9WbktiRHhkalptaUJoZ196WThBMktyWFZWNFQ3cExGTGxVU25BY2JuTDhMVmZZdzNNN1o4QUNrOHNBTzVLdFhQMS1ERUlLY1phdFM5VWlTQzJtaVdOWV9sOHRIMjJzWW1RODltcXIyUVY2ajFyZm4zbXUwLWxOTXRJTzctYXV3ZS1CUzljcXBNUVlvZlHSAZACQVVfeXFMT1BFYnVhNGlRd0hqWURwdEh6MkJSdUVaSUUxOEZuT010bnhfMFRubG9LWDdHbUJJaVVpX0tmb3JtOUJaZm9qX2tvT2ZpQlUzWW40aVgyVE4tNUQtTGxTdWdlb3Z2WnlseVhNVl9qTmNYRWw4ZVNyYXlyMVNabS05bWtyVUFZX2ZMNGdHZjd2Vy1kX2h4TldOdzFsLTFxQmthaGdYVnJGM2IteHJLcS1UeExWeC1PRXNES3JUeUdLSEZlMVk3QmpTUkstdGhXNEk1aEJTcHJBSTVaOENhZEJkRW1KanJwQ0E1VXZxM0ROUEl1SWMxSTFmUWVzS0VwZmNkeXBCZU9lYmxyMDdwbnVrTkI?oc=5",
+      "source": "Arab News Middle East",
+      "published": "Tue, 22 Dec 2026 19:49:07 GMT",
+      "category": "Middle East Affairs",
+      "image": "",
+      "image_credit": "",
+      "image_source": ""
+    },
+    {
+      "headline": "Saudi-Led Coalition Intercepts Houthi Drone Heading Toward Kingdom\u2019s West - Sada Elbalad English",
+      "summary": "The Saudi-led coalition intercepted a Houthi drone that was en route to western Saudi Arabia. This interdiction is part of ongoing efforts to counter Houthi aerial threats amid regional conflict.",
+      "why_it_matters": "The incident underscores persistent security challenges facing Saudi Arabia and the risk of escalating proxy warfare in the region.",
+      "perspective_one": "Saudi and coalition forces view such interceptions as necessary defensive actions to protect civilian areas from militant threats.",
+      "perspective_two": "Houthis may regard these drone operations as part of their asymmetric tactics to challenge Saudi-led forces and influence regional power dynamics.",
+      "uncertain": "",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWmE1cmkydmg3UjlCd1huTGQ0aElFWmF4RUFEOFRuZ0xhS003Q2FLa3FSMThCQl92OVpHWnlnaHZPcDRPWDNRT19BallhMkFWZ0RLeTNRWldocjlaaV9jY1RZaXp3X2t1cnBvcTc2ZkVzVTMtVEJ4ZTVrcEl6UVhiUkNieUt5TE44Z0dhVTlfeW1HaU0?oc=5",
+      "source": "Middle East Affairs",
+      "published": "Tue, 22 Dec 2026 10:19:10 GMT",
+      "category": "Middle East Affairs",
+      "image": "",
+      "image_credit": "",
+      "image_source": ""
+    },
+    {
+      "headline": "UT Southwestern, InterAct Therapeutics chosen for FDA\u2019s expedited drug trial program | Newswise - Newswise",
+      "summary": "UT Southwestern Medical Center and InterAct Therapeutics were selected for the FDA\u2019s expedited drug trial program designed to accelerate clinical evaluations. This initiative aims to speed treatments from development to patient access.",
+      "why_it_matters": "Inclusion in the FDA\u2019s accelerated program can reduce development time for promising drugs, benefiting patients with urgent medical needs and attracting research investment.",
       "perspective_one": "",
       "perspective_two": "",
       "uncertain": "",
       "confidence": "Reported",
-      "url": "https://www.bbc.co.uk/news/articles/cm700wj5n2n1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC U.S.",
-      "published": "Tue, 22 Dec 2026 22:37:13 GMT",
-      "category": "U.S. News",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d8aa/live/f40d58f0-fe45-11f1-a1c3-f32b9e31c188.jpg",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcDRCVFZZR0JXMkhmRnZxZnpxakdxU3d4bVBrZHp1eTR3WlI4dU13ZGY4YmVmWlhBVGJUcnpkQkZQRzlXazJBZ3ZPXzBiRkdyUUlXa0ZYd3RPRzBfNmJLWTM0anRhZUdMbENCX2xmMnVVaVh1MDl3d245dlNHQ1JodzN1Nmw2ME5fTVRCWkN6WV9CWXJnRFpLNHA4V0ZfbFRyekFUbl8tR2RFdTQ4cHloc285NUthVEw20gG4AUFVX3lxTE1wNEJUVllHQlcySGZGdnFmenFqR3FTd3htUGtkenV5NHdaUjh1TXdkZjhiZWZaWEFUYlRyemRCRlBHOVdrMkFndk9fMGJGR3JRSVdrRlh3dE9HMF82YktZMzRqdGFlR0xsQ0JfbGYydVVpWHUwOXd3bjl2U0dDUmh3M3U2bDYwTl9NVEJaQ3pZX0JZcmdEWks0cDhXRl9sVHJ6QVRuXy1HZEV1NDhweWhzbzk1S2FUTDY?oc=5",
+      "source": "Health & Medicine",
+      "published": "Tue, 22 Dec 2026 22:25:00 GMT",
+      "category": "Health & Medicine",
+      "image": "",
       "image_credit": "",
       "image_source": ""
     },
     {
-      "headline": "China and EU criticise US move to restrict AI chip exports",
-      "summary": "China\u2019s Commerce Ministry, joined by the European Union, condemned new U.S. legislation restricting exports of AI-related chips. They warned these measures could provoke retaliatory actions and disrupt global technology markets.",
-      "why_it_matters": "These export controls risk escalating trade conflicts and fragmenting the global technology supply chain critical for AI development worldwide.",
-      "perspective_one": "The U.S. defends these restrictions as vital safeguards against adversaries exploiting advanced computing to threaten national security.",
-      "perspective_two": "China and the EU argue the controls unfairly limit competitive innovation and may provoke retaliatory tariffs or regulatory barriers.",
+      "headline": "What AI Cybersecurity Demand Really Means For Funds With Software Exposure - Simply Wall St",
+      "summary": "Growing demand for AI-based cybersecurity solutions is driving investment interest in software funds focused on this technology. This trend reflects increasing awareness of AI\u2019s role in protecting digital assets against advanced threats.",
+      "why_it_matters": "The surge in AI cybersecurity investments signals significant shifts in the software market landscape with potential impacts on fund performance and technology adoption.",
+      "perspective_one": "",
+      "perspective_two": "",
       "uncertain": "",
       "confidence": "Reported",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC U.S.",
-      "published": "Tue, 22 Dec 2026 14:38:28 GMT",
-      "category": "U.S. News",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
-      "image_credit": "",
-      "image_source": ""
-    },
-    {
-      "headline": "What we know about Ukraine's new ballistic missile",
-      "summary": "Ukraine's President Zelensky announced that a newly developed domestic ballistic missile successfully struck a Russian target, marking a milestone in Ukraine's missile capabilities. This advancement represents increased indigenous defense technology during the ongoing conflict.",
-      "why_it_matters": "Indigenous missile development enhances Ukraine's strategic autonomy and could shift military dynamics in the region amid prolonged hostilities.",
-      "perspective_one": "Ukraine emphasizes its growing self-reliant defense industry as crucial for sustained resistance without full foreign dependency.",
-      "perspective_two": "Opponents may view the missile as a provocative escalation that risks intensifying the conflict and regional instability.",
-      "uncertain": "",
-      "confidence": "Reported",
-      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "published": "Tue, 22 Dec 2026 20:04:03 GMT",
-      "category": "World News",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c52d/live/4c430a20-fe40-11f1-b462-6bbda1ac84cb.jpg",
-      "image_credit": "",
-      "image_source": ""
-    },
-    {
-      "headline": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-      "summary": "Spain's Supreme Court confirmed the conviction of Luis Rubiales for non-consensual kissing of football captain Jenni Hermoso after the 2023 World Cup final. This decision affirms legal protections against sexual misconduct in professional sports.",
-      "why_it_matters": "The ruling reinforces accountability standards for conduct in high-profile sports, influencing cultural attitudes and workplace policies regarding consent.",
-      "perspective_one": "Supporters of the conviction stress the importance of holding influential sports figures accountable for inappropriate behavior to protect athletes\u2019 rights.",
-      "perspective_two": "Some defend Rubiales, questioning legal boundaries around informal gestures and their interpretation in public contexts.",
-      "uncertain": "",
-      "confidence": "Reported",
-      "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "published": "Tue, 22 Dec 2026 16:41:08 GMT",
-      "category": "World News",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9862/live/d5d136f0-fe21-11f1-b462-6bbda1ac84cb.jpg",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZUJ2OWxfSDJwampnSWRRTF82czg4ZXZsTGJhZFYzVl9zM0M1bmRvWHZBZ0hadVhrRURabFl2d2dPTW1YYXNjaW5NeFRPc1N4ZjROSjgtQk1ZU21SMUVudEVJV1g1U21DaVJLb2tCM3N2VnRjUDdESkY2UXJ1Smh2RVc1ejhuVm9LNTd3djRUUUFUR2tjVTNsaTBxX2FqMUF6ekxJX284UGRlUdIBrwFBVV95cUxQM3l3ZVZUSGdEWjhTVm1mbXh5UTZ1cWNVRHR5emw5V0dNMTJzckZHYXZ3SW83V3BLR2ZjeWJKY3lDR0MxUkJOckZtMUhtdUxwSXVvR3RuelM0VTVHaG1EbEdWMFlFS1lHQlp1VDJRdWxvOTVBeHplX2VGNHN0UHZnemNLXy0zcEQzcmtkdXpqMlVmRjFubnpfMlVGY1NOajZsVEZpazF6LU9JN0NoTjhJ?oc=5",
+      "source": "AI & Technology",
+      "published": "Tue, 22 Dec 2026 12:11:36 GMT",
+      "category": "AI & Technology",
+      "image": "",
       "image_credit": "",
       "image_source": ""
     }
@@ -262,36 +262,36 @@
   "more_stories": {
     "U.S. Politics": [
       {
-        "headline": "Congress follows through on stricter chips export rules, more possible in 2027 - WCTI",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMUtsekV4blJIUHd3UEhINHdXcmZVdFloV2hUREJIOXB0RGt4Yk5OYXpfUjZHaGNMWmxNUldlTFE5eURlYXFtZEtSZXlRcHROQWpJeTZZaXZpMU50RDJLdVEtSjVMdVdRR3ZTdWtFdUJyQy11bkpqYlJUdFREclVrNDFvN29VVnMweExOVHczanQwLXltNXhmSUdtYmhveXZjZlV6WnRaT2YxcUxxeVJiUldvc2dVUGxCdTUzeXJvWGFYTFNPaWtZLUgtbk9PSXhUSVFzSTZCaHVnSmFJ?oc=5",
+        "headline": "What Congress can \u2013 and can\u2019t \u2013 do to investigate the Trump administration - The Conversation",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMjhlMnZqWElDaDctMTVhLW4wSnVEaEdZbi1LN1g5NlRLZ3Exc0RGdDJBdGc0TXRwaElSakt2MTE0cFc5QlRlOUpXTWZjd2FVNHFrOEF5RXpBN0UtWFExalVXbFVyc2RSOFlQS3pzenNIdHJPa0tKcWUxTFJxTnZySU9VSmFHN29pOUVpMlRaNjRaS2ptQXpfc0pGc2FFaFhaakQ2M2J2TQ?oc=5",
         "source": "U.S. Politics",
-        "summary": "Congress follows through on stricter chips export rules, more possible in 2027 WCTI"
+        "summary": "What Congress can \u2013 and can\u2019t \u2013 do to investigate the Trump administration The Conversation"
       },
       {
-        "headline": "Trump administration's deal to sell Red Cross HQ to president's library for $25M sparks backlash - ABC News - Breaking News, Latest News and Videos",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLWt5YXZ5Z0Mxb19UY19na0xIXzFGMU1mSUNzb2w5NVIwRV85b2tDaElwUlVRLXVKVWF2Tlg0Tzd1cFBWQkZLbldWQURCRHMwV2VzZ0NyTVFZOFlUNmU4VUZSYzdtRHJCLUR6ZEl3V0YyWnZ6RmJGU2N5QTFuOFNETGhsZE5qazlMOTVOdTdweFJLYTZpSnpDQ3pDT2tOYzJ1VC1QMjNXQWXSAa4BQVVfeXFMUFF0eXpLTVA4S1BfQTcwYXdQQjhER3dFU0NUMjVCeHpPLXpvRlBURHByQUI0YUIzRFVmMDZRZlYyMF9jSlVIMG85d0o5TDRBbTZtcWpUSi1sdXFxOWxMZGFBMEVkNzlFMjQxZmRQU2hyakt0THNGNWdxWngxbkZKZkw3NzdjNVNfSW9zeVQ3Uy1oSk1PUmc4NTFMTmlNbnZ2cGVWS1lrZkRtZFMxV3ZR?oc=5",
+        "headline": "Trump Sells Entire DC Block to Himself; Lauren Boebert Leaves Congress, Launches a Cameo; Artomatic Returns to Crystal City - Washingtonian",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYVJDRzVvYlhKNm5oLWFiNzNrOEVNYVppS3pXSHpyS2JsV1dYTTBwblVoaHdZaE81OHJnR0NyY05jOXQ4TEcwMFJ3cFRrcDl3eEVFRDJnbjFDTmJIaV82RE9YWTZycW00b0N4QndVVmtzS3pYbktZUWlqamlvSjZfZDd4R1R5T3h2bk54dy1WaUo0dUlCTjBqVUk4WjlIZw?oc=5",
         "source": "USA Today Politics",
-        "summary": "Trump administration's deal to sell Red Cross HQ to president's library for $25M sparks backlash ABC News - Breaking News, Latest News and Videos"
+        "summary": "Trump Sells Entire DC Block to Himself; Lauren Boebert Leaves Congress, Launches a Cameo; Artomatic Returns to Crystal City Washingtonian"
       },
       {
-        "headline": "Podcast - The Impact Of The Supreme Court's Decision In Trump V. Slaughter - Legal 500",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRlBsVVVMQjZZSVFCSkpYaGM0cmtqNEtLUmpDRHpDU2E1TnluLUFpWnJIRmliZ0N4N05UVUNqajhzTGdBcGt2REtLMnlVVDk1SmNpM1pndUxZRFhDamhMQ3BPQm4ybXRZeDJDTV9mTHJjM1VFT2k4Z25yMFNleGdDMGVsVmRxaEJ4Yk9wcl9VZjFiVC1iSktwaklBQjdjaTYwcDJVenZXZDYwRVdPcS1aTjhid2dYeEo4dGZycTg3X0JFdWRXQVI2MDJCTlZpUUlJcWt6S1poczNJeDRBNzRlNQ?oc=5",
+        "headline": "The legacy of the outgoing Congress? Little legislation and waning power, experts say - AZPM",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdFlFc2R5OEtFc1ljd2lndG1HN1FaTV9BYU8zczRuSzczVnhtNTY1QXZNUm44UnQ4cnkzd1pQNzEyeFlJdkNzODlIWUJNalFVVGc4ZjYyWlRiNzR5WUtEaVBhRVRka0JPX1g3V1IyWDFoUDVHLTN1QWdRa25CMW0ycnc2Y2tGLUtESFk3QzdEbDloS3F1ZGNLOEwzUVJLSC01ZFQ4ZWJBYTRjR2xSWmJxbGhacWJSUQ?oc=5",
         "source": "U.S. Politics",
-        "summary": "Podcast - The Impact Of The Supreme Court's Decision In Trump V. Slaughter Legal 500"
+        "summary": "The legacy of the outgoing Congress? Little legislation and waning power, experts say AZPM"
       }
     ],
     "U.S. News": [
       {
-        "headline": "Severe weather threatens busy US holiday travel",
-        "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC U.S.",
-        "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas."
+        "headline": "Israel begins new chapter with US as Gadi Eisenkot meets Trump - Central Oregon Daily",
+        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPX29kc3ZqREZoSmtESHpiSUlISVBPbHJodTd2OTl6WEh0RTRmYlgxMWJXa2FRbzdVcUtndVZQeGJ5SHFrMzg1Uy1BVUp0WXVUZERKWXlTcmVZdWhEWlNFM2p3OGd6d2poaHpkZlBTdGRQUUR5b180SUdPUERxTDV2eTJiUzQwZmpzUDY5SHNneUVXd3BtY1BnMFpQS010Q3ZSdjJyM1Nmb2c2X3JtMWpydkZ1Qks3bUVvU0FxTmlqVFlDWmxNclRXMFdXMFNac2hMMndubWpfb1ZkdkR3LXAxUVBsSmR4Q3NBNFJfQVo0S0FmdDZxbEtXZQ?oc=5",
+        "source": "USA Today U.S.",
+        "summary": "Israel begins new chapter with US as Gadi Eisenkot meets Trump Central Oregon Daily"
       },
       {
-        "headline": "Trump confirms deal to sell historic building near White House to his library foundation",
-        "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC U.S.",
-        "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law."
+        "headline": "New youth basketball league comes front and center amid NBA stars' Nike contracts - USA Today",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMXpvWXRrUmZuSXJrQmlkTVQxY256SFNVNnZDRHVkTk1DRUpXX1A3aWNjaldpN1VRZVpmSC14WVZqRFhLLU1SSl91b3p1VGs4UTlGT0oxV3dkOGlDM2pfbVJxNllCajhBRy1zNElDbFBmRnozQzdNbTZSOC0xYTN2Z0dVcF9BY09Nekx2Y2Z1MmhNbWhXRmd1WjB6ejZDNFVRTlprazhRVnFXeXJRY1AtQk5mcElfS3F5TnBoWDBPcw?oc=5",
+        "source": "USA Today U.S.",
+        "summary": "New youth basketball league comes front and center amid NBA stars' Nike contracts USA Today"
       },
       {
         "headline": "Today\u2019s Refinance Mortgage Rates | Rates Chart - NerdWallet",
@@ -301,12 +301,6 @@
       }
     ],
     "World News": [
-      {
-        "headline": "Trump confirms deal to sell historic building near White House to his library foundation",
-        "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law."
-      },
       {
         "headline": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
         "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
@@ -318,36 +312,36 @@
         "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
         "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered."
+      },
+      {
+        "headline": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+        "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "summary": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash."
       }
     ],
     "Conflicts & Security": [],
     "Middle East Affairs": [
       {
-        "headline": "Canada diversifies trade in tariff-free sectors, while manufacturers struggle - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQTRfNVVoSG5EMTRLYklMck5xM2JXVnJ4eS1OSFYwU2MybkNjQmctRXpxOXFJYktkMWs4Ykd3Y24tM2xXLW1fVVZId0hGc3o0dktBOVl4YndpVjhoalNZQ3d6SnpYN01Fby1LLXozdDljQ2Q4TjZTWElpbGVpTGM2VzRsY1VaY1UwWW83TUdQTm8zYlMwTk8za0pBUUNzZzhfV2pfMDh6NFl5akZWLWFwaFZxZ3I0R2VwUS1tUA?oc=5",
+        "headline": "Trump backs Israel against Hamas, expects Israeli pullback from Syria - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2dqRmlUbzh4NGtxTjllM1ZWSV9xc2ZTN0FBVEJCb21BWWo5OGhsNFlRY1BYUjRnb0I4WlQtTEhSQ0hiNkUtZUc3S3hsaE0wbnNoTnRncXQySkt5alcwYzFwaFJpV2FWcEZ2NXBtcGtZMlRrNFdHT0FPcEhVQjZybUU5RGx2YnI0NHFNak8zNnYwVkxqUm1BSVNOeG9aTlB0aXNLdmFfZ1c2STZZVVQ0NkdpT3Q?oc=5",
         "source": "Reuters Middle East",
-        "summary": "Canada diversifies trade in tariff-free sectors, while manufacturers struggle Reuters"
+        "summary": "Trump backs Israel against Hamas, expects Israeli pullback from Syria Reuters"
       },
       {
-        "headline": "US warns Americans in the Middle East of attack threats, potential airspace closures and flight cancellations | Hindustan Times - Hindustan Times",
-        "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOa2FLQWNFd2ZoV1l4UFBYc3Fhc08tNnJWM2xXY2xHOUNfczRUS2NDblBEaHRvbnRCTWNFZUZPZXBLUFI5ZlNqQzRUNkNVa2N0WTVwX2VjNC1VSGVaUTJkMHVFbDVES0xaSDNUQXhCTTBzYkZhTmFfME1XRW5mYm9WbktiRHhkalptaUJoZ196WThBMktyWFZWNFQ3cExGTGxVU25BY2JuTDhMVmZZdzNNN1o4QUNrOHNBTzVLdFhQMS1ERUlLY1phdFM5VWlTQzJtaVdOWV9sOHRIMjJzWW1RODltcXIyUVY2ajFyZm4zbXUwLWxOTXRJTzctYXV3ZS1CUzljcXBNUVlvZlHSAZACQVVfeXFMT1BFYnVhNGlRd0hqWURwdEh6MkJSdUVaSUUxOEZuT010bnhfMFRubG9LWDdHbUJJaVVpX0tmb3JtOUJaZm9qX2tvT2ZpQlUzWW40aVgyVE4tNUQtTGxTdWdlb3Z2WnlseVhNVl9qTmNYRWw4ZVNyYXlyMVNabS05bWtyVUFZX2ZMNGdHZjd2Vy1kX2h4TldOdzFsLTFxQmthaGdYVnJGM2IteHJLcS1UeExWeC1PRXNES3JUeUdLSEZlMVk3QmpTUkstdGhXNEk1aEJTcHJBSTVaOENhZEJkRW1KanJwQ0E1VXZxM0ROUEl1SWMxSTFmUWVzS0VwZmNkeXBCZU9lYmxyMDdwbnVrTkI?oc=5",
-        "source": "Arab News Middle East",
-        "summary": "US warns Americans in the Middle East of attack threats, potential airspace closures and flight cancellations | Hindustan Times Hindustan Times"
-      },
-      {
-        "headline": "Saudi-Led Coalition Intercepts Houthi Drone Heading Toward Kingdom\u2019s West - Sada Elbalad English",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWmE1cmkydmg3UjlCd1huTGQ0aElFWmF4RUFEOFRuZ0xhS003Q2FLa3FSMThCQl92OVpHWnlnaHZPcDRPWDNRT19BallhMkFWZ0RLeTNRWldocjlaaV9jY1RZaXp3X2t1cnBvcTc2ZkVzVTMtVEJ4ZTVrcEl6UVhiUkNieUt5TE44Z0dhVTlfeW1HaU0?oc=5",
+        "headline": "Trump praises Eisenkot after talks on Syria withdrawal, Saudi normalization, Iran - Jewish Telegraphic Agency",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbTA0bG1WalAwOHNyWk52S3E1SlVxWVVpODVndU9pMXVCVlNJUGNLRHFSRkNUMzFFREY5YXowb3ZOa25leUF3d2FkREdSQ3ItamltdnZ6bktYQlNVRDZ6WXRqYUQweFgzczJXal9UekduR2tyTHFwWmQzVy1WTjRLU2diYw?oc=5",
         "source": "Middle East Affairs",
-        "summary": "Saudi-Led Coalition Intercepts Houthi Drone Heading Toward Kingdom\u2019s West Sada Elbalad English"
+        "summary": "Trump praises Eisenkot after talks on Syria withdrawal, Saudi normalization, Iran Jewish Telegraphic Agency"
+      },
+      {
+        "headline": "Trump: Netanyahu Is Certainly Trying To Sabotage The New Government - i24NEWS",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY1F1M0ZEaUFZSURfM0UwS285WjBaREc0Yl9rR1BNQ3B4eFV0OU8yNUx6NTVTNDVEbXBSOWJWZHV6WWNFYUJ6akdtdjlRWmQzWDNwWl9ZV1R1NE1XdzFXN1hVQURqbnc3SndTam5vWmtGOTlLSEpDNTN6WHdDd0xLVENnRmdiOUk1QUhxX3k2OXpzdUM1X2ZTOWpGYW45Vm42WHVOb1AzMUFyUmRBYWwzYnc4VlVlV0tjOWxlVm9fckRqMEE?oc=5",
+        "source": "Middle East Affairs",
+        "summary": "Trump: Netanyahu Is Certainly Trying To Sabotage The New Government i24NEWS"
       }
     ],
     "Health & Medicine": [
-      {
-        "headline": "FDA Proposes First Major Clinical Trial Rule Overhaul Since 1987 to Speed Drug Development - GeneOnline",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU0FjUzZyMkUzSjRWRnhpSWkwZGt2S01DT2FJREExcmRGWm9uYU4tT21jaFdfS0dRWXNkR0FTWXRWNDFXVDEwQ2toUndxamYzZFVVdG1NV3FiQkxqV29NNnAyS0ViejNlNmpIOGFydFotT2ZDWS1sUmZCYXcwTkY1UVVXU0tUZW5mcVRpLWdTREhOeGoyMktaX1c2UDQ5ODVQZDNjRkd6SkMyLUpJOTJLNTEwRXpWSXRHT0E?oc=5",
-        "source": "Health & Medicine",
-        "summary": "FDA Proposes First Major Clinical Trial Rule Overhaul Since 1987 to Speed Drug Development GeneOnline"
-      },
       {
         "headline": "The Biggest Medical Breakthroughs of 2026, According to UCLA Health Experts | Newswise - Newswise",
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNl9ZMVh1NEU4aVV0MjFpSnJtenlKRG9FTzgxM0ZXc2x4amdfalI2VkpYZDF4U1FxZGtTcGtMTG5xVHBlbEU3cnl5ejk4X2xLVk9vUnRwYjc1S2c1ajlHdjVHZjg4RzJLdGN2UHVPYnlyWmJNZzAwQTJyVndYS3hTNFhxbllLX3B0OWJTbHkxbmJiM3MteFRwVGhvUTZMZmpiSWRyUDZhbnczS2Fo0gGsAUFVX3lxTFA2X1kxWHU0RThpVXQyMWlKcm16eUpEb0VPODEzRldzbHhqZ19qUjZWSlhkMXhTUXFka1Nwa0xMbnFUcGVsRTdyeXl6OThfbEtWT29SdHBiNzVLZzVqOUd2NUdmODhHMkt0Y3ZQdU9ieXJaYk1nMDBBMnJWd1hLeFM0WHFuWUtfcHQ5YlNseTFuYmIzcy14VHBUaG9RNkxmamJJZHJQNmFudzNLYWg?oc=5",
@@ -359,50 +353,37 @@
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVnMyekVmclhRT1RIUF9pRU9LcUhXOGZaV3pjUjdCWnZHMmNLLUphYWNQSmlrMi1kT3BxMlJYb2lQdm9tMEh6OUcwcVpTVUxlbG5ZZ1hFMGRNd004MFpTR0I0emwxWDRReXduc3cxMnE3U01fYkRBTzY1OHpxNW1nbGp0SkZnLU9ONEh0UTkzR0dkT3JHSHJPS0l2NjJJZHJiZ1lj?oc=5",
         "source": "Health & Medicine",
         "summary": "FDA ends approval of first drug for chemotherapy-induced diarrhea in dogs DVM360"
+      },
+      {
+        "headline": "FDA Grants Priority Review to Merck and Moderna\u2019s Personalized Cancer Vaccine for Melanoma - Law Commentary",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS1NodE8zMHoydmFNSFZGM0RCNEd0X2poTHBGa3AwaTZ0a293aU5TbkQtdFpnbzFGemFLVFIzQkpKcmNpZU5ncVBMRkp5RVFtbUFoeEpfNkt6SDFVVjQ1SEY0dk5mMm10akF2X19WUlo0T1o2UGhYY1VSMFd4Uy1hZjlqV01POVVoeWg4alcxRWhQOEFNSWNqWnZhdTU?oc=5",
+        "source": "Health & Medicine",
+        "summary": "FDA Grants Priority Review to Merck and Moderna\u2019s Personalized Cancer Vaccine for Melanoma Law Commentary"
       }
     ],
     "AI & Technology": [
-      {
-        "headline": "Santa\u2019s tech stack is swarmed with AI goodies - CIO",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNM3ZlVUk1RjdyejJvejVLdlFVd24xcHhPODBXZFZHWGJQQ0h1bnJYUF9Bekl2QzRxVVRtay1xZjA5TGUwdndwU3pzY1BBNDdQQkRkc1VVb0Q5YkYtREM5WWYxME5UaTdibjZTNG95a21ROFpaUExaaG9SWm1YOHJoV291MmRwQWdqbGtZM2t3?oc=5",
-        "source": "AI & Technology",
-        "summary": "Santa\u2019s tech stack is swarmed with AI goodies CIO"
-      },
-      {
-        "headline": "What AI Cybersecurity Demand Really Means For Funds With Software Exposure - Simply Wall St",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZUJ2OWxfSDJwampnSWRRTF82czg4ZXZsTGJhZFYzVl9zM0M1bmRvWHZBZ0hadVhrRURabFl2d2dPTW1YYXNjaW5NeFRPc1N4ZjROSjgtQk1ZU21SMUVudEVJV1g1U21DaVJLb2tCM3N2VnRjUDdESkY2UXJ1Smh2RVc1ejhuVm9LNTd3djRUUUFUR2tjVTNsaTBxX2FqMUF6ekxJX284UGRlUdIBrwFBVV95cUxQM3l3ZVZUSGdEWjhTVm1mbXh5UTZ1cWNVRHR5emw5V0dNMTJzckZHYXZ3SW83V3BLR2ZjeWJKY3lDR0MxUkJOckZtMUhtdUxwSXVvR3RuelM0VTVHaG1EbEdWMFlFS1lHQlp1VDJRdWxvOTVBeHplX2VGNHN0UHZnemNLXy0zcEQzcmtkdXpqMlVmRjFubnpfMlVGY1NOajZsVEZpazF6LU9JN0NoTjhJ?oc=5",
-        "source": "AI & Technology",
-        "summary": "What AI Cybersecurity Demand Really Means For Funds With Software Exposure Simply Wall St"
-      },
       {
         "headline": "Microsoft Chief Warns AI Companies Against Profiting From Cybersecurity Threats They Help Create - Techeconomy",
         "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tR0l5czFlYVM4b2diWm51MmhxdUtXTTV2MUUyaHh0SjNpWEFXZ3BFcmQxRko3emoyWjJ5ak4xYUwzaGVBSk1jOHhRS1poaEVzRlNiSldobGxYZ0FEWS1nY2N0bWZsVW5fQUdCdGVn?oc=5",
         "source": "AI & Technology",
         "summary": "Microsoft Chief Warns AI Companies Against Profiting From Cybersecurity Threats They Help Create Techeconomy"
-      }
-    ],
-    "Business & Economy": [
-      {
-        "headline": "What\u2019s happening this week in economics? - Deloitte",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPakZIT0JxM3JJV25jVHR1SjVUTkdCQThCNkRXOWN6T1ctQWN1RUp4MEctbWVEYVRsX3Y2UmZfS2Zhcmg0LUFUaVVadUNsYXJLWHEtRFR2Zm5aYmc2US1jcVd1YnRqTjdURksyZGdiVVRRNTFGRVFrX2l2WkxvX1JHWlFXYXVKcjNYQnNiWkJGSkRBVVlqYmRUcjc1QU55dEVUaWVR?oc=5",
-        "source": "Business & Economy",
-        "summary": "What\u2019s happening this week in economics? Deloitte"
       },
       {
-        "headline": "US consumer confidence drops 10.2 points in December as job concerns mount - CEO Magazyn",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWWQtQlh4VWcwaGFkcTJwVjZ5SzdxcHJ1akpVRVkxSGk1dTdFZDV5Nm5ETDlkcVFxUnRnV3BHS0VXYmpEeHROaUhHaG9sQWt1TzFsMHp6elExd3BJZXRuRksxOHd6TlQtYWJHQlpMelc5Z0hUVDduY2pQQTZBTm1XOURB?oc=5",
-        "source": "Business & Economy",
-        "summary": "US consumer confidence drops 10.2 points in December as job concerns mount CEO Magazyn"
+        "headline": "Artificial intelligence adoption in Australian industry - Australian Industry Group",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdHFuSmV1ZEtKaGM5VFpndldmaWV0WXUybHFfdFJBeGhZakR3M3F4UGdialNHWWhZdlJYdGRJaHVqRXhtWVZSUmxITHBnUnZwb2pucGJBcVdRT0JfWVc0TGRoUVB3cW92cHlVMTBTbEQ1cGVEWTh3Y2dMNHYtREVUQldaSmI3S09YMGIzc0VsR2lSMVZobFBQYmFDSmJKSFFzSlpmNzNkZ1c0MWduZG9Xcg?oc=5",
+        "source": "AI & Technology",
+        "summary": "Artificial intelligence adoption in Australian industry Australian Industry Group"
+      },
+      {
+        "headline": "AI agents expose a new weakness in zero-trust cybersecurity - Digital Journal",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZml2YnVUYWxyczZIbG13azBUeVQ5eld6eS02ZnFkUUJKZGl5X2NJN1c4VEp2WlJsN0pBby1MMFhpMUx4SWNaaXgzdHFoMGFkUy1Lang4ak1Mc1ctYTY1ZUQ5WlhMWVJZM0NSVDNDVVVBNndfWGtEVXd2OHo2TWd1cHlpMGhnYVpPNlJ2S3FHMlNpUHF3X3R4VnNZV0hteHZQ?oc=5",
+        "source": "AI & Technology",
+        "summary": "AI agents expose a new weakness in zero-trust cybersecurity Digital Journal"
       }
     ],
+    "Business & Economy": [],
     "Society & Culture": [],
     "Sports": [
-      {
-        "headline": "BYU vs. Indiana Picks, Predictions: Updated Odds, Expert Best Bets for 2026 College Football Playoff - Action Network",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWHVHVEdBOVh3bWhkR3hfVWczZjdjUklLTnVEVkxXeGswSDk2UnV6ZnlMeUZBVnBoY19oTEtZa0lXbHZlZTlqNkJnZDYwa2pLNGIyRjdXUXdJR25WOWUxLXFqZ1IxS1BESE5tVGlUZmlxcU4xblRtUzZYQUhhOW9QVHpGa3BLOWh0OG92TkNkZF9saTNxSzl2SkE2ZXQ5clI2NW05TjNYWDZjek4xMUlzblpubU43MUxOT1plVjdsbFdEUXl6TnhPRmpOU3h1WnlVbGxLbG5n?oc=5",
-        "source": "College Sports",
-        "summary": "BYU vs. Indiana Picks, Predictions: Updated Odds, Expert Best Bets for 2026 College Football Playoff Action Network"
-      },
       {
         "headline": "Apple Sports 4.7 brings live weather conditions and the College Football Playoff bracket to iPhone - MacDailyNews",
         "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSUhkNkpoQ2hBRnJDRXpITWQzSDhMdW1ZU0NhY0tUT2lQa0RQMG5XNmhLbUNNUjhiLXluOVV3T1VrakQzM29lblZqaS1jb1dJNXNMUWhuRl9GTVg5NG9BcWpHNHVPd2JvRW0xSmNoZVRzbGNtTktiUTdyNTNvQzBybXRNVDBYTnFFZ0E2RGhhbEo5Rnd2alpyM0NScVh6NDJERl9qbWVfZUpvaVJFNGJZU3owb04tcUhyenJBSkdlMzh3Y2RlM2NaN3VLN1RQWXRP0gHWAUFVX3lxTE51VFlaUjFQdG5qa29MTkVpdzdwZnZ3V2k2dFI4UlZlU3JLYTA0VjlFMkR5d3BjR21HOFoxWUtPNkE1am1jaEg0NWdBTnU2YTl3Z1FGeTZ0TVozTXdfYVg2SUtOdDY2S09Pb21yVGJKekJCVXFJRGk0aG4yM0Z3MlZVMEVVYzlhMUZYRjY0eHQ0Qnh4Mkg2Z3I0VVkyTkZWNzV3ZHhIRkZxX3B2MXUwR0lGbFh5aEI3ZVpsRWxETVRMbVpuRFVyZ2ZBajdOTkY4TndmT0FTSUE?oc=5",
@@ -414,15 +395,15 @@
         "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQeUQ0M3lBZ05lZDdZSHA0WFZoLVFPdHcyS3U3YURPM1YxbkxfX2pyQmJDR0NZb0FEVjM2cDJpX3NHYy1nNEN6cG5nUG9zdU9uYXdMN1ZmZWZDQ2JQUm1JNWRJbzNOXy1mal9pUzRpRXNua0RBbGRLNmd5b3dfaGhiTk94ZDRleVlhQkJLODg0UEpYZFluQ2kxWUxsREtYalJiRDlSWGM1Smh2RTJ4OVg1RHU4SGdJS3VtaTlsSW1LbDJpRXJldWUtV2VCRUhxN3F2MURjRG5VVlU2UXQ5M2loZmZLWWhVNjA?oc=5",
         "source": "College Sports",
         "summary": "College football playoff bracket predictions, schedule, scores, how to watch Peoria Journal Star"
+      },
+      {
+        "headline": "Cubs named as 'best fit' for 2x World Series champion SP with 3.69 ERA - Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWms0Nk1XOG1zSkR0d1dHM1UzYmt6bGZhQzgwdHVNam4zb3Y2Tzdkcm9FQ1JOSEgzelhRNHF3WE5GY3J1V2RxNG5sRHFqdzlINGl1VE8yS2hrQ25KYWFVZkQ2SzlmYTZCLXV6SnUwSEJoeHJJZVlsS19ZNXpoTklDcA?oc=5",
+        "source": "Yahoo Sports MLB",
+        "summary": "Cubs named as 'best fit' for 2x World Series champion SP with 3.69 ERA Yahoo Sports"
       }
     ],
     "Good News": [
-      {
-        "headline": "Ancient Forests Swallowed by the Ocean Have Become \u2018Peat Reefs\u2019 Teeming with Marine Life",
-        "url": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/",
-        "source": "Good News Network",
-        "summary": "Ancient forests that grew on the coast of Mozambique thousands of years ago have been found again beneath the sea, where they now teem with marine life at similar levels of biodiversity to coral reefs. The discovery raises the question of how many more of these hidden \u201cpeat reefs\u201d exist around the world\u2019s coastlines, how [\u2026] The post Ancient Forests Swallowed by the Ocean Have Become \u2018Peat Reefs\u2019 Teeming with Marine Life appeared first on Good News Network ."
-      },
       {
         "headline": "A Faint Cry Led Rescuers to Lost Boy Who Survived a Freezing Arizona Mountain Night",
         "url": "https://www.goodnewsnetwork.org/6-yo-found-alive-after-spending-a-freezing-night-alone-lost-in-the-arizona-high-desert/",
@@ -434,6 +415,12 @@
         "url": "https://www.goodnewsnetwork.org/utah-fifth-graders-hot-chocolate-stand-teacher/",
         "source": "Good News Network",
         "summary": "Three fifth graders raised more than $4,500 for their teacher\u2019s family with a hot chocolate stand. On the first day of school at Polk Elementary School in Ogden, Utah, teacher Melissa Port told her class that her husband, Jeremie, had been diagnosed with a grade 3 astrocytoma, a form of brain cancer, KSL reported. The [\u2026] The post Three Fifth Graders Raise More Than $4,500 for Their Teacher After Her Husband\u2019s Brain Cancer Diagnosis appeared first on Good News Network ."
+      },
+      {
+        "headline": "New York Becomes Second US City to Ban Surveillance Pricing",
+        "url": "https://www.goodnewsnetwork.org/new-york-becomes-second-us-city-to-ban-surveillance-pricing/",
+        "source": "Good News Network",
+        "summary": "New York City became the second city in the nation to ban \u2018personalized\u2019 pricing practices by online retailers after legislation passed in mid-December. Personalized or dynamic pricing is often referred to by critics as \u2018surveillance\u2019 pricing, as it\u2019s characterized by setting prices of goods online or even in store based on a buyer\u2019s history of [\u2026] The post New York Becomes Second US City to Ban Surveillance Pricing appeared first on Good News Network ."
       }
     ]
   }
